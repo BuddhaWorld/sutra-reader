@@ -1,0 +1,13 @@
+{
+  "name": "sutra-reader",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "test": "node src/test.mjs"
+  },
+  "dependencies": {
+    "opencc-js": "1.0.5",
+    "pinyin-pro": "3.29.5"
+  }
+}
