@@ -133,8 +133,11 @@ h2{font:600 22px/1.6 var(--song);margin:0;letter-spacing:.07em}
 .toc [aria-current] span{color:var(--accent)}
 .edition{border-top:1px solid var(--line);border-radius:0;justify-content:flex-start;color:var(--muted);font-size:14px;margin-top:auto;padding:18px 10px 5px}
 .edition svg{width:17px}
-main{margin-left:var(--side);padding:0 clamp(60px,6vw,112px) 10vh;position:relative}
-.chapter{max-width:816px;margin-inline:auto}
+main{margin-left:var(--side);padding:0 clamp(60px,3.2vw,76px) 10vh;position:relative}
+.chapter{width:100%}
+@media(min-width:761px){
+  .passages p{text-align:justify;text-align-last:start;text-justify:inter-character}
+}
 .chapter-head{text-align:center;padding:clamp(44px,7.3vh,86px) 0 20px}
 .vol{font:500 16px/1.6 var(--song);color:var(--accent);letter-spacing:.21em}
 h1{font:600 clamp(29px,2.64vw,42px)/1.4 var(--song);margin:25px 0 17px;text-wrap:balance}
@@ -161,7 +164,7 @@ p.marked:before{content:"";position:absolute;left:-19px;top:.36em;width:10px;hei
 footer{padding:28px 0 12px;border-top:1px solid var(--line);margin-top:54px;justify-content:space-between;color:var(--accent)}
 footer .middle{color:var(--muted);font-size:14px}
 footer>span{width:70px}
-.float{position:fixed;bottom:max(28px,env(safe-area-inset-bottom));right:clamp(14px,2.2vw,40px);display:grid;gap:10px}
+.float{position:fixed;bottom:max(28px,env(safe-area-inset-bottom));right:clamp(8px,calc(3.2vw - 52px),20px);display:grid;gap:10px}
 .float button{border:1px solid var(--line);background:var(--bar);color:var(--tone);border-radius:50%;padding:0;width:44px;height:44px;box-shadow:0 3px 15px #20180c08}
 .float button.active{color:var(--panel);background:var(--accent)}
 body.fold main,body.zen main{margin-left:0}
@@ -212,7 +215,7 @@ output{color:var(--accent);margin-left:10px}
   #contents{display:none;top:0;z-index:20;width:min(308px,85vw);box-shadow:var(--shadow)}
   body.drawer #contents{display:flex}
   .tabtop .x{display:inline-flex}
-  main{margin:0;padding-inline:64px}
+  main{margin:0}
   #top{padding-inline:20px}
 }
 @media(max-width:760px){
@@ -279,7 +282,7 @@ output{color:var(--accent);margin-left:10px}
   <button id="title" data-action="book" aria-label="经目与版本说明"><svg class="icon" aria-hidden="true"><use href="#i-lotus"/></svg><span>地藏菩萨本愿经</span></button></div>
   <nav aria-label="阅读工具">
     <button data-action="find" aria-label="搜索经文" title="搜索经文"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span>搜索</span></button>
-    <button data-action="marks" aria-label="我的书签" title="书签"><svg class="icon" aria-hidden="true"><use href="#i-bookmark"/></svg><span>书签</span></button>
+    <button data-action="marks" aria-label="阅读书签" title="书签"><svg class="icon" aria-hidden="true"><use href="#i-bookmark"/></svg><span>书签</span></button>
     <button data-action="phonetic" class="phonetic" id="pinyin" aria-label="显示拼音" aria-pressed="true" title="显示或隐藏拼音"><b>拼</b><span>注音</span></button>
     <button data-action="settings" title="阅读设置" aria-label="阅读设置"><svg class="icon" aria-hidden="true"><use href="#i-settings"/></svg><span>设置</span></button>
     <span class="divider"></span>
@@ -939,7 +942,7 @@ function search(){
 }
 function show(name){
   drawer(false);
-  const labels={marks:'我的书签',find:'搜索经文',settings:'阅读设置',book:'经目与版本说明'};
+  const labels={marks:'阅读书签',find:'搜索经文',settings:'阅读设置',book:'经目与版本说明'};
   $('#panelTitle').textContent=labels[name];
   for(const el of $('#panelBody').children)el.hidden=el.id!==name;
   if(name==='marks')paintMarks();

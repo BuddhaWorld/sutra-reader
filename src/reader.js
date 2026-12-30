@@ -198,7 +198,7 @@ function search(){
 }
 function show(name){
   drawer(false);
-  const labels={marks:'我的书签',find:'搜索经文',settings:'阅读设置',book:'经目与版本说明'};
+  const labels={marks:'阅读书签',find:'搜索经文',settings:'阅读设置',book:'经目与版本说明'};
   $('#panelTitle').textContent=labels[name];
   for(const el of $('#panelBody').children)el.hidden=el.id!==name;
   if(name==='marks')paintMarks();

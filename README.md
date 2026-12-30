@@ -1,12 +1,12 @@
 # 经文阅读
 
-[打开《地藏菩萨本愿经》简体注音本](https://buddhaworld.github.io/sutra-reader/) · [佛经世界](https://buddhaworld.github.io/buddha-world/) · [个人主页](https://buddhaworld.github.io/)
+[打开《地藏菩萨本愿经》简体注音本](https://buddhaworld.github.io/sutra-reader/) · [佛经世界](https://buddhaworld.github.io/buddha-world/) · [团队主页](https://buddhaworld.github.io/)
 
 本项目把每部经整理为一份独立的 HTML。第一部收录《地藏菩萨本愿经》上下两卷、全部十三品。点页面左上方的经名，选「下载离线版」，即可将经文、拼音、样式和阅读工具保存在一个文件里。
 
 ## 开始阅读
 
-- 点「拼」切换简体正文与逐字拼音，点左上角的目录跳到任意一品。
+- 点「拼」切换简体正文与逐字拼音，点左上角的目录跳到任意一品。横屏时正文会铺满可用宽度，收起目录后能显示更多文字。
 - 阅读设置提供米色、浅绿和夜间配色，字号可在 18 到 40 像素间调节。还有三种字体、三档行距和专注阅读。
 - 点放大镜或按 `/` 查找经句。用左右方向键切换品目，按 Esc 退出专注模式。
 - 书签、阅读位置和偏好保存在本机浏览器中。在线版和下载的文件各自记录进度。
