@@ -7,6 +7,8 @@ const here=path.dirname(fileURLToPath(import.meta.url)),root=path.resolve(here,'
 const load=name=>read(path.join(root,name),'utf8');
 const catalog=load('library.html');
 const books=JSON.parse(catalog.match(/id="bw-books" type="application\/json">([^<]+)/)[1]);
+assert(catalog.includes('id="bw-popular"'));
+assert(catalog.includes('bw.shelf.order'));
 const ids=new Map(books.map(b=>[b.id,b]));
 const raws=readdirSync(path.join(here,'editions'));
 assert.equal(books.length,169);assert.equal(ids.size,books.length);
@@ -21,6 +23,8 @@ const keeps=new Map();
 let chars=0,volumes=0,unmarked=0,translated=0;
 for(const b of books){
  const html=load(b.file);
+ assert(html.includes("const service='https://buddhaworld-reading.ziyanggong6.chatgpt.site'"),b.id);
+ assert(html.includes("addEventListener('pagehide',leave)"),b.id);
  assert(html.includes('href="library.html"'));
  assert(!/@[A-Z]+@/.test(html),b.file);
  assert(!/<(?:link|script|img)[^>]*(?:href|src)="https?:/i.test(html));

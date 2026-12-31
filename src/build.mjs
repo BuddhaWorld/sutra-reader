@@ -67,7 +67,7 @@ for(const code of order){
   }).join('');
   const vars={CODE:code,FILE:book.file,SHORT:book.short,TITLE:book.title,SUMMARY:book.summary,TOC:book.toc,UNIT:isDz?'本品':'本经',
     RESTART:isDz?'从第一品开始阅读':'从卷首开始阅读',AUTHOR:book.author,DESC:book.desc,LIBRARY:books,
-    CSS:load('style.css'),HEADER:header,ICONS:sprite,CONTENTS:toc,CHAPTERS:sections,JS:load('reader.js')};
+    CSS:load('style.css'),HEADER:header,ICONS:sprite,CONTENTS:toc,CHAPTERS:sections,JS:load('reader.js')+'\n'+load('live.js')};
   const html=load('page.html').replace(/@([A-Z]+)@/g,(_,key)=>{assert(key in vars,key);return vars[key]});
   writeFileSync(new URL('../'+book.file,import.meta.url),iconTags(html));
   console.log(book.title+' · '+(html.match(/<ruby>/g)??[]).length+' 处注音 · '+(html.match(/<aside class="gloss"/g)??[]).length+' 段白话');

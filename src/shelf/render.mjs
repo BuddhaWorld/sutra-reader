@@ -14,7 +14,7 @@ const here=path.dirname(fileURLToPath(import.meta.url)),dir=path.resolve(here,'.
 const load=file=>read(path.join(here,file),'utf8');
 const escape=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 const json=s=>JSON.stringify(s).replaceAll('<','\\u003c');
-const html=load('../page.html'),style=load('../style.css'),script=load('prepare.js')+'\n'+load('../reader.js'),terms=JSON.parse(load('terms.json'));
+const html=load('../page.html'),style=load('../style.css'),script=load('prepare.js')+'\n'+load('../reader.js')+'\n'+load('../live.js'),terms=JSON.parse(load('terms.json'));
 const all=[];
 const plain=id=>load('../vernacular/'+id+'.txt').trim().split(/\r?\n/);
 translations['1524']=plain('1524');

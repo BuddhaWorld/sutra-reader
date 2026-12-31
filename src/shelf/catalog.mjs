@@ -23,7 +23,7 @@ export function catalog(dir,books,summary){
    }
    b.words=[...expanded].join(' ');
  }
- const css=load('shelf.css'),js=load('shelf.js');
+ const css=load('shelf.css'),js=load('../live.js')+'\n'+load('shelf.js');
  const fragment=iconTags(load('shelf.html')).replace('@CATEGORIES@',groups.map(g=>'<option>'+g+'</option>').join('')).replace('@COUNT@',summary.items).replace('@BOOKS@',JSON.stringify(books).replaceAll('<','\\u003c'));
  const standalone=load('library.html').replace('@CSS@',css).replace('@SPRITE@',sprite).replace('@SHELF@',()=>fragment).replace('@SCRIPT@',()=>js);
  writeFileSync(path.join(dir,'library.html'),standalone);

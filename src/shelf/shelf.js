@@ -6,6 +6,14 @@
  const read=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}};
  const store=(k,d)=>{try{localStorage.setItem(k,JSON.stringify(d))}catch{}};
  const state=new URLSearchParams(location.search),q=$('#bw-q'),cat=$('#bw-category'),grid=$('#bw-grid'),more=$('.bw-more'),empty=$('.bw-empty');
+ const stats=window.bwStats,rank=$('#bw-popular'),rankInfo=$('#bw-rank-info'),sortKey='bw.shelf.order';
+ let popular=state.has('sort')?state.get('sort')==='clicks':read(sortKey,'default')==='clicks';
+ let counts=null,waiting=stats.hosted;
+ rank.disabled=false;
+ if(!stats.hosted){
+   rank.querySelector('span').textContent='本机点击';
+   rank.title='按此浏览器本地累计点击量排列，再点恢复默认排序';
+ }
  const groups={
    five:'0360 0365 0366 0293:40 0945:nian 1524',
    versions:'0360 0361 0362 0310:5 0363',
@@ -52,6 +60,7 @@
    const a=elem('a','bw-book');
    const label=b.short;
    a.href=path+b.file+(b.jump?'#read-'+b.jump:'');
+   a.dataset.bookId=b.id;
    a.title=b.title+' · '+b.by;
    const cover=elem('span','bw-cover');
    cover.setAttribute('aria-hidden','true');
@@ -71,11 +80,21 @@
    const nums=b.chars<10000?b.chars.toLocaleString('zh-CN')+' 字':(b.chars/10000).toFixed(1)+' 万字';
    const msg=b.locator?'直达 '+b.locator:(b.pos&&!b.pos.start||b.pos?.chapter>1)?'续读 '+(b.pos.label||'上次位置'):(b.excerpt?'选篇':b.category)+' · '+nums;
    desc.append(head,credit,small,elem('div',b.locator||msg.startsWith('续读')?'bw-loc read':'bw-loc',msg));
+   if(popular&&counts){
+     const n=b.visits;
+     const tally=elem('span','bw-tally',n.toLocaleString('zh-CN')+' 次点击');
+     small.append(tally);
+   }
    a.append(cover,desc);
    return a;
  }
  function card(b){
   const item=elem('article','bw-card tone-'+[0,1,2,3,4,5,2,3,0,4,1,5][b.idx%12]);
+  if(popular&&counts&&b.visits>0){
+    const order=elem('span','bw-place',String(b.place));order.setAttribute('aria-label','第 '+b.place+' 名');
+    if(b.place<=3)order.classList.add('winner');
+    item.append(order);
+  }
   const star=elem('button','bw-star');star.innerHTML=glyph('bw-heart');
   function toggle(){
     const has=stars.has(b.id);star.setAttribute('aria-pressed',has);
@@ -93,7 +112,7 @@
  }
  function updateURL(){
   const u=new URL(location.href);
-  for(const [k,v] of Object.entries({set:filter==='all'?'':filter,q:q.value.trim(),cat:cat.value,n:limit>size?limit:''})){
+  for(const [k,v] of Object.entries({sort:popular?'clicks':'',set:filter==='all'?'':filter,q:q.value.trim(),cat:cat.value,n:limit>size?limit:''})){
    if(v)u.searchParams.set(k,v);else u.searchParams.delete(k);
   }
   if(!single)u.hash='library';
@@ -126,14 +145,27 @@
     const ids='0361 0362 0360 0310:5 0363'.split(' ');results.sort((a,b)=>ids.indexOf(a.id)-ids.indexOf(b.id));
   }else if(groups[filter])results.sort((a,b)=>groups[filter].indexOf(a.id)-groups[filter].indexOf(b.id));
   if(raw)results.sort((a,b)=>b.score-a.score);
+  rank.setAttribute('aria-pressed',popular);
+  rankInfo.hidden=!popular;
+  if(popular){
+    if(!counts)rankInfo.textContent=waiting?'正在读取全站点击量…':'统计暂不可用，先按默认顺序显示。';
+    else{
+     for(const b of results)b.visits=counts[b.id]||0;
+     results.sort((a,b)=>b.visits-a.visits);
+     for(const [i,b] of results.entries())b.place=i&&b.visits===results[i-1].visits?results[i-1].place:i+1;
+     const scope=stats.hosted?'全站累计点击':'本机累计点击';
+     rankInfo.textContent=results[0]?.visits?scope+'由多到少排列，同次数并列。再次点按可恢复默认排序。':scope+'暂无记录，先按默认顺序显示。';
+    }
+  }
   for(const button of $$('[data-filter]'))button.setAttribute('aria-pressed',filter===button.dataset.filter);
   for(const button of $$('[data-view]'))button.setAttribute('aria-pressed',mode===button.dataset.view);
   grid.classList.toggle('as-rows',mode==='rows');
   grid.replaceChildren(...results.slice(0,limit).map(card));
   const count=results.length;
   $('#bw-count').textContent=(raw?'匹配 ':'')+count+' 项';
+  $('.bw-stat').textContent=count===books.length?'共 '+count+' 项':count+' / '+books.length+' 项';
   $('#bw-saved').textContent=stars.size?' '+stars.size:'';
-  const des=$('#bw-description');des.textContent=info[filter]||'';des.hidden=!count||!des.textContent;
+  const des=$('#bw-description');des.textContent=popular&&['recent','versions'].includes(filter)?'':info[filter]||'';des.hidden=!count||!des.textContent;
   empty.hidden=count>0;
   empty.querySelector('p').textContent=filter==='favorites'&&!stars.size?'点书名旁的爱心，把常读的经文收藏在这里。':filter==='recent'&&!raw&&!cat.value?'读过的经文会出现在这里。':'没有找到相符的经目，试试其他书名或部类。';
   more.hidden=limit>=count;
@@ -142,6 +174,18 @@
  const change=()=>{limit=size;updateURL();render()};
  for(const b of $$('[data-filter]'))b.onclick=()=>{filter=b.dataset.filter;cat.value='';q.value='';change()};
  for(const b of $$('[data-view]'))b.onclick=()=>{mode=b.dataset.view;store('bw.shelf.view',mode);render()};
+ rank.onclick=()=>{
+   popular=!popular;
+   store(sortKey,popular?'clicks':'default');
+   change();
+ };
+ function record(e){
+   if(e.defaultPrevented||!(e.type==='click'?e.button===0:e.button===1))return;
+   const a=e.target.closest('a[data-book-id]');
+   if(a)stats.click(a.dataset.bookId);
+ }
+ grid.addEventListener('click',record);
+ grid.addEventListener('auxclick',record);
  cat.onchange=()=>{filter='all';change()};
  q.oninput=change;
  more.onclick=()=>{const from=limit;limit+=size;updateURL();render();grid.children[from]?.querySelector('a')?.focus({preventScroll:true})};
@@ -156,6 +200,28 @@
   el.style.setProperty('--mx',e.clientX-r.x+'px');el.style.setProperty('--my',e.clientY-r.y+'px');
  };
  addEventListener('pageshow',e=>{if(e.persisted)render()});
- addEventListener('storage',e=>{if(e.key===favKey){stars.clear();for(const id of read(favKey,[]))stars.add(id)}render()});
+ addEventListener('storage',e=>{
+   if(e.key===favKey){stars.clear();for(const id of read(favKey,[]))stars.add(id);render()}
+   else if(e.key===sortKey){popular=read(sortKey,'default')==='clicks';updateURL();render()}
+   else if(e.key?.endsWith('.v1.position')&&filter==='recent')render();
+ });
+ if(stats.hosted){
+   const about=elem('a','','共读统计与说明');
+   about.href='https://buddhaworld-reading.ziyanggong6.chatgpt.site/';about.target='_blank';about.rel='noreferrer noopener';
+   $('#bw-stats-link').append(' · ',about);
+ }
+ stats.subscribe(next=>{
+   const before=counts;waiting=false;counts=next;
+   if(popular&&(next===null||!before||books.some(b=>before[b.id]!==next[b.id]))){
+     const focused=document.activeElement?.closest('.bw-card');
+     const target=focused?.querySelector('.bw-book')?.dataset.bookId;
+     const star=document.activeElement?.classList.contains('bw-star');
+     render();
+     if(target){
+       const a=grid.querySelector('[data-book-id="'+target+'"]');
+       (star?a?.nextElementSibling:a)?.focus({preventScroll:true});
+     }
+   }
+ });
  render();
 })();
