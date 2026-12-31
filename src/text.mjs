@@ -20,7 +20,7 @@ export function simplify(s){
   return t;
 }
 // Insert layout breaks only at phrase boundaries. Preserve the wording and punctuation.
-function divide(text){
+export function divide(text){
   const blocks=[];
   let line='';
   for(const part of text.match(/[^。！？；]+[。！？；]*[」』]*/gu)??[text]){
@@ -35,8 +35,8 @@ export const chapters=original.map((ch,j)=>{
   const paragraphs=ch.paragraphs.flatMap(p=>divide(simplify(p)));
   return {num:j+1,volume:ch.volume==='1'?'上':'下',title:simplify(ch.title),paragraphs};
 });
-export function markup(text){
-  const tones=pronounce(text);
+export function markup(text,book){
+  const tones=pronounce(text,book);
   const parts=[];
   let prefix='';
   const chars=[...text];

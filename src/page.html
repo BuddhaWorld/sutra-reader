@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="zh-Hans">
+<html lang="zh-Hans" data-book="@CODE@" data-title="@TITLE@">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<title>地藏菩萨本愿经 · 简体注音本</title>
-<meta name="description" content="《地藏菩萨本愿经》上下两卷十三品，简体中文逐字注音。可离线阅读、查找经句、记住读到的位置。">
+<title>@TITLE@ · 简体注音本</title>
+<meta name="description" content="《@TITLE@》@SUMMARY@，简体中文逐字注音与逐段白话意译。可离线阅读、查找经句、记住读到的位置。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23795228'/%3E%3Cpath d='M16 25Q7 16 16 6Q25 16 16 25M16 25Q4 24 4 13Q15 15 16 25M16 25Q28 24 28 13Q17 15 16 25' stroke='%23ffe3ad' fill='none' stroke-width='1.5'/%3E%3C/svg%3E">
 <script type="application/xml" id="cbeta-header">
 @HEADER@
@@ -17,23 +17,24 @@
 <a href="#pages" class="skip">跳到正文</a>
 <header id="top">
   <div class="brand"><button data-action="contents" id="toggle" aria-label="显示或隐藏目录" title="目录">[[list]]</button><span class="brandline"></span>
-  <button id="title" data-action="book" aria-label="经目与版本说明">[[lotus]]<span>地藏菩萨本愿经</span></button></div>
+  <button id="title" data-action="book" aria-label="经目与版本说明">[[lotus]]<span class="full-name">@TITLE@</span><span class="short-name">@SHORT@</span></button></div>
   <nav aria-label="阅读工具">
     <button data-action="find" aria-label="搜索经文" title="搜索经文">[[search]]<span>搜索</span></button>
     <button data-action="marks" aria-label="阅读书签" title="书签">[[bookmark]]<span>书签</span></button>
     <button data-action="phonetic" class="phonetic" id="pinyin" aria-label="显示拼音" aria-pressed="true" title="显示或隐藏拼音"><b>拼</b><span>注音</span></button>
+    <button data-action="translate" id="translate" aria-label="逐段显示白话译文" aria-pressed="false" title="逐段对照译文，或选中经文查看本段白话"><b>译</b><span>对照</span></button>
     <button data-action="settings" title="阅读设置" aria-label="阅读设置">[[settings]]<span>设置</span></button>
     <span class="divider"></span>
     <button data-action="night" title="夜间模式" aria-label="夜间模式" aria-pressed="false" class="night">[[moon]][[sun]]</button>
     <button data-action="focus" title="专注阅读" aria-pressed="false" aria-label="专注阅读" class="focus">[[focus]]</button>
   </nav>
-  <div id="progress" role="progressbar" aria-label="本品进度" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+  <div id="progress" role="progressbar" aria-label="@UNIT@进度" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
 </header>
 <button class="scrim" aria-label="收起目录" data-action="dismiss" hidden></button>
 <aside id="contents" aria-label="经文目录">
-  <div class="tabtop"><h2>目录</h2><span>全十三品</span><button class="x" data-action="dismiss" aria-label="关闭目录">[[cross]]</button></div>
+  <div class="tabtop"><h2>目录</h2><span>@TOC@</span><button class="switchbook" data-action="library">[[book]]换经</button><button class="x" data-action="dismiss" aria-label="关闭目录">[[cross]]</button></div>
   <div class="toc">@CONTENTS@</div>
-  <button class="edition" data-action="book">[[info]] 底本与注音说明</button>
+  <button class="edition" data-action="book">[[info]] 底本、注音与白话说明</button>
 </aside>
 <main id="pages" tabindex="-1">
   @CHAPTERS@
@@ -41,12 +42,13 @@
 <div class="float">
   <button id="return" data-action="focus" hidden aria-label="退出专注阅读" title="退出专注阅读">[[focus]]</button>
   <button data-action="add" id="pin" aria-label="添加当前位置书签" title="添加当前位置书签">[[add]]</button>
-  <button data-action="up" hidden id="toTop" aria-label="回到本品开头" title="回到本品开头">[[up]]</button>
+  <button data-action="up" hidden id="toTop" aria-label="回到@UNIT@开头" title="回到@UNIT@开头">[[up]]</button>
 </div>
 <dialog id="panel" aria-labelledby="panelTitle">
   <div class="panel-top"><h2 id="panelTitle"></h2><button class="x" data-action="close" aria-label="关闭">[[cross]]</button></div>
   <div id="panelBody">
-    <div id="find" hidden><label class="searchbox">[[search]]<input id="query" type="search" autocomplete="off" placeholder="输入经文，搜索全部十三品" aria-label="搜索经文" maxlength="80"></label><div id="found" class="note" role="status"></div><div class="results" id="hits"></div></div>
+    <div id="library" hidden>@LIBRARY@<p class="note" id="offlineTip" hidden>离线换经时，请将三个 HTML 文件放在同一文件夹。</p></div>
+    <div id="find" hidden><label class="searchbox">[[search]]<input id="query" type="search" autocomplete="off" placeholder="搜索本经中的字词" aria-label="搜索经文" maxlength="80"></label><div id="found" class="note" role="status"></div><div class="results" id="hits"></div></div>
     <div id="marks" hidden><button class="wide" data-action="add">[[add]] 收藏当前段落</button><div id="saved" class="results"></div></div>
     <div id="settings" hidden>
       <fieldset><legend>纸色</legend><div class="row">
@@ -62,21 +64,30 @@
         <button data-gap="tight">紧凑</button><button data-gap="normal">适中</button><button data-gap="open">宽松</button>
       </div></fieldset>
       <label class="switch">显示拼音<input type="checkbox" id="showPy"></label>
+      <label class="switch">逐段显示白话译文<input type="checkbox" id="showTranslation"></label>
+      <label class="switch">选中经文时显示浮窗<input type="checkbox" id="selectionTip"></label>
+      <p class="note">选中经句可查看所在段的白话意译。触屏也可以轻点一段。按 Esc 或轻点空白处即可收起。</p>
       <label class="switch">专注阅读<input type="checkbox" id="zen"></label>
       <button class="wide" data-action="reset">恢复默认设置</button>
     </div>
     <div id="book" class="about" hidden>
-      <div class="bookplate">[[book]]<div><strong>地藏菩萨本愿经</strong><div>唐 · 实叉难陀 译　上下两卷</div></div></div>
-      <p>经文取自佛教电子佛典基金会（CBETA）《大正新修大藏经》第十三册第 412 号。依底本校订正文排印，保留全部十三品，不含校勘注。全文仅供非商业使用，原始文件头随本页保存。</p>
-      <p>简体显示使用 OpenCC 和常用异体字转换。第五品的“𨪏鏫”和“𫓧”分别显示为“蒺藜”和“斧”。少数长段按原标点分行。</p>
+      <div class="bookplate">[[book]]<div><strong>@TITLE@</strong><div>@AUTHOR@</div></div></div>
+      <button class="wide" data-action="library">[[book]] 切换经文</button>
+      <p>经文取自佛教电子佛典基金会（CBETA）@DESC@</p>
+      <p>依校订正文排印，使用 OpenCC 和常用异体字转换为简体。长段按原标点分行，不含校勘注。仅供非商业使用，原始文件头随本页保存。</p>
+      <p>白话部分为 AI 辅助整理的现代汉语意译，供理解段落大意，未经法师审定。原经与意译分开呈现，请以经文为准。</p>
       <p>拼音由程序生成，依据佛经世界已有读音记录和上下文校正。标注本调，疑问句末的“不”读 fǒu。不同诵读传统的读法可能有别，注音仅供参考。</p>
       <p>阅读位置、书签和偏好仅保存在当前浏览器。换设备或清除浏览器数据后无法同步。</p>
-      <a href="https://cbetaonline.dila.edu.tw/zh/T0412" rel="noopener noreferrer" target="_blank">查看电子底本 ↗</a>
-      <a id="offline" download="地藏菩萨本愿经·简体注音.html" href="index.html">下载离线版 ↓</a>
-      <button class="wide" data-action="restart">从第一品开始阅读</button>
+      <a href="https://cbetaonline.dila.edu.tw/zh/T@CODE@" rel="noopener noreferrer" target="_blank">查看电子底本 ↗</a>
+      <a id="offline" download="@FILE@" href="@FILE@">下载离线版 ↓</a>
+      <button class="wide" data-action="restart">@RESTART@</button>
     </div>
   </div>
 </dialog>
+<aside id="translation" aria-label="白话意译" hidden>
+  <div class="pop-head"><strong>白话意译</strong><span id="where"></span><small id="continuation" hidden>下滑阅读 ↓</small><button data-action="closeTranslation" class="x" aria-label="关闭译文">[[cross]]</button></div>
+  <div id="meaning" tabindex="0" aria-live="polite"></div>
+</aside>
 <div role="status" id="message" hidden></div>
 <script>@JS@</script>
 </body>

@@ -1,5 +1,6 @@
 // Mark the dictionary tone of 一 and 不. Interrogative 不 is handled separately.
 // Corrections affect phonetics only. No replacement characters are written into the base.
+import {pureChars,pureTerms} from './pure-tones.mjs';
 import {pinyin} from 'pinyin-pro';
 const fixed = {
   地藏:'dì zàng',虚空藏:'xū kōng zàng',菩萨:'pú sà',实叉难陀:'shí chā nán tuó',释迦牟尼:'shì jiā móu ní',忉利:'dāo lì',摩诃:'mó hē',
@@ -15,12 +16,16 @@ const fixed = {
 };
 const singles = {一:'yī',不:'bù',为:'wéi',阿:'ā',白:'bái',舍:'shě',幢:'chuáng',横:'hèng',华:'huā',行:'xíng',诤:'zhēng',渧:'dī',噉:'dàn',愍:'mǐn',攫:'jué',斫:'zhuó',畋:'tián',瞋:'chēn',缯:'zēng',尪:'wāng',瘵:'zhài',魇:'yǎn',蝮:'fù',癃:'lóng',瘖:'yīn',痖:'yǎ',恣:'zì',辄:'zhé',偈:'jì',娑:'suō',恚:'huì',悭:'qiān',蚖:'wán',咄:'duō',忤:'wǔ',傥:'tǎng',戟:'jǐ',碓:'duì',剉:'cuò',镬:'huò',醯:'xī',稼:'jià',槃:'pán',梵:'fàn',谛:'dì',婢:'bì',迦:'jiā',姊:'zǐ',镂:'lòu',诳:'kuáng',邃:'suì',阙:'quē',魅:'mèi',泔:'gān',咤:'zhà',龛:'kān',毗:'pí'};
 const rules=Object.entries(fixed).sort(([a],[b])=>a.length-b.length);
-export function pronounce(text){
+const pureRules=Object.entries({...fixed,...pureTerms}).sort(([a],[b])=>a.length-b.length);
+const pureDefault={...singles,...pureChars};
+export function pronounce(text,book='0412'){
+  const charsDict=book==='0412'?singles:pureDefault;
+  const wordRules=book==='0412'?rules:pureRules;
   const chars=Array.from(text);
   const tones=pinyin(text,{type:'array',toneSandhi:false,nonZh:'spaced',surname:'off'});
   if(tones.length!==chars.length)throw Error('字音错位 '+text.slice(0,12));
-  chars.forEach((c,i)=>{if(singles[c])tones[i]=singles[c]});
-  for(const [word,value] of rules){
+  chars.forEach((c,i)=>{if(charsDict[c])tones[i]=charsDict[c]});
+  for(const [word,value] of wordRules){
     const syl=value.split(' ');
     if(word.length!==syl.length)throw Error(word);
     for(let i=text.indexOf(word);i!==-1;i=text.indexOf(word,i+1))tones.splice([...text.slice(0,i)].length,syl.length,...syl);
