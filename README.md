@@ -1,36 +1,44 @@
-# 经文阅读 · 简体注音与白话对照
+# 佛典书库 · 简体注音本
 
-愿一切众生如亲临法会，智慧增长，业障消除，终究成佛。
+[打开书库](https://buddhaworld.github.io/sutra-reader/library.html)　·　[进入 3D 世界](https://buddhaworld.github.io/buddha-world/)　·　[BuddhaWorld 团队主页](https://buddhaworld.github.io/)
 
-[团队主页](https://buddhaworld.github.io/) · [佛经世界](https://buddhaworld.github.io/buddha-world/)
+> 愿一切众生如亲临法会，智慧增长，业障消除，终究成佛。
 
-| 阅读 | 收录内容 | 离线文件 | 底本 |
-| --- | --- | --- | --- |
-| [地藏菩萨本愿经](https://buddhaworld.github.io/sutra-reader/) | 上下两卷，十三品，274 段 | `index.html` | [大正藏 T0412](https://cbetaonline.dila.edu.tw/zh-tw/T0412) |
-| [佛说观无量寿佛经](https://buddhaworld.github.io/sutra-reader/guanjing.html) | 一卷，十六观与九品往生，118 段 | `guanjing.html` | [大正藏 T0365](https://cbetaonline.dila.edu.tw/zh-tw/T0365) |
-| [佛说阿弥陀经](https://buddhaworld.github.io/sutra-reader/mituojing.html) | 一卷，极乐庄严、执持名号与六方诸佛，28 段 | `mituojing.html` | [大正藏 T0366](https://cbetaonline.dila.edu.tw/zh-tw/T0366) |
+我们团队整理了 159 个《大正藏》底本，另为 10 个常读选篇设置独立入口。共 169 项，选篇不重复计卷。这里是一份常读书目，持续补充。
+
+## 从这里读起
+
+| 读本 | 篇目与版本 |
+| --- | --- |
+| [梁皇宝忏](https://buddhaworld.github.io/sutra-reader/lianghuang.html) | 《慈悲道场忏法》T1909，全十卷，按礼忏次第定位 |
+| [楞严经](https://buddhaworld.github.io/sutra-reader/lengyan.html) | T0945，全十卷。可单读[念佛圆通章](https://buddhaworld.github.io/sutra-reader/dashizhi.html)、[耳根圆通章](https://buddhaworld.github.io/sutra-reader/ergen.html)与[楞严咒](https://buddhaworld.github.io/sutra-reader/lengyanzhou.html) |
+| [妙法莲华经](https://buddhaworld.github.io/sutra-reader/fahua.html) | 鸠摩罗什译，T0262，七卷二十八品。另有[普门品](https://buddhaworld.github.io/sutra-reader/pumen.html) |
+| [净土五经一论](https://buddhaworld.github.io/sutra-reader/library.html?set=five) | [无量寿经](https://buddhaworld.github.io/sutra-reader/wuliangshou.html)、[观无量寿佛经](https://buddhaworld.github.io/sutra-reader/guanjing.html)、[阿弥陀经](https://buddhaworld.github.io/sutra-reader/mituojing.html)、[普贤行愿品](https://buddhaworld.github.io/sutra-reader/puxian.html)、[念佛圆通章](https://buddhaworld.github.io/sutra-reader/dashizhi.html)、[往生论](https://buddhaworld.github.io/sutra-reader/wangshenglun.html) |
+| [无量寿经五译](https://buddhaworld.github.io/sutra-reader/library.html?set=versions) | 汉、吴、曹魏、唐、宋五译。唐译取《大宝积经》第五会。王日休的会集本在[净土系列](https://buddhaworld.github.io/sutra-reader/library.html?set=pure)另列 |
+| [地藏菩萨本愿经](https://buddhaworld.github.io/sutra-reader/) | 实叉难陀译，T0412，上下两卷十三品，沿用原入口 |
+| [更多常诵经典](https://buddhaworld.github.io/sutra-reader/library.html?set=usual) | 心经、金刚经、药师经、八大人觉经、大悲咒等 |
 
 ## 阅读与对照
 
-- 在电脑上拖选经句，或在触屏上轻点一段，就能看到这一段的简体白话意译。选取跨越多个段落时会依次显示相关译文。长译文可在浮窗内滚动。按 Esc、点关闭或点外部即可收起。
-- 点「译」可将白话逐段排在原文下方，再点一次恢复诵读版。只想安静诵读时，可在「设置」关闭选中文字时的浮窗。点「拼」可开关注音。
-- 点左上角目录跳转，点「换经」切换三部经。电脑上按左右方向键切换品目或定位到下一节，按 `/` 搜索原经，按 Esc 退出专注阅读。
-- 横屏时正文铺满可用宽度。可调字号、行距、字体和纸色，可选暖纸、青竹、深夜三种配色。
-- 每部经可单独下载，直接用浏览器打开。将三个 HTML 按原名放在同一文件夹就能离线换经。页面用浏览器本地存储分别记录各经的书签、进度和偏好，清除浏览器数据会丢失记录，部分浏览器对本地文件有限制。选中的内容不会发往翻译服务。
+- 按经名、品名、译者、藏经编号或拼音找书。试试「楞严经卷五」「普门品」「第十八愿」「T1909」。选择书名旁的爱心收藏整部，阅读器内的书签记录具体段落。
+- 按 `/` 搜索。电脑上使用左右方向键切换卷、品或段目。设置中可以调整字号、行距、字体和纸色，切换专注阅读、暖纸、青竹或夜间模式。
+- 选中文句，触屏上也可轻点段落，查看所在段的解释。标有「逐段白话」的八项可用「译」对照。《无量寿经》的四十八愿和三辈往生有选段白话。《法华经》逐品、《楞严经》和《梁皇宝忏》逐卷有导读。其他篇目用「释」查看已收录的词释或导读，部分段落尚无白话。
+- 阅读位置、收藏、书签与设置保存在当前浏览器，清除浏览器数据后会丢失。离线打开文件时，不同浏览器对本地存储的共享范围有不同限制。
+- 离线使用时，保留 `library.html`、各读本 HTML 及 `assets/` 在同一目录。各本的正文、拼音和已收录的释义都在单个文件内，长篇用 JavaScript 按卷排印，无需联网请求翻译服务。3D 世界另行在线打开。
 
-## 底本与编校
+## 版本与编校
 
-经文取自本项目所用的佛教电子佛典基金会（CBETA）《大正新脩大藏经》XML。按校订正文提取，保留经文，略去校勘注。《观经》不含卷前《御制无量寿佛赞》，《阿弥陀经》不含卷后另附的咒及附记。两经的目录小标题供定位，正文整卷连读。原始 XML 与各 HTML 内均保留相应底本文件头。依底本授权说明，电子经文仅供非商业使用，分发时须保留文件头。
+原文来自[佛教电子佛典基金会 CBETA](https://cbeta.org/) 整理的《大正新脩大藏经》，使用 [XML P5a](https://github.com/cbeta-git/xml-p5a) 和 [CBETA 外字资料](https://github.com/cbeta-org/cbeta_gaiji)。每页的版本说明附底本链接，保留对应 XML 文件头。原文及改编的电子读本依 [CBETA 版权声明](https://cbeta.org/copyright) 和 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans) 提供。请保留署名、原始文件头与授权说明，限非商业使用，以相同方式分享。
 
-使用 OpenCC 转为简体，并将部分异体字改为常用字形。例如「𨪏鏫」写作「蒺藜」，「𫓧」写作「斧」。人名中的「目乾连」保留「乾」。少数长段在原标点处分行，页面不另加段名打断经文。
+正文取校订读法，以 OpenCC 和字形对照表转为简体，长段按标点分行。省略校勘注、部分序跋、卷尾附记等，保留礼忏底本的行仪提示。目录中有为方便查找增设的段名。《观经》略去卷前的赞，《阿弥陀经》略去另附的咒和附记。异译、会集本及独立节选分别标注。经文、偈颂和咒语的字句、分段与不同流通课诵本可能有别。
 
-拼音以 pinyin-pro 生成，本调为主。多音字和佛教用语参考[佛经世界的读音记录](https://github.com/BuddhaWorld/buddha-world/blob/main/scripts/speech-pronunciation.mjs)、[地藏经注音本](https://www.dazangjing.org/zhuyin/dizangjing.html)、[观经注音本](https://www.dazangjing.org/zhuyin/fushuoguanwuliangshoufojing.html)与[阿弥陀经注音本](https://www.dazangjing.org/zhuyin/amituojing-yg.html)核对。不同诵读传统可能有异读。
+注音由 pinyin-pro 辅助生成，以普通话本调为主，结合[佛经世界的读音记录](https://github.com/BuddhaWorld/buddha-world/blob/main/scripts/speech-pronunciation.mjs)和专名词表修订。部分读音取自 [Unicode Unihan](https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip)，附[许可说明](src/shelf/UNICODE-LICENSE.txt)。罕见字缺可靠读音时保留原字，注音留空。咒语的拼音仅供认读汉字，诵读可依所学传承。
 
-白话部分是根据每段经文用 AI 辅助整理的现代汉语意译，供理解段落大意，未经法师审定。专名和部分佛教术语沿用原文，叙述以经中说法为准。如发现读音、排版或白话有误，欢迎在 [Issues](https://github.com/BuddhaWorld/sutra-reader/issues) 附上经名、原句与建议。
+白话、导读与词语解释由 AI 辅助整理，未经法师审定。请以底本为准。[反馈校勘、注音或排版问题](https://github.com/BuddhaWorld/sutra-reader/issues)时，请注明经名、卷次和原句。
 
-## 重新生成
+## 本地构建
 
-直接阅读无需安装。开发使用 Node.js 22 或更新版本及 Python 3。
+安装 Node.js 20 或更高版本和 Python 3.9 或更高版本。项目根目录运行以下命令。
 
 ```sh
 npm ci
@@ -38,6 +46,7 @@ npm run build
 npm test
 ```
 
-- `src/vernacular/` 下每行对应一个原文阅读段。《地藏经》按品分文件，另两部按经分文件。调整原文分段时请同时核对相应意译。
-- `src/pronunciation.mjs` 和 `src/pure-tones.mjs` 保存注音规则。`src/library.mjs` 定义经目和卷内目录。
-- 测试检查底本校验值与文件头、正文 26,303 个汉字的注音覆盖、关键读音、420 段文字和意译的配对、各目录入口及链接。自动检查不判断译文义理。
+- `src/shelf/books.txt` 列出新增经目与别名。`src/shelf/editions/` 包含新增底本的 gzip 压缩 XML。原有三部的 XML 在 `src/`。构建不需要重新下载底本。
+- `src/vernacular/` 和 `src/shelf/guides.mjs` 存放白话与导读。修改分段时请逐段复核配对。
+- 书库由 `src/shelf/catalog.mjs` 生成。如果同级目录有包含书库标记的 `homepage/index.html`，构建会同步其中的读经区和对应的样式、脚本。
+- 自动检查覆盖卷次、目录锚点、选篇与整部的对应关系、文件头、原文计数、拼音和白话配对。义理与诵读传统仍需人工校订。

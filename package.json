@@ -3,8 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node src/build.mjs",
-    "test": "node src/test.mjs"
+    "build": "node src/build.mjs && node src/shelf/run.mjs",
+    "test": "node src/test.mjs && node src/shelf/test.mjs"
   },
   "dependencies": {
     "opencc-js": "1.0.5",

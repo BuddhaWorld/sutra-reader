@@ -1,0 +1,952 @@
+<!doctype html>
+<html lang="zh-Hans" data-book="1969B" data-title="乐邦遗稿">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>乐邦遗稿 · 简体注音本</title>
+<meta name="description" content="《乐邦遗稿》二卷，简体中文逐字注音与随文词释。可离线阅读、查找经句、记住读到的位置。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23795228'/%3E%3Cpath d='M16 25Q7 16 16 6Q25 16 16 25M16 25Q4 24 4 13Q15 15 16 25M16 25Q28 24 28 13Q17 15 16 25' stroke='%23ffe3ad' fill='none' stroke-width='1.5'/%3E%3C/svg%3E">
+<script type="application/xml" id="cbeta-header">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title level="s">Taishō Tripiṭaka</title>
+      <title level="s" xml:lang="zh-Hant">大正新脩大藏經</title>
+      <title level="m" xml:lang="zh-Hant">樂邦遺稿</title>
+      <title>Taishō Tripiṭaka, Electronic version, No. 1969B 樂邦遺稿</title>
+      <title xml:lang="zh-Hant">大正新脩大藏經數位版, No. 1969B 樂邦遺稿</title>
+      <author>宋 宗曉編</author>
+      <respStmt>
+        <resp>Electronic Version by</resp>
+        <name>CBETA</name>
+      </respStmt>
+    </titleStmt>
+    <editionStmt>
+      <edition>XML TEI P5a</edition>
+    </editionStmt>
+    <extent>2卷</extent>
+    <publicationStmt>
+      <idno type="CBETA">
+        <idno type="canon">T</idno>.<idno type="vol">47</idno>.<idno type="no">1969B</idno>
+      </idno>
+      <distributor>
+        <name>財團法人佛教電子佛典基金會 (CBETA)</name>
+        <address>
+          <addrLine><email>service@cbeta.org</email></addrLine>
+        </address>
+      </distributor>
+      <availability>
+        <p>Available for non-commercial use when distributed with this header intact.</p>
+      </availability>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>大正新脩大藏經</bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <projectDesc>
+      <p xml:lang="en" cb:type="ly">Text as provided by Mr. Hsiao Chen-Kuo, Text as provided by Anonymous from USA, Punctuated text as provided by Mr. Li Ming-Fang</p>
+      <p xml:lang="zh-Hant" cb:type="ly">蕭鎮國大德提供，北美某大德提供，李明芳大德提供新式標點</p>
+    </projectDesc>
+    <editorialDecl>
+      <punctuation resp="CBETA"><p>新式標點</p></punctuation>
+    </editorialDecl>
+    <tagsDecl>
+      <namespace name="http://www.tei-c.org/ns/1.0">
+        <tagUsage gi="rdg">
+          <listWit>
+            <witness xml:id="wit.orig">【大】</witness>
+            <witness xml:id="wit.cbeta">【CB】</witness>
+          </listWit>
+        </tagUsage>
+      </namespace>
+    </tagsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident="en">English</language>
+      <language ident="zh-Hant">Chinese (Traditional)</language>
+    </langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change when="2013-05-20">
+      <name>CW</name><name>Ray Chou 周邦信</name>P4 to P5 conversion by p4top5a.py, intended for publication
+    </change>
+    <change when="2000-08-10T15:07:46">
+      CW (ed.) Created initial TEI XML version with BASICX.BAT (00/01/24)
+    </change>
+  </revisionDesc>
+</teiHeader>
+</script>
+<style>:root{
+  --paper:#faf6eb;--rail:#f4efe2;--panel:#fffbf3;--ink:#352e22;--tone:#785736;--muted:#756b58;
+  --accent:#8a5723;--line:#dfd7c4;--select:#eadebf;--bar:#faf6ebf5;--hit:#f8dc8b;--shadow:0 8px 40px rgba(60,47,18,.09);
+  --song:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif;
+  --hei:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  --kai:Kaiti,"Kaiti SC",STKaiti,"KaiTi_GB2312","FangSong",var(--song);
+  --text:var(--song);--size:26px;--pace:2.52;--plain:2.04;--head:70px;--side:clamp(238px,20vw,302px);color-scheme:light;
+}
+:root[data-theme=green]{--paper:#e8efe6;--bar:#e8efe6f7;--rail:#dfe9dd;--panel:#f2f7ef;--ink:#24392d;--tone:#42634f;--accent:#346144;--muted:#536859;--line:#c1d1c2;--select:#cbdfca;--hit:#ffdf90}
+:root[data-theme=dark]{--paper:#191e22;--bar:#191e22f7;--rail:#151a1d;--panel:#23292c;--ink:#e0dcd0;--tone:#c3aa87;--accent:#e7c389;--muted:#aba99f;--line:#394044;--select:#393a32;--hit:#5d4925;--shadow:0 12px 28px #05050830;color-scheme:dark}
+:root[data-gap=tight]{--pace:2.16;--plain:1.7}
+:root[data-gap=open]{--pace:2.94;--plain:2.48}
+:root[data-font=hei]{--text:var(--hei)}
+:root[data-font=kai]{--text:var(--kai)}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:var(--paper);overflow-anchor:none}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 var(--hei);min-height:100vh}
+button,input,select{font:inherit;color:inherit;accent-color:var(--accent)}
+a{color:var(--accent);text-underline-offset:.25em}
+a,button,input{-webkit-tap-highlight-color:transparent}
+button{font-size:15px;cursor:pointer;padding:0 12px;display:inline-flex;align-items:center;justify-content:center;gap:8px;background:none;border:0;border-radius:8px;min-height:40px;white-space:nowrap}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+h1:focus,main:focus{outline:none}
+button:disabled{cursor:default;opacity:.45}
+[hidden]{display:none!important}
+.skip{position:fixed;top:-20rem;left:1rem;background:var(--panel);z-index:40;padding:1em}
+.skip:focus{top:1rem}
+.icon{height:21px;width:21px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.65;flex-shrink:0;vertical-align:middle}
+#top,.brand,nav,.tabtop,.panel-top,.row,.scale,.switch,.bookplate,.searchbox,footer{display:flex;align-items:center}
+#top{height:var(--head);background:var(--bar);border-bottom:1px solid var(--line);padding:0 clamp(16px,3.1vw,58px);justify-content:space-between;position:sticky;top:0;z-index:10;backdrop-filter:blur(12px)}
+.brand{gap:12px}
+.brandline,.divider{height:21px;width:1px;background:var(--line);margin-inline:6px}
+#toggle,.night,.focus,.x{min-width:40px;padding:0 8px}
+#title{color:var(--ink);font:600 21px/1 var(--song);letter-spacing:.07em;gap:10px;padding:0 4px}
+#title .icon{width:32px;height:32px;color:var(--accent);stroke-width:1.15}
+nav{gap:4px}
+nav>button{color:var(--muted)}
+nav button[aria-pressed=true],.row [aria-pressed=true]{color:var(--accent);background:var(--select)}
+nav b{font:500 18px/1 var(--song);border:1.3px solid currentColor;border-radius:5px;padding:1px;font-size:15px}
+.night[aria-pressed=false] svg+svg,.night[aria-pressed=true] svg:first-child{display:none}
+#progress{position:absolute;bottom:-1px;left:0;width:0;height:2px;background:var(--accent);pointer-events:none}
+#contents{position:fixed;z-index:7;top:var(--head);left:0;bottom:0;width:var(--side);background:var(--rail);display:flex;flex-direction:column;gap:4px;padding:clamp(16px,3vh,38px) 20px 15px;border-right:1px solid var(--line);overflow:auto;scrollbar-width:thin;overscroll-behavior:contain}
+.tabtop{padding:0 12px 6px;gap:14px}
+.tabtop span,.note{font-size:13px;color:var(--muted)}
+.tabtop .x{margin-left:auto;display:none}
+h2{font:600 22px/1.6 var(--song);margin:0;letter-spacing:.07em}
+.group{display:flex;gap:15px;align-items:center;font-size:13px;color:var(--tone);margin:clamp(8px,1.6vh,22px) 13px 7px;letter-spacing:.13em}
+.group:after{content:'';height:1px;background:var(--line);flex:1}
+.toc a,.edition{display:flex;align-items:center;padding:2px 13px;gap:13px;min-height:clamp(37px,5.1vh,49px);border-radius:7px;text-decoration:none;font-size:15px;color:var(--ink)}
+.toc a span{font:14px/1 Georgia,serif;font-variant-numeric:tabular-nums;color:var(--muted);width:1.4em}
+.toc [aria-current]{background:var(--select);color:var(--accent);font-weight:600}
+.toc [aria-current] span{color:var(--accent)}
+.edition{border-top:1px solid var(--line);border-radius:0;justify-content:flex-start;color:var(--muted);font-size:14px;margin-top:auto;padding:18px 10px 5px}
+.edition svg{width:17px}
+main{margin-left:var(--side);padding:0 clamp(60px,3.2vw,76px) 10vh;position:relative}
+.chapter{width:100%}
+@media(min-width:761px){
+  .passages p{text-align:justify;text-align-last:start;text-justify:inter-character}
+}
+.chapter-head{text-align:center;padding:clamp(44px,7.3vh,86px) 0 20px}
+.vol{font:500 16px/1.6 var(--song);color:var(--accent);letter-spacing:.21em}
+h1{font:600 clamp(29px,2.64vw,42px)/1.4 var(--song);margin:25px 0 17px;text-wrap:balance}
+h1 ruby{padding:0 .045em;min-width:1.33em;vertical-align:middle}
+h1 rt{font-size:.395em}
+.author{color:var(--muted);font:15px/1.65 var(--song);letter-spacing:.15em}
+.ornament{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:28px;color:var(--accent);opacity:.8}
+.ornament:before,.ornament:after{content:'';width:96px;height:1px;background:linear-gradient(90deg,transparent,currentColor);opacity:.52}
+.ornament:after{transform:rotate(180deg)}
+.ornament .icon{width:27px;height:27px;stroke-width:1.15}
+.passages{font:400 var(--size)/var(--pace) var(--text);overflow-wrap:anywhere;text-align:start;line-break:strict}
+.passages p{margin:0 0 .7em;text-indent:0;position:relative;scroll-margin-top:calc(var(--head) + 14px)}
+ruby{display:inline-flex;flex-direction:column-reverse;vertical-align:1.08em;justify-content:center;align-items:center;text-align:center;line-height:1.2;min-width:1.54em;padding:0 .108em;letter-spacing:normal}
+rt{display:block;color:var(--tone);font:400 max(.53em,12px)/1.22 -apple-system,"Helvetica Neue","Arial","PingFang SC",sans-serif;white-space:nowrap;letter-spacing:0;margin-bottom:.22em;user-select:none;-webkit-user-select:none}
+.unit{white-space:nowrap}
+.plain rt{display:none}
+.plain ruby{display:inline;min-width:0;padding:0;letter-spacing:.07em;line-height:inherit;vertical-align:baseline}
+.plain .passages{line-height:var(--plain)}
+.plain h1{letter-spacing:.12em}
+.plain h1 ruby{letter-spacing:.12em}
+.plain .passages p:not(:first-child){text-indent:2em}
+ruby.hit{border-radius:.17em;background:var(--hit)}
+p.marked:before{content:"";position:absolute;left:-19px;top:.36em;width:10px;height:18px;background:var(--accent);clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%)}
+footer{padding:28px 0 12px;border-top:1px solid var(--line);margin-top:54px;justify-content:space-between;color:var(--accent)}
+footer .middle{color:var(--muted);font-size:14px}
+footer>span{width:70px}
+.float{position:fixed;bottom:max(28px,env(safe-area-inset-bottom));right:clamp(8px,calc(3.2vw - 52px),20px);display:grid;gap:10px}
+.float button{border:1px solid var(--line);background:var(--bar);color:var(--tone);border-radius:50%;padding:0;width:44px;height:44px;box-shadow:0 3px 15px #20180c08}
+.float button.active{color:var(--panel);background:var(--accent)}
+body.fold main,body.zen main{margin-left:0}
+body.fold #contents,body.zen #contents,body.zen #top,body.zen #pin,body.zen #toTop{display:none}
+body.zen #return{opacity:.72}
+.scrim{position:fixed;inset:0;z-index:15;background:#15151077;border-radius:0}
+dialog{background:var(--panel);color:var(--ink);padding:0;width:min(430px,calc(100% - 32px));max-height:min(760px,90dvh);border:1px solid var(--line);border-radius:19px;box-shadow:var(--shadow);overscroll-behavior:contain}
+dialog::backdrop{background:rgba(22,21,15,.36);backdrop-filter:blur(2px)}
+html:has(dialog[open]),html:has(.scrim:not([hidden])){overflow:hidden}
+.panel-top{justify-content:space-between;top:0;z-index:1;position:sticky;background:var(--panel);padding:18px 18px 12px 26px}
+#panelBody{padding:0 26px 26px}
+fieldset{margin:0 0 20px;min-width:0;padding:0;border:0}
+legend{margin-bottom:10px;padding:0;color:var(--muted);font-size:14px}
+.row,.scale{gap:8px}
+.row button,.scale button,.wide{border:1px solid var(--line);min-height:44px}
+.row button{flex:1;padding:0 7px;font-size:16px}
+.row [aria-pressed=true]{border-color:var(--accent)}
+.row i{width:16px;height:16px;border-radius:100%;border:1px solid #9996}
+i.paper{background:#faf6eb}i.green{background:#d1e1cd}i.dark{background:#191e22}
+button[data-font=song]{font-family:var(--song)}
+button[data-font=kai]{font-family:var(--kai);font-size:19px}
+.scale input{flex:1;min-width:0;cursor:pointer}
+.scale button{width:44px;font-family:var(--song)}
+.scale button:last-child{font-size:23px}
+output{color:var(--accent);margin-left:10px}
+.switch{justify-content:space-between;margin-block:13px;cursor:pointer}
+.switch input{width:20px;height:20px}
+.wide{width:100%;color:var(--accent);margin-top:6px}
+.bookplate{color:var(--tone);gap:16px;padding:19px;background:var(--rail);border-radius:10px;font-size:13px}
+.bookplate strong{display:block;font:600 20px/1.5 var(--song)}
+.bookplate svg{width:33px;height:33px}
+.about p{line-height:1.85;font-size:15px}
+.about .wide{margin-top:25px}
+.searchbox{padding:0 12px;gap:10px;background:var(--paper);border-radius:9px;border:1px solid var(--line);color:var(--muted)}
+.searchbox input{flex:1;min-width:0;border:0;background:none;height:48px;color:var(--ink);outline:none}
+.searchbox:focus-within{border-color:var(--accent)}
+.note{margin:14px 0 8px}
+.entry{display:flex;border-bottom:1px solid var(--line);gap:10px;align-items:center}
+.entry>button:first-child{display:block;width:100%;text-align:left;white-space:normal;font:17px/1.7 var(--song);padding:14px 5px}
+.entry small{display:block;color:var(--accent);font:13px/1.55 var(--hei);margin-bottom:4px}
+.entry mark{background:var(--hit);color:inherit}
+#message{position:fixed;bottom:max(72px,10vh);left:50%;transform:translateX(-50%);z-index:29;color:var(--panel);background:var(--ink);padding:12px 20px;border-radius:9px;font-size:14px;box-shadow:var(--shadow);width:max-content;max-width:85%;pointer-events:none}
+@media(hover:hover){
+  button:hover,.toc a:hover{background:var(--select);color:var(--accent)}
+  .float button:hover{border-color:var(--accent)}
+}
+@media(max-width:1050px){
+  #contents{display:none;top:0;z-index:20;width:min(308px,85vw);box-shadow:var(--shadow)}
+  body.drawer #contents{display:flex}
+  .tabtop .x{display:inline-flex}
+  main{margin:0}
+  #top{padding-inline:20px}
+}
+@media(max-width:760px){
+  :root{--head:60px;--size:23px}
+  #top{padding-inline:8px}
+  #title{font-size:17px;letter-spacing:.02em}
+  nav{gap:0}
+  nav>button,#toggle{padding:0;min-width:40px;height:44px}
+  nav>button span,.brandline,.divider,.focus,#title .icon{display:none}
+  .brand{gap:0}
+  main{padding-inline:clamp(19px,5.4vw,40px);padding-bottom:112px}
+  .chapter-head{padding:38px 0 15px}
+  .vol{font-size:14px;letter-spacing:.13em}
+  h1{font-size:clamp(18px,5.72vw,31px);margin:21px 0 14px}
+  h1 ruby{min-width:1.34em}
+  h1 rt{font-size:max(10px,.435em)}
+  .author{font-size:13px;letter-spacing:.055em}
+  .ornament{margin-top:20px}
+  .ornament:before,.ornament:after{width:68px}
+  .ornament .icon{width:23px;height:23px}
+  .passages p{margin-bottom:.65em}
+  .passages ruby{min-width:1.42em}
+  .passages rt{font-size:max(.51em,12px)}
+  .plain .passages ruby{min-width:0}
+  p.marked:before{left:-14px;width:7px;height:14px}
+  .float{right:14px;bottom:calc(10px + env(safe-area-inset-bottom));display:flex}
+  #pin{display:none}
+  .float button{width:39px;height:39px;min-height:39px;opacity:.88}
+  footer button{font-size:14px;padding:0 4px;gap:0}
+  footer .middle{font-size:12px}
+  footer svg{width:16px}
+}
+@media(max-width:420px){
+  nav .night{display:none}
+  .passages ruby{min-width:1.39em}
+  .passages rt{font-size:max(.53em,12px)}
+  .chapter-head{padding-top:32px}
+  #panelBody{padding:0 19px 22px}
+}
+@media(max-width:355px){
+  #title{font-size:15px}
+  nav>button,#toggle{min-width:36px}
+  #top{padding:0 3px}
+  .row button{font-size:14px;gap:4px}
+}
+@media print{
+  :root{--ink:black!important;--paper:white!important;--tone:#444!important;--size:15pt!important;--side:0}
+  #top,#contents,.float,footer,dialog,#message,.scrim,.skip{display:none!important}
+  .chapter[hidden]{display:block!important}
+  main{padding:0}
+  .chapter{break-before:page}
+  .chapter-head{break-after:avoid}
+  p{orphans:2;widows:2}
+}
+
+#offline{display:inline-block;margin:0 0 0 1em}#offline[hidden]{display:none}
+
+/* 经目与卷内定位 */
+.short-name{display:none}
+.tabtop{gap:9px;padding-inline:8px;flex-shrink:0}
+.tabtop .x{margin-left:0}
+.switchbook{color:var(--accent);min-height:34px;margin-left:auto;font-size:14px;gap:5px;padding:0 5px}
+.switchbook svg{width:17px}
+.toc .grades{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin:2px 0 10px}
+.grades a{font-size:13px;justify-content:center;padding:0;min-height:35px;color:var(--tone);white-space:nowrap}
+#library a{display:flex;gap:14px;padding:18px 12px;align-items:center;text-decoration:none;color:var(--ink);border-radius:11px;margin-top:5px}
+#library a:is(:hover,[aria-current]){background:var(--rail)}
+#library svg{color:var(--accent)}
+#library svg:first-child{width:28px;height:28px;stroke-width:1.25}
+#library svg:last-child{margin-left:auto;width:16px}
+#library strong{font:600 19px/1.6 var(--song)}
+#library small{display:block;font-size:13px;color:var(--muted)}
+/* 与原经独立排版，原文始终可选中 */
+.gloss{display:none}
+.parallel .gloss{display:block;line-height:1.92;font-family:var(--hei);font-size:clamp(16px,.78em,32px);padding:.75em 1em;background:var(--rail);margin:-.4em 0 1.45em;border-radius:0 9px 9px 0;border-left:2px solid var(--tone)}
+.gloss b{color:var(--accent);margin-right:.9em;font-size:.85em;font-weight:600}
+.passages ::selection{background:var(--select);color:var(--ink)}
+.passages p:is(.arrived,.reading){background:color-mix(in srgb,var(--select) 40%,transparent);box-shadow:0 0 0 .17em color-mix(in srgb,var(--select) 40%,transparent);border-radius:.15em}
+#translation{position:fixed;z-index:14;display:flex;flex-direction:column;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:15px;box-shadow:0 9px 38px #26190026;overflow:hidden}
+.pop-head{display:flex;gap:12px;align-items:center;margin:0 8px 0 21px;padding:4px 0;flex-shrink:0}
+.pop-head strong{color:var(--accent);font:600 17px/1.45 var(--song);white-space:nowrap}
+#where{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--muted)}
+.pop-head button{margin-left:auto;color:var(--muted)}
+#meaning{min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;font-size:clamp(17px,calc(var(--size)*.72),26px);line-height:1.88;padding:0 21px 17px}
+#meaning p{margin:0}
+#meaning p+p{padding-top:.85em;margin-top:.85em;border-top:1px solid var(--line)}
+#meaning:focus-visible{outline:1px solid var(--accent);outline-offset:-2px}
+@media(max-width:960px){
+  nav>button span{display:none}
+  nav>button{padding-inline:9px}
+}
+@media(max-width:760px){
+  nav>button{padding:0}
+  .pop-head{margin-left:17px}
+  #meaning{padding:0 17px 14px}
+  .parallel .gloss{padding:.65em .8em}
+}
+@media(max-width:455px){
+  nav .night{display:none}
+}
+@media(max-width:409px){
+  #title .full-name{display:none}
+  #title .short-name{display:inline}
+}
+@media(max-width:355px){
+  #library a{gap:8px;padding-inline:6px}
+  #library strong{font-size:17px}
+  .tabtop{padding-inline:0;gap:6px}
+}
+@media print{#translation{display:none!important}.passages p{box-shadow:none!important;background:none!important}}
+
+#continuation{white-space:nowrap;font-size:12px;color:var(--accent)}
+#translation:has(#continuation:not([hidden])) #meaning{mask-image:linear-gradient(black calc(100% - 18px), transparent)}
+@media(max-width:420px){.pop-head{gap:8px}.pop-head strong{font-size:16px}}
+#contents .toc{min-height:0;position:relative;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
+#contents .edition{flex-shrink:0}
+@media(max-height:350px){#contents .edition{display:none}}
+.brand,#title,#title span{min-width:0}
+#title span{overflow:hidden;text-overflow:ellipsis;line-height:1.32}
+nav,.brandline,#toggle{flex-shrink:0}
+.shelf-back{display:flex;align-items:center;gap:9px;text-decoration:none;border-top:1px solid var(--line);padding:16px 10px 6px;margin-top:auto;font-size:15px;flex-shrink:0}
+.shelf-back svg{width:18px}.shelf-back svg:last-child{margin-left:auto;width:15px}
+#contents .edition{margin-top:0;padding:4px 10px;border:none;font-size:13px}
+.toc a.part{min-height:36px;padding:6px 10px 6px 29px;font-size:14px;line-height:1.58;color:var(--muted);position:relative;overflow-wrap:anywhere}
+.toc a.part[aria-current]{background:transparent;color:var(--accent)}.toc a.part:hover{color:var(--accent)}
+.toc a.part[aria-current]:before{content:"";width:5px;height:5px;border-radius:100%;position:absolute;left:15px;top:15px;background:var(--accent)}
+.toc a.vol-link{font-weight:600;margin-top:4px;overflow-wrap:anywhere}
+.passages h2{font:600 clamp(19px,.95em,36px)/1.9 var(--text);margin:1.7em auto .9em;text-align:center;color:var(--accent);letter-spacing:.06em}
+.passages h2:first-child{margin-top:.25em}
+.passages h2 ruby{min-width:1.4em;vertical-align:middle}
+.passages .verse{white-space:pre-line;text-align:start;text-indent:0!important}
+.passages .gloss{white-space:pre-line}
+#meaning p{white-space:pre-line}
+.guide{display:none}
+.parallel .guide{display:block;background:var(--rail);padding:.85em 1.15em;border-radius:9px;font:400 clamp(16px,calc(var(--size) * .76),26px)/1.95 var(--hei);margin:0 auto 1.6em;text-align:start}
+.guide b{color:var(--accent);margin-right:1em;font-weight:500}
+@media(max-height:450px){#contents .shelf-back{padding-top:7px}}
+@media(max-width:760px){.tabtop{padding-inline:2px;gap:6px}.tabtop h2{font-size:20px}}
+
+a.switchbook{display:flex;align-items:center;text-decoration:none;white-space:nowrap}
+a.switchbook .icon{margin-right:4px}
+#contents .tabtop{align-items:center}
+#contents .tabtop h2{flex-shrink:0}
+#contents .tabtop>span{font-size:12px}
+#book p a{display:inline;margin:0}
+</style>
+</head>
+<body>
+<svg aria-hidden="true" style="display:none" xmlns="http://www.w3.org/2000/svg"><symbol id="i-lotus" viewBox="0 0 24 24"><path d="M12 20C5 20 2.5 16 1 10c6 .5 9 3 11 10Zm0 0c7 0 9.5-4 11-10-6 .5-9 3-11 10Zm0-1c-4.2-4.2-4.5-10.1 0-16 4.5 5.9 4.2 11.8 0 16ZM4.9 10.8 4.2 6a16 16 0 0 1 4.9 3m5.8 0c1.6-1.4 3.1-2.4 4.9-3l-.7 4.8M4 20c4 2.1 12 2.1 16 0"/></symbol><symbol id="i-list" viewBox="0 0 24 24"><path d="M9 5h12M9 12h12M9 19h12M3 5h.8M3 12h.8M3 19h.8"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol><symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 3.5h12v17l-6-4-6 4z"/></symbol><symbol id="i-add" viewBox="0 0 24 24"><path d="M6 3.5h12v17l-6-4-6 4zM12 6.8v6m-3-3h6"/></symbol><symbol id="i-settings" viewBox="0 0 24 24"><path d="M3 7h3m4 0h11M3 17h11m4 0h3"/><circle cx="8" cy="7" r="2.5"/><circle cx="16" cy="17" r="2.5"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M2 5q5-2 10 1.3Q17 3 22 5v14q-5-2-10 1.3Q7 17 2 19zM12 6.3v14"/></symbol><symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.8 14.7A9 9 0 0 1 9.3 3.2 9 9 0 1 0 20.8 14.7Z"/></symbol><symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol><symbol id="i-cross" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol><symbol id="i-left" viewBox="0 0 24 24"><path d="m14 5-7 7 7 7"/></symbol><symbol id="i-right" viewBox="0 0 24 24"><path d="m10 5 7 7-7 7"/></symbol><symbol id="i-up" viewBox="0 0 24 24"><path d="m5 14 7-7 7 7"/></symbol><symbol id="i-focus" viewBox="0 0 24 24"><path d="M9 4H4v5m0 6v5h5m6 0h5v-5m0-6V4h-5"/></symbol><symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.25"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol></svg>
+<a href="#pages" class="skip">跳到正文</a>
+<header id="top">
+  <div class="brand"><button data-action="contents" id="toggle" aria-label="显示或隐藏目录" title="目录"><svg class="icon" aria-hidden="true"><use href="#i-list"/></svg></button><span class="brandline"></span>
+  <button id="title" data-action="book" aria-label="经目与版本说明"><svg class="icon" aria-hidden="true"><use href="#i-lotus"/></svg><span class="full-name">乐邦遗稿</span><span class="short-name">乐邦遗稿</span></button></div>
+  <nav aria-label="阅读工具">
+    <button data-action="find" aria-label="搜索经文" title="搜索经文"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span>搜索</span></button>
+    <button data-action="marks" aria-label="阅读书签" title="书签"><svg class="icon" aria-hidden="true"><use href="#i-bookmark"/></svg><span>书签</span></button>
+    <button data-action="phonetic" class="phonetic" id="pinyin" aria-label="显示拼音" aria-pressed="true" title="显示或隐藏拼音"><b>拼</b><span>注音</span></button>
+    <button data-action="translate" id="translate" aria-label="显示随文词释与导读" aria-pressed="false" title="展开随文词释，选中经文也可查看"><b>释</b><span>释义</span></button>
+    <button data-action="settings" title="阅读设置" aria-label="阅读设置"><svg class="icon" aria-hidden="true"><use href="#i-settings"/></svg><span>设置</span></button>
+    <span class="divider"></span>
+    <button data-action="night" title="夜间模式" aria-label="夜间模式" aria-pressed="false" class="night"><svg class="icon" aria-hidden="true"><use href="#i-moon"/></svg><svg class="icon" aria-hidden="true"><use href="#i-sun"/></svg></button>
+    <button data-action="focus" title="专注阅读" aria-pressed="false" aria-label="专注阅读" class="focus"><svg class="icon" aria-hidden="true"><use href="#i-focus"/></svg></button>
+  </nav>
+  <div id="progress" role="progressbar" aria-label="本卷进度" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+</header>
+<button class="scrim" aria-label="收起目录" data-action="dismiss" hidden></button>
+<aside id="contents" aria-label="经文目录">
+  <div class="tabtop"><h2>目录</h2><span>二卷</span><a href="library.html" class="switchbook"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>换经</a><button class="x" data-action="dismiss" aria-label="关闭目录"><svg class="icon" aria-hidden="true"><use href="#i-cross"/></svg></button></div>
+  <div class="toc"><a class="vol-link" href="#read-ch1" data-chapter="1"><span>01</span>卷上</a><a class="part" data-jump="p1-1" href="#read-p1-1">净饭王与七万释种皆生净土</a><a class="part" data-jump="p1-4" href="#read-p1-4">十二光如来尊号</a><a class="part" data-jump="p1-6" href="#read-p1-6">弥陀佛国说三乘法</a><a class="part" data-jump="p1-7" href="#read-p1-7">净土水鸟树林说法</a><a class="part" data-jump="p1-9" href="#read-p1-9">僧问讲弥陀经座主</a><a class="part" data-jump="p1-10" href="#read-p1-10">大本弥陀忏赞佛偈</a><a class="part" data-jump="p1-12" href="#read-p1-12">小本弥陀忏赞佛偈</a><a class="part" data-jump="p1-14" href="#read-p1-14">波斯匿王观佛实相</a><a class="part" data-jump="p1-16" href="#read-p1-16">智者大师念佛五方便门</a><a class="part" data-jump="p1-19" href="#read-p1-19">智者大师念佛禅门四教离念</a><a class="part" data-jump="p1-22" href="#read-p1-22">观弥陀丈六三十二相</a><a class="part" data-jump="p1-23" href="#read-p1-23">观弥陀八万四千相好</a><a class="part" data-jump="p1-26" href="#read-p1-26">观弥陀池上一丈六像</a><a class="part" data-jump="p1-32" href="#read-p1-32">若念一佛诸佛自现</a><a class="part" data-jump="p1-34" href="#read-p1-34">念佛名者必成三昧</a><a class="part" data-jump="p1-35" href="#read-p1-35">文法师净行法门序</a><a class="part" data-jump="p1-37" href="#read-p1-37">发菩提心求生净土</a><a class="part" data-jump="p1-38" href="#read-p1-38">念佛者如私遇明君</a><a class="part" data-jump="p1-39" href="#read-p1-39">杨无为题净土忏法</a><a class="part" data-jump="p1-42" href="#read-p1-42">陈了翁谈唯心净土</a><a class="part" data-jump="p1-45" href="#read-p1-45">一念佛力能断诸障</a><a class="part" data-jump="p1-47" href="#read-p1-47">念佛者命终绝无魔事</a><a class="part" data-jump="p1-51" href="#read-p1-51">议世人善轻恶重</a><a class="part" data-jump="p1-53" href="#read-p1-53">题远法师影堂壁</a><a class="part" data-jump="p1-58" href="#read-p1-58">齐已大师留题远公影堂</a><a class="part" data-jump="p1-59" href="#read-p1-59">文通大师留题东林</a><a class="part" data-jump="p1-60" href="#read-p1-60">慧持法师割爱</a><a class="part" data-jump="p1-61" href="#read-p1-61">僧显得十六观经而大喜</a><a class="part" data-jump="p1-62" href="#read-p1-62">刘遗民厌官爵</a><a class="part" data-jump="p1-63" href="#read-p1-63">纪诸法师皆生西方</a><a class="part" data-jump="p1-64" href="#read-p1-64">净土名义</a><a class="part" data-jump="p1-65" href="#read-p1-65">莲社名义</a><a class="part" data-jump="p1-67" href="#read-p1-67">西域与西方净土不同</a><a class="part" data-jump="p1-69" href="#read-p1-69">庐山莲社图记</a><a class="part" data-jump="p1-74" href="#read-p1-74">念佛三昧宝王论跋</a><a class="part" data-jump="p1-77" href="#read-p1-77">发心决定必得生</a><a class="part" data-jump="p1-78" href="#read-p1-78">净土有三十种利益</a><a class="part" data-jump="p1-81" href="#read-p1-81">决定求生当起忻厌</a><a class="part" data-jump="p1-84" href="#read-p1-84">净土十疑论叙</a><a class="part" data-jump="p1-90" href="#read-p1-90">刻净土十疑论跋</a><a class="part" data-jump="p1-92" href="#read-p1-92">劝念三世诸佛偈</a><a class="part" data-jump="p1-95" href="#read-p1-95">慈慧梵行法门偈</a><a class="part" data-jump="p1-100" href="#read-p1-100">淫欲杀害更相助发</a><a class="part" data-jump="p1-103" href="#read-p1-103">国清寺三隐士</a><a class="part" data-jump="p1-106" href="#read-p1-106">评龙牙禅师颂</a><a class="part" data-jump="p1-108" href="#read-p1-108">圆泽法师报缘生死</a><a class="part" data-jump="p1-114" href="#read-p1-114">布法师净土非所愿</a><a class="part" data-jump="p1-118" href="#read-p1-118">徐陵丞相发五誓愿</a><a class="part" data-jump="p1-119" href="#read-p1-119">评世人发来生出家愿</a><a class="part" data-jump="p1-123" href="#read-p1-123">评晁太傅以净土为小乘</a><a class="part" data-jump="p1-127" href="#read-p1-127">世有六种人于净土自障</a><a class="part" data-jump="p1-130" href="#read-p1-130">斥人谓修净土为取着</a><a class="part" data-jump="p1-132" href="#read-p1-132">辨于色声求佛名为邪道</a><a class="part" data-jump="p1-134" href="#read-p1-134">世有十种人命终不得念佛</a><a class="part" data-jump="p1-136" href="#read-p1-136">答净土是被钝根权说问</a><a class="part" data-jump="p1-140" href="#read-p1-140">念佛成就三力则易超往</a><a class="part" data-jump="p1-144" href="#read-p1-144">辨般舟念佛心有想则痴</a><a class="part" data-jump="p1-147" href="#read-p1-147">辨志公愚人乐往西方</a><a class="part" data-jump="p1-149" href="#read-p1-149">三菩萨愿生兜率天</a><a class="part" data-jump="p1-151" href="#read-p1-151">辨心净则国土净</a><a class="part" data-jump="p1-154" href="#read-p1-154">求生净土托佛愿力则易</a><a class="part" data-jump="p1-159" href="#read-p1-159">道门成仙不出轮回</a><a class="vol-link" href="#read-ch2" data-chapter="2"><span>02</span>卷下</a><a class="part" data-jump="p2-1" href="#read-p2-1">释不可以少善根得生彼国</a><a class="part" data-jump="p2-3" href="#read-p2-3">海慧禅师示心净土净</a><a class="part" data-jump="p2-5" href="#read-p2-5">大智律师示事理不二</a><a class="part" data-jump="p2-7" href="#read-p2-7">女子坐亡骨生莲华</a><a class="part" data-jump="p2-8" href="#read-p2-8">圆辨法师说唯心净土</a><a class="part" data-jump="p2-9" href="#read-p2-9">解空法师弥陀尊像赞</a><a class="part" data-jump="p2-11" href="#read-p2-11">补净土礼文法宝赞</a><a class="part" data-jump="p2-13" href="#read-p2-13">怀玉禅师乘金台往生</a><a class="part" data-jump="p2-16" href="#read-p2-16">宪章法师誓取金台往生</a><a class="part" data-jump="p2-19" href="#read-p2-19">生死本无随妄而有</a><a class="part" data-jump="p2-21" href="#read-p2-21">唐肃宗皇帝问南阳国师</a><a class="part" data-jump="p2-24" href="#read-p2-24">唐温尚书问圭峰禅师</a><a class="part" data-jump="p2-29" href="#read-p2-29">真歇禅师示众文</a><a class="part" data-jump="p2-33" href="#read-p2-33">王朝散劝修西方文</a><a class="part" data-jump="p2-38" href="#read-p2-38">论唯心净土有理有迹</a><a class="part" data-jump="p2-41" href="#read-p2-41">劝参禅者不妨修西方</a><a class="part" data-jump="p2-43" href="#read-p2-43">修西方如现受官职</a><a class="part" data-jump="p2-45" href="#read-p2-45">弘觉法师为昙谛师</a><a class="part" data-jump="p2-47" href="#read-p2-47">乘禅师为薛刺史作子</a><a class="part" data-jump="p2-49" href="#read-p2-49">齐君佐前身是讲僧</a><a class="part" data-jump="p2-52" href="#read-p2-52">永禅师后身为房太尉</a><a class="part" data-jump="p2-54" href="#read-p2-54">逊长老后身为李侍郎</a><a class="part" data-jump="p2-57" href="#read-p2-57">诵法华经尼堕倡妓</a><a class="part" data-jump="p2-59" href="#read-p2-59">青草堂后身为曾鲁公</a><a class="part" data-jump="p2-61" href="#read-p2-61">喆禅师后身为大贵人</a><a class="part" data-jump="p2-63" href="#read-p2-63">古长老后身生宰相家</a><a class="part" data-jump="p2-65" href="#read-p2-65">齐君房遇梵僧悟前身</a><a class="part" data-jump="p2-72" href="#read-p2-72">顾况失子哀悼再生</a><a class="part" data-jump="p2-74" href="#read-p2-74">韦皐前身诸葛武侯</a><a class="part" data-jump="p2-75" href="#read-p2-75">梵僧愿为王侍中作子</a><a class="part" data-jump="p2-77" href="#read-p2-77">僧玄高托生赵氏</a><a class="part" data-jump="p2-79" href="#read-p2-79">王鄂前身柏堂寺童子</a><a class="part" data-jump="p2-81" href="#read-p2-81">裴相国为于阗国王子</a><a class="part" data-jump="p2-83" href="#read-p2-83">衲僧愿为崔氏作子</a><a class="part" data-jump="p2-85" href="#read-p2-85">岐王得爱敬寺僧为子</a><a class="part" data-jump="p2-87" href="#read-p2-87">杜鸿渐发愿为僧</a><a class="part" data-jump="p2-88" href="#read-p2-88">石延年堕鬼仙</a><a class="part" data-jump="p2-90" href="#read-p2-90">尹道士为李宗固子</a><a class="part" data-jump="p2-92" href="#read-p2-92">蔡元度子悟前身</a><a class="part" data-jump="p2-93" href="#read-p2-93">李氏女知前世为男子」</a><a class="part" data-jump="p2-95" href="#read-p2-95">岳阳王前身许玄度</a><a class="part" data-jump="p2-97" href="#read-p2-97">海印禅师托生朱防御</a><a class="part" data-jump="p2-99" href="#read-p2-99">宣禅师通郭祥正书求生</a><a class="part" data-jump="p2-103" href="#read-p2-103">陈康伯前身羊毛笔庵主</a><a class="part" data-jump="p2-107" href="#read-p2-107">王正言问新老夺胎者而生</a><a class="part" data-jump="p2-108" href="#read-p2-108">魏丞相发愿为清净僧</a><a class="part" data-jump="p2-110" href="#read-p2-110">旻师为董司户作女</a><a class="part" data-jump="p2-112" href="#read-p2-112">通纪诸公前身后报</a><a class="part" data-jump="p2-116" href="#read-p2-116">张文定公前身为僧书楞伽</a><a class="part" data-jump="p2-119" href="#read-p2-119">王文正公愿来世为僧</a><a class="part" data-jump="p2-123" href="#read-p2-123">苏东坡前身五祖戒禅师</a><a class="part" data-jump="p2-125" href="#read-p2-125">黄山谷前身诵莲经妇人</a><a class="part" data-jump="p2-126" href="#read-p2-126">王状元前身万年严首座</a><a class="part" data-jump="p2-128" href="#read-p2-128">尹舍人隐几而逝</a><a class="part" data-jump="p2-130" href="#read-p2-130">吕中书病知前路资粮少</a><a class="part" data-jump="p2-132" href="#read-p2-132">秦太师留题雁荡灵峰寺</a><a class="part" data-jump="p2-138" href="#read-p2-138">修净业人如得安下处</a><a class="part" data-jump="p2-140" href="#read-p2-140">修一切善法回向西方</a><a class="part" data-jump="p2-142" href="#read-p2-142">一念在净土必定得生</a><a class="part" data-jump="p2-144" href="#read-p2-144">念佛人七宝池生莲华</a><a class="part" data-jump="p2-146" href="#read-p2-146">劝父母念佛为出世间之孝</a><a class="part" data-jump="p2-148" href="#read-p2-148">孝养父母唯在命终助往</a><a class="part" data-jump="p2-150" href="#read-p2-150">修净业人不得托事延缓</a><a class="part" data-jump="p2-151" href="#read-p2-151">世人但将养此身不思后报</a><a class="part" data-jump="p2-153" href="#read-p2-153">修此净行功在纯熟</a><a class="part" data-jump="p2-154" href="#read-p2-154">龙门莲社诗</a></div>
+  <a class="shelf-back" href="library.html"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg> 全部经目 <svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></a>
+  <button class="edition" data-action="book"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg> 底本、注音与词释说明</button>
+</aside>
+<main id="pages" tabindex="-1">
+  <noscript>请启用 JavaScript 以排印本卷汉字与拼音。</noscript><script type="application/json" id="scripture">{"base":{"大":"dà","宝":"bǎo","积":"jī","经":"jīng","第":"dì","七":"qī","十":"shí","六":"liù","卷":"juàn","佛":"fó","告":"gào","父":"fù","王":"wáng","净":"jìng","饭":"fàn","曰":"yuē","汝":"rǔ","于":"yú","法":"fǎ","中":"zhōng","当":"dāng","勤":"qín","精":"jīng","进":"jìn","修":"xiū","不":"bù","放":"fàng","逸":"yì","一":"yī","切":"qiè","诸":"zhū","皆":"jiē","是":"shì","言":"yán","若":"ruò","者":"zhě","众":"zhòng","生":"shēng","亦":"yì","应":"yīng","颠":"diān","倒":"dǎo","见":"jiàn","即":"jí","也":"yě","无":"wú","动":"dòng","摇":"yáo","取":"qǔ","舍":"shè","有":"yǒu","相":"xiàng","貌":"mào","自":"zì","性":"xìng","今":"jīn","可":"kě","此":"cǐ","而":"ér","安":"ān","其":"qí","心":"xīn","勿":"wù","信":"xìn","他":"tā","说":"shuō","时":"shí","与":"yǔ","万":"wàn","释":"shì","种":"zhǒng","得":"dé","忍":"rěn","尔":"ěr","世":"shì","尊":"zūn","现":"xiàn","微":"wēi","笑":"xiào","马":"mǎ","胜":"shèng","比":"bǐ","丘":"qiū","以":"yǐ","偈":"jì","问":"wèn","答":"dá","我":"wǒ","寂":"jì","灭":"miè","谛":"dì","听":"tīng","如":"rú","实":"shí","决":"jué","定":"dìng","智":"zhì","知":"zhī","故":"gù","住":"zhù","人":"rén","命":"mìng","终":"zhōng","已":"yǐ","乐":"lè","国":"guó","面":"miàn","奉":"fèng","量":"liàng","寿":"shòu","畏":"wèi","成":"chéng","菩":"pú","提":"tí","本":"běn","阿":"ā","难":"nán","光":"guāng","明":"míng","最":"zuì","所":"suǒ","能":"néng","及":"jí","或":"huò","照":"zhào","百":"bǎi","界":"jiè","千":"qiān","要":"yào","之":"zhī","乃":"nǎi","恒":"héng","河":"hé","沙":"shā","刹":"chà","号":"hào","边":"biān","碍":"ài","对":"duì","炎":"yán","清":"qīng","欢":"huān","喜":"xǐ","慧":"huì","断":"duàn","思":"sī","称":"chēng","超":"chāo","日":"rì","月":"yuè","遇":"yù","斯":"sī","三":"sān","垢":"gòu","消":"xiāo","除":"chú","身":"shēn","意":"yì","柔":"róu","软":"ruǎn","度":"dù","论":"lùn","云":"yún","出":"chū","五":"wǔ","浊":"zhuó","恶":"è","乘":"shèng","道":"dào","分":"fēn","为":"wéi","弥":"mí","陀":"tuó","受":"shòu","何":"hé","复":"fù","设":"shè","耶":"yē","初":"chū","发":"fā","愿":"yuàn","又":"yòu","土":"tǔ","风":"fēng","吹":"chuī","树":"shù","声":"shēng","欲":"yù","使":"shǐ","易":"yì","闻":"wén","神":"shén","通":"tōng","变":"biàn","作":"zuò","须":"xū","木":"mù","音":"yīn","甚":"shèn","多":"duō","处":"chù","谓":"wèi","幻":"huàn","化":"huà","敬":"jìng","重":"zhòng","从":"cóng","悟":"wù","畜":"chù","则":"zé","希":"xī","直":"zhí","诳":"kuáng","情":"qíng","物":"wù","欺":"qī","传":"chuán","灯":"dēng","录":"lù","僧":"sēng","讲":"jiǎng","座":"zuò","主":"zhǔ","水":"shuǐ","鸟":"niǎo","林":"lín","悉":"xī","念":"niàn","么":"me","基":"jī","师":"shī","真":"zhēn","友":"yǒu","待":"dài","请":"qǐng","母":"mǔ","赴":"fù","婴":"yīng","儿":"ér","眼":"yǎn","代":"dài","语":"yǔ","毗":"pí","婆":"pó","龙":"lóng","萨":"sà","造":"zào","四":"sì","列":"liè","华":"huā","忏":"chàn","礼":"lǐ","方":"fāng","各":"gè","赞":"zàn","彼":"bǐ","慈":"cí","采":"cǎi","改":"gǎi","文":"wén","约":"yuē","同":"tóng","耳":"ěr","色":"sè","金":"jīn","山":"shān","东":"dōng","善":"shàn","德":"dé","句":"jù","满":"mǎn","南":"nán","栴":"zhān","檀":"tán","际":"jì","摧":"cuī","破":"pò","魔":"mó","怨":"yuàn","天":"tiān","西":"xī","八":"bā","舡":"chuán","渡":"dù","海":"hǎi","名":"míng","退":"tuì","稽":"qǐ","首":"shǒu","北":"běi","在":"zài","资":"zī","字":"zì","函":"hán","鬘":"mán","卫":"wèi","波":"bō","匿":"nì","末":"mò","利":"lì","夫":"fū","女":"nǚ","妻":"qī","逾":"yú","阇":"shé","聪":"cōng","根":"gēn","必":"bì","速":"sù","解":"jiě","遣":"qiǎn","书":"shū","仰":"yǎng","惟":"wéi","普":"pǔ","间":"jiān","垂":"chuí","哀":"āi","愍":"mǐn","令":"lìng","才":"cái","迦":"jiā","空":"kōng","来":"lái","妙":"miào","等":"děng","议":"yì","尽":"jìn","然":"rán","常":"cháng","归":"guī","依":"yī","陈":"chén","述":"shù","怀":"huái","授":"shòu","记":"jì","别":"bié","竺":"zhú","小":"xiǎo","圣":"shèng","用":"yòng","力":"lì","下":"xià","撰":"zhuàn","仁":"rén","观":"guān","前":"qián","后":"hòu","离":"lí","蕴":"yùn","至":"zhì","非":"fēi","觉":"jué","行":"xíng","邪":"xié","台":"tái","示":"shì","便":"biàn","门":"mén","凡":"fán","想":"xiǎng","求":"qiú","往":"wǎng","治":"zhì","境":"jìng","凝":"níng","禅":"chán","玉":"yù","毫":"háo","静":"jìng","了":"le","亮":"liàng","洞":"dòng","彻":"chè","次":"cì","虽":"suī","习":"xí","未":"wèi","惯":"guàn","驰":"chí","散":"sàn","制":"zhì","还":"hái","缘":"yuán","既":"jì","理":"lǐ","属":"shǔ","事":"shì","体":"tǐ","谁":"shuí","犹":"yóu","滞":"zhì","昧":"mèi","入":"rù","假":"jiǎ","尘":"chén","惑":"huò","乱":"luàn","随":"suí","据":"jù","二":"èr","诤":"zhēng","路":"lù","绝":"jué","息":"xī","浅":"qiǎn","深":"shēn","圆":"yuán","宛":"wǎn","上":"shàng","教":"jiào","简":"jiǎn","偏":"piān","孤":"gū","托":"tuō","起":"qǐ","因":"yīn","迁":"qiān","折":"zhé","藏":"cáng","妄":"wàng","镜":"jìng","像":"xiàng","鉴":"jiàn","历":"lì","劫":"jié","证":"zhèng","显":"xiǎn","并":"bìng","那":"nà","始":"shǐ","福":"fú","执":"zhí","石":"shí","璎":"yīng","珞":"luò","顿":"dùn","形":"xíng","好":"hǎo","先":"xiān","闭":"bì","目":"mù","开":"kāi","九":"jiǔ","亿":"yì","夜":"yè","摩":"mó","阎":"yán","浮":"fú","高":"gāo","由":"yóu","旬":"xún","宗":"zōng","似":"sì","报":"bào","居":"jū","士":"shì","特":"tè","全":"quán","具":"jù","奇":"qí","增":"zēng","长":"zhǎng","位":"wèi","共":"gòng","伏":"fú","登":"dēng","诚":"chéng","匪":"fěi","杂":"zá","丈":"zhàng","池":"chí","略":"lüè","更":"gèng","劣":"liè","遍":"biàn","品":"pǐn","果":"guǒ","羸":"léi","率":"lǜ","韦":"wéi","蒙":"méng","矧":"shěn","钝":"dùn","异":"yì","指":"zhǐ","机":"jī","傥":"tǎng","免":"miǎn","望":"wàng","崖":"yá","矣":"yǐ","俗":"sú","谙":"ān","莫":"mò","祖":"zǔ","评":"píng","岂":"qǐ","越":"yuè","失":"shī","旨":"zhǐ","乎":"hū","愚":"yú","固":"gù","敢":"gǎn","臆":"yì","幸":"xìng","备":"bèi","存":"cún","考":"kǎo","校":"xiào","废":"fèi","敷":"fū","扬":"yáng","引":"yǐn","迷":"mí","转":"zhuǎn","群":"qún","正":"zhèng","升":"shēng","降":"jiàng","虚":"xū","皓":"hào","颂":"sòng","凉":"liáng","游":"yóu","毕":"bì","竟":"jìng","影":"yǐng","浴":"yù","川":"chuān","就":"jiù","珠":"zhū","投":"tóu","契":"qì","双":"shuāng","亡":"wáng","达":"dá","识":"shí","胡":"hú","苟":"gǒu","尤":"yóu","的":"de","乖":"guāi","俾":"bǐ","负":"fù","致":"zhì","远":"yuǎn","获":"huò","遂":"suì","肩":"jiān","流":"liú","浪":"làng","津":"jīn","岸":"àn","业":"yè","欤":"yú","余":"yú","辄":"zhé","家":"jiā","博":"bó","纲":"gāng","趣":"qù","睹":"dǔ","兹":"zī","立":"lì","类":"lèi","狂":"kuáng","热":"rè","圊":"qīng","唯":"wéi","露":"lù","拯":"zhěng","救":"jiù","己":"jǐ","厌":"yàn","忻":"xīn","违":"wéi","悲":"bēi","顺":"shùn","悔":"huǐ","磨":"mó","古":"gǔ","旋":"xuán","昏":"hūn","私":"sī","君":"jūn","征":"zhēng","拔":"bá","春":"chūn","夏":"xià","秋":"qiū","冬":"dōng","内":"nèi","坐":"zuò","卧":"wò","庄":"zhuāng","严":"yán","忆":"yì","钱":"qián","唐":"táng","阁":"gé","律":"lǜ","子":"zǐ","题":"tí","罪":"zuì","去":"qù","瓦":"wǎ","沈":"shěn","舟":"zhōu","载":"zǎi","济":"jì","威":"wēi","殒":"yǔn","冰":"bīng","雪":"xuě","阴":"yīn","阳":"yáng","融":"róng","和":"hé","润":"rùn","泽":"zé","萠":"pān","芽":"yá","太":"tài","旷":"kuàng","坌":"bèn","洗":"xǐ","孰":"shú","死":"sǐ","遵":"zūn","翁":"wēng","讳":"huì","瓘":"guàn","延":"yán","庆":"qìng","义":"yì","外":"wài","连":"lián","持":"chí","拒":"jù","极":"jí","交":"jiāo","参":"cān","广":"guǎng","舌":"shé","足":"zú","周":"zhōu","向":"xiàng","妨":"fáng","熟":"shú","感":"gǎn","办":"bàn","绰":"chuò","甞":"cháng","着":"zhe","集":"jí","障":"zhàng","譬":"pì","筋":"jīn","琴":"qín","弦":"xián","奏":"zòu","烦":"fán","恼":"nǎo","牛":"niú","羊":"yáng","驴":"lǘ","乳":"rǔ","置":"zhì","器":"qì","将":"jiāng","渧":"dī","过":"guò","诀":"jué","临":"lín","迎":"yíng","楞":"léng","诃":"hē","衍":"yǎn","止":"zhǐ","魅":"mèi","被":"bèi","击":"jī","暗":"àn","痴":"chī","近":"jìn","帝":"dì","干":"gān","犯":"fàn","盖":"gài","誓":"shì","遥":"yáo","摄":"shè","功":"gōng","护":"hù","减":"jiǎn","谤":"bàng","且":"qiě","口":"kǒu","贬":"biǎn","疑":"yí","钞":"chāo","轻":"qīng","验":"yàn","接":"jiē","宾":"bīn","恭":"gōng","谨":"jǐn","学":"xué","财":"cái","劬":"qú","毁":"huǐ","气":"qì","粗":"cū","滑":"huá","缓":"huǎn","澁":"sè","覆":"fù","掩":"yǎn","短":"duǎn","美":"měi","怒":"nù","恨":"hèn","费":"fèi","钤":"qián","施":"shī","营":"yíng","食":"shí","矜":"jīn","少":"shǎo","哉":"zāi","公":"gōng","迹":"jì","鲜":"xiān","昭":"zhāo","贤":"xián","予":"yǔ","读":"dú","莲":"lián","社":"shè","江":"jiāng","新":"xīn","旧":"jiù","爱":"ài","劝":"quàn","堂":"táng","陆":"lù","送":"sòng","虎":"hǔ","溪":"xī","弃":"qì","陶":"táo","渊":"yuān","酖":"dān","湎":"miǎn","酒":"jiǔ","节":"jié","跋":"bá","摈":"bìn","誉":"yù","矫":"jiǎo","嫉":"jí","谢":"xiè","灵":"líng","运":"yùn","没":"méi","刑":"xíng","慎":"shèn","卢":"lú","循":"xún","叛":"pàn","手":"shǒu","桓":"huán","振":"zhèn","抗":"kàng","屈":"qū","忘":"wàng","避":"bì","党":"dǎng","饰":"shì","累":"lèi","肯":"kěn","片":"piàn","夙":"sù","禀":"bǐng","耿":"gěng","洁":"jié","醉":"zuì","乡":"xiāng","斥":"chì","逐":"zhú","客":"kè","伸":"shēn","盛":"shèng","克":"kè","祸":"huò","敦":"dūn","睦":"mù","帅":"shuài","杀":"shā","罚":"fá","暴":"bào","虐":"nüè","守":"shǒu","挠":"náo","独":"dú","扶":"fú","荷":"hé","裕":"yù","伟":"wěi","块":"kuài","噫":"yī","合":"hé","耸":"sǒng","凤":"fèng","揖":"yī","巢":"cháo","许":"xǔ","轨":"guǐ","白":"bái","丹":"dān","嶂":"zhàng","瑶":"yáo","草":"cǎo","栖":"qī","慕":"mù","瞻":"zhān","遗":"yí","弊":"bì","屋":"wū","壁":"bì","纪":"jì","齐":"qí","招":"zhāo","惜":"xī","良":"liáng","舜":"shùn","俞":"yú","庐":"lú","藕":"ǒu","刘":"liú","雷":"léi","骨":"gǔ","章":"zhāng","侯":"hóu","贵":"guì","吾":"wú","到":"dào","躅":"zhú","飐":"zhǎn","苔":"tái","痕":"hén","粉":"fěn","墙":"qiáng","匡":"kuāng","留":"liú","佳":"jiā","响":"xiǎng","志":"zhì","兰":"lán","蕙":"huì","地":"dì","香":"xiāng","堪":"kān","叹":"tàn","老":"lǎo","倚":"yǐ","苍":"cāng","翠":"cuì","晴":"qíng","户":"hù","谷":"gǔ","潺":"chán","湲":"yuán","绕":"rào","廊":"láng","秖":"zhǐ","结":"jié","闲":"xián","弟":"dì","冲":"chōng","俊":"jùn","爽":"shuǎng","辞":"cí","蜀":"shǔ","聚":"jù","割":"gē","期":"qī","怅":"chàng","昔":"xī","译":"yì","苦":"kǔ","缠":"chán","遽":"jù","飞":"fēi","涂":"tú","炭":"tàn","羽":"yǔ","翼":"yì","僶":"mǐn","俛":"fǔ","忽":"hū","刚":"gāng","逝":"shì","晋":"jìn","民":"mín","官":"guān","禄":"lù","巍":"wēi","臣":"chén","疣":"yóu","赘":"zhuì","戏":"xì","室":"shì","磐":"pán","卵":"luǎn","危":"wēi","叡":"ruì","崇":"chóng","鸾":"luán","数":"shù","专":"zhuān","苑":"yuàn","皎":"jiǎo","絜":"jié","氏":"shì","览":"lǎn","雁":"yàn","凿":"záo","栽":"zāi","嘉":"jiā","淤":"yū","泥":"ní","染":"rǎn","喻":"yù","刻":"kè","植":"zhí","关":"guān","析":"xī","叶":"yè","漏":"lòu","差":"chà","儒":"rú","典":"diǎn","苏":"sū","商":"shāng","宰":"zǎi","孔":"kǒng","焉":"yān","州":"zhōu","霄":"xiāo","壤":"rǎng","图":"tú","熙":"xī","宁":"níng","眠":"mián","李":"lǐ","麟":"lín","伯":"bó","松":"sōng","泉":"quán","场":"chǎng","挈":"qiè","康":"kāng","篮":"lán","舆":"yú","潜":"qián","捉":"zhuō","谈":"tán","罽":"jì","驮":"tuó","罗":"luó","续":"xù","昙":"tán","昺":"bǐng","围":"wéi","翻":"fān","彭":"péng","城":"chéng","仲":"zhòng","张":"zhāng","诠":"quán","秀":"xiù","硕":"shuò","永":"yǒng","瀑":"pù","浣":"huàn","野":"yě","莱":"lái","床":"chuáng","凭":"píng","几":"jǐ","兽":"shòu","皮":"pí","豫":"yù","伦":"lún","展":"zhǎn","趺":"fū","诜":"shēn","策":"cè","杖":"zhàng","径":"jìng","炳":"bǐng","睠":"juàn","每":"měi","邀":"yāo","右":"yòu","驱":"qū","僮":"tóng","奴":"nú","附":"fù","举":"jǔ","楶":"jié","素":"sù","绍":"shào","兴":"xīng","元":"yuán","岁":"suì","辛":"xīn","亥":"hài","腊":"là","衡":"héng","汉":"hàn","尧":"yáo","羹":"gēng","臾":"yú","域":"yù","患":"huàn","但":"dàn","政":"zhèng","年":"nián","符":"fú","锡":"xī","史":"shǐ","帙":"zhì","冀":"jì","勉":"miǎn","黄":"huáng","孺":"rú","养":"yǎng","赋":"fù","注":"zhù","祇":"qí","虑":"lǜ","坚":"jiān","牢":"láo","窃":"qiè","铭":"míng","益":"yì","亲":"qīn","供":"gòng","莂":"bié","会":"huì","禽":"qín","演":"yǎn","丑":"chǒu","陋":"lòu","衣":"yī","淫":"yín","否":"fǒu","脓":"nóng","血":"xuè","屎":"shǐ","尿":"niào","臭":"chòu","秽":"huì","贪":"tān","赤":"chì","胎":"tāi","噉":"dàn","产":"chǎn","胮":"pāng","胀":"zhàng","烂":"làn","坏":"huài","究":"jiū","纵":"zòng","房":"fáng","渐":"jiàn","纷":"fēn","委":"wěi","鹙":"qiū","趋":"qū","混":"hùn","隐":"yǐn","辨":"biàn","测":"cè","奥":"ào","穷":"qióng","籍":"jí","陷":"xiàn","胶":"jiāo","漂":"piāo","况":"kuàng","隋":"suí","冥":"míng","总":"zǒng","晣":"zhé","容":"róng","巧":"qiǎo","审":"shěn","星":"xīng","彩":"cǎi","殊":"shū","躔":"chán","粲":"càn","潮":"cháo","梵":"fàn","遐":"xiá","隔":"gé","辉":"huī","映":"yìng","乌":"wū","尚":"shàng","肤":"fū","吴":"wú","钺":"yuè","顷":"qǐng","刊":"kān","印":"yìn","惧":"jù","怵":"chù","迫":"pò","矢":"shǐ","激":"jī","烈":"liè","刺":"cì","裂":"liè","网":"wǎng","半":"bàn","掇":"duō","序":"xù","助":"zhù","秘":"mì","密":"mì","轮":"lún","冤":"yuān","雠":"chóu","烹":"pēng","害":"hài","拜":"bài","肉":"ròu","充":"chōng","荒":"huāng","枯":"kū","燥":"zào","戒":"jiè","囚":"qiú","狱":"yù","诫":"jiè","饮":"yǐn","般":"bō","脱":"tuō","咸":"xián","舒":"shū","男":"nán","反":"fǎn","损":"sǔn","赖":"lài","滋":"zī","补":"bǔ","俱":"jù","省":"shěng","塞":"sāi","饥":"jī","疮":"chuāng","寸":"cùn","细":"xì","务":"wù","包":"bāo","粪":"fèn","强":"qiáng","娇":"jiāo","娆":"ráo","英":"yīng","雄":"xióng","坑":"kēng","疾":"jí","病":"bìng","夭":"yāo","鬼":"guǐ","贞":"zhēn","寒":"hán","拾":"shí","丰":"fēng","寺":"sì","谏":"jiàn","闾":"lǘ","胤":"yìn","途":"tú","疴":"kē","噀":"xùn","稣":"sū","邑":"yì","郡":"jùn","访":"fǎng","翘":"qiào","院":"yuàn","厨":"chú","爨":"cuàn","舂":"chōng","唱":"chàng","歌":"gē","骑":"qí","诟":"gòu","骂":"mà","饶":"ráo","却":"què","徒":"tú","惊":"jīng","诗":"shī","警":"jǐng","牙":"yá","遁":"dùn","稀":"xī","久":"jiǔ","唤":"huàn","回":"huí","头":"tóu","争":"zhēng","柰":"nài","源":"yuán","荆":"jīng","抵":"dǐ","浦":"pǔ","妇":"fù","锦":"jǐn","裆":"dāng","汲":"jí","泣":"qì","孕":"yùn","逃":"táo","杭":"háng","湖":"hú","葛":"gě","洪":"hóng","畔":"pàn","牧":"mù","童":"tóng","扣":"kòu","角":"jiǎo","魂":"hún","赏":"shǎng","吟":"yín","惭":"cán","愧":"kuì","健":"jiàn","堕":"duò","芒":"máng","话":"huà","恐":"kǒng","膓":"cháng","寻":"xún","烟":"yān","棹":"zhào","瞿":"qú","塘":"táng","颇":"pō","牵":"qiān","返":"fǎn","屠":"tú","详":"xiáng","权":"quán","任":"rèn","涯":"yá","较":"jiào","横":"héng","截":"jié","加":"jiā","准":"zhǔn","布":"bù","陵":"líng","姓":"xìng","郝":"hǎo","操":"cāo","剃":"tì","研":"yán","朝":"cháo","殆":"dài","震":"zhèn","落":"luò","船":"chuán","援":"yuán","溺":"nì","抑":"yì","田":"tián","俟":"sì","缚":"fù","樊":"fán","笼":"lóng","弱":"ruò","觊":"jì","坠":"zhuì","暮":"mù","悃":"kǔn","乞":"qǐ","芝":"zhī","疏":"shū","值":"zhí","徐":"xú","责":"zé","试":"shì","再":"zài","酬":"chóu","承":"chéng","丽":"lì","淳":"chún","逢":"féng","副":"fù","晁":"cháo","傅":"fù","耄":"mào","术":"shù","逈":"jiǒng","庙":"miào","暇":"xiá","阅":"yuè","味":"wèi","碎":"suì","诣":"yì","晚":"wǎn","譔":"zhuàn","建":"jiàn","嗟":"jiē","卓":"zhuó","晓":"xiǎo","骥":"jì","𫘧":"lù","追":"zhuī","敏":"mǐn","原":"yuán","拙":"zhuō","沦":"lún","杨":"yáng","劳":"láo","移":"yí","步":"bù","透":"tòu","皇":"huáng","捡":"jiǎn","斋":"zhāi","诱":"yòu","嗤":"chī","骸":"hái","夺":"duó","换":"huàn","胞":"bāo","殷":"yīn","甘":"gān","怜":"lián","悯":"mǐn","恩":"ēn","捷":"jié","怖":"bù","荡":"dàng","系":"xì","耨":"nòu","幽":"yōu","披":"pī","潭":"tán","端":"duān","侧":"cè","觌":"dí","遑":"huáng","遭":"zāo","火":"huǒ","豺":"chái","狼":"láng","饱":"bǎo","军":"jūn","阵":"zhèn","斗":"dòu","战":"zhàn","奄":"yǎn","岩":"yán","伤":"shāng","预":"yù","隆":"lóng","平":"píng","峻":"jùn","判":"pàn","郑":"zhèng","呵":"hē","鸣":"míng","孙":"sūn","莘":"shēn","辩":"biàn","侣":"lǚ","叙":"xù","怕":"pà","俨":"yǎn","勋":"xūn","叫":"jiào","股":"gǔ","绳":"shéng","索":"suǒ","艾":"ài","涅":"niè","槃":"pán","射":"shè","箭":"jiàn","辙":"zhé","炽":"chì","芦":"lú","花":"huā","兜":"dōu","勒":"lè","迟":"chí","遶":"rào","宫":"gōng","著":"zhù","谆":"zhūn","渠":"qú","案":"àn","娑":"suō","螺":"luó","髻":"jì","卑":"bēi","羡":"xiàn","厦":"shà","粟":"sù","藜":"lí","珍":"zhēn","羞":"xiū","袍":"páo","褐":"hè","绫":"líng","縠":"hú","颜":"yán","择":"zé","泛":"fàn","厚":"hòu","敌":"dí","帛":"bó","汩":"gǔ","怙":"hù","霜":"shuāng","雹":"báo","材":"cái","卒":"zú","候":"hòu","偶":"ǒu","舶":"bó","帆":"fān","撚":"niǎn","呼":"hū","谅":"liàng","青":"qīng","衔":"xián","崩":"bēng","诞":"dàn","曾":"céng","遮":"zhē","烛":"zhú","保":"bǎo","纤":"xiān","森":"sēn","温":"wēn","灰":"huī","朵":"duǒ","盆":"pén","邦":"bāng","工":"gōng","画":"huà","竹":"zhú","庵":"ān","紫":"zǐ","辈":"bèi","驾":"jià","缺":"quē","霅":"zhà","楫":"jí","鹦":"yīng","鹉":"wǔ","宣":"xuān","频":"pín","伽":"qié","宋":"sòng","峭":"qiào","服":"fú","诵":"sòng","课":"kè","擎":"qíng","银":"yín","窓":"chuāng","倍":"bèi","晕":"yūn","含":"hán","段":"duàn","笙":"shēng","两":"liǎng","槐":"huái","枝":"zhī","低":"dī","挂":"guà","宪":"xiàn","衢":"qú","祥":"xiáng","笈":"jí","忠":"zhōng","蓝":"lán","碧":"bì","屏":"píng","董":"dǒng","屦":"jù","部":"bù","洎":"jì","急":"jí","喝":"hē","瞑":"míng","雕":"diāo","陟":"zhì","阶":"jiē","继":"jì","革":"gé","殿":"diàn","耆":"qí","宿":"sù","编":"biān","黑":"hēi","姊":"zǐ","妹":"mèi","朕":"zhèn","都":"dōu","瑕":"xiá","翳":"yì","瞪":"dèng","视":"shì","肃":"sù","召":"zhào","努":"nǔ","里":"lǐ","漫":"màn","触":"chù","圭":"guī","峰":"fēng","察":"chá","认":"rèn","寄":"jì","泯":"mǐn","朗":"lǎng","烧":"shāo","苕":"tiáo","席":"xí","歇":"xiē","纸":"zhǐ","只":"zhī","恁":"nèn","灌":"guàn","鼯":"wú","鼠":"shǔ","竖":"shù","休":"xiū","个":"gè","逞":"chěng","踪":"zōng","纯":"chún","措":"cuò","衲":"nà","龟":"guī","壳":"ké","逗":"dòu","躯":"qū","暂":"zàn","澄":"chéng","硬":"yìng","鱍":"bō","仞":"rèn","底":"dǐ","点":"diǎn","觅":"mì","禾":"hé","衷":"zhōng","廷":"tíng","旌":"jīng","谕":"yù","㳂":"yán","晨":"chén","讽":"fěng","劄":"zhā","脚":"jiǎo","尸":"shī","鸢":"yuān","蝼":"lóu","蚁":"yǐ","幡":"fān","募":"mù","限":"xiàn","贱":"jiàn","庶":"shù","尼":"ní","左":"zuǒ","象":"xiàng","薄":"báo","魁":"kuí","添":"tiān","兼":"jiān","梁":"liáng","彤":"tóng","昼":"zhòu","寝":"qǐn","梦":"mèng","麈":"zhǔ","尾":"wěi","铁":"tiě","镂":"lòu","镇":"zhèn","秦":"qín","赐":"cì","䂮":"lüè","药":"yào","猪":"zhū","弘":"hóng","魏":"wèi","薛":"xuē","泗":"sì","恍":"huǎng","纳":"nà","佐":"zuǒ","困":"kùn","楚":"chǔ","飡":"cān","顾":"gù","旅":"lǚ","贶":"kuàng","囊":"náng","枣":"zǎo","冻":"dòng","饿":"è","拥":"yōng","完":"wán","质":"zhì","伛":"yǔ","宜":"yí","琯":"guǎn","桐":"tóng","璞":"pú","携":"xié","村":"cūn","侍":"shì","掘":"jué","尺":"chǐ","瓮":"wèng","娄":"lóu","讥":"jī","夷":"yí","郎":"láng","逊":"xùn","忌":"jì","辰":"chén","疎":"shū","兄":"xiōng","祐":"yòu","戊":"wù","揭":"jiē","燕":"yàn","簪":"zān","袈":"jiā","裟":"shā","夸":"kuā","舞":"wǔ","拈":"niān","淡":"dàn","泊":"bó","遯":"dùn","欧":"ōu","颕":"yǐng","媚":"mèi","姿":"zī","俄":"é","误":"wù","看":"kàn","鲁":"lǔ","科":"kē","区":"qū","惠":"huì","计":"jì","喆":"zhé","京":"jīng","睡":"shuì","袄":"ǎo","买":"mǎi","富":"fù","忧":"yōu","债":"zhài","浙":"zhè","缁":"zī","荣":"róng","搅":"jiǎo","刷":"shuā","纂":"zuǎn","幼":"yòu","寡":"guǎ","贫":"pín","役":"yì","谒":"yè","洛":"luò","某":"mǒu","盘":"pán","涉":"shè","探":"tàn","钵":"bō","讫":"qì","掬":"jū","枕":"zhěn","昨":"zuó","攀":"pān","武":"wǔ","馁":"něi","曲":"qǔ","背":"bèi","莹":"yíng","替":"tì","收":"shōu","祝":"zhù","玫":"méi","衰":"shuāi","笔":"bǐ","垣":"yuán","兔":"tù","罩":"zhào","犬":"quǎn","拏":"ná","谶":"chèn","琐":"suǒ","熊":"xióng","悼":"dào","擢":"zhuó","尹":"yǐn","皐":"gāo","恙":"yàng","珉":"mín","颔":"hàn","货":"huò","练":"liàn","滏":"fǔ","县":"xiàn","玄":"xuán","赵":"zhào","弗":"fú","墨":"mò","肘":"zhǒu","娘":"niáng","娠":"shēn","导":"dǎo","鄂":"è","鄑":"zī","柏":"bǎi","龛":"kān","栉":"zhì","厥":"jué","丞":"chéng","裴":"péi","毳":"cuì","妓":"jì","阗":"tián","纹":"wén","允":"yǔn","崔":"cuī","装":"zhuāng","盻":"xì","笃":"dǔ","给":"jǐ","揣":"chuāi","岐":"qí","范":"fàn","曹":"cáo","牒":"dié","玩":"wán","弹":"tán","湘":"xiāng","杜":"dù","鸿":"hóng","抚":"fǔ","巴":"bā","悦":"yuè","沐":"mù","梨":"lí","焚":"fén","曼":"màn","卿":"qīng","懆":"cǎo","磊":"lěi","豪":"háo","薨":"hōng","仙":"xiān","仪":"yí","员":"yuán","赦":"shè","仍":"réng","孝":"xiào","写":"xiě","坡":"pō","篇":"piān","鼻":"bí","朱":"zhū","蔡":"cài","雍":"yōng","陂":"bēi","吏":"lì","亭":"tíng","甫":"fǔ","抱":"bào","彦":"yàn","询":"xún","塔":"tǎ","岳":"yuè","箫":"xiāo","库":"kù","嗣":"sì","瑯":"láng","琊":"yá","桂":"guì","府":"fǔ","防":"fáng","御":"yù","屡":"lǚ","宅":"zhái","诺":"nuò","快":"kuài","瑞":"ruì","错":"cuò","哭":"kū","郭":"guō","昌":"chāng","尉":"wèi","逼":"bī","盈":"yíng","寐":"mèi","仿":"fǎng","髴":"fú","逮":"dǎi","姪":"zhí","爷":"yé","妈":"mā","推":"tuī","车":"chē","什":"shén","势":"shì","条":"tiáo","沟":"gōu","闽":"mǐn","碁":"qí","局":"jú","笋":"sǔn","茎":"jīng","甜":"tián","毛":"máo","选":"xuǎn","漳":"zhāng","程":"chéng","早":"zǎo","卖":"mài","管":"guǎn","漆":"qī","顶":"dǐng","谬":"miù","俸":"fèng","宇":"yǔ","漕":"cáo","领":"lǐng","𣏌":"","祠":"cí","祈":"qí","育":"yù","冠":"guān","僚":"liáo","榜":"bǎng","样":"yàng","殓":"liàn","棺":"guān","旻":"mín","鄱":"pó","司":"sī","粥":"zhōu","饵":"ěr","璇":"xuán","倦":"juàn","昱":"yù","巳":"sì","撞":"zhuàng","钟":"zhōng","娩":"miǎn","恰":"qià","龄":"líng","歙":"xī","疫":"yì","愈":"yù","活":"huó","谪":"zhé","阙":"quē","咨":"zī","轼":"shì","颀":"qí","眇":"miǎo","陕":"shǎn","寇":"kòu","环":"huán","嘱":"zhǔ","蒋":"jiǎng","翰":"hàn","滁":"chú","叔":"shū","弄":"nòng","邻":"lín","桑":"sāng","姆":"mǔ","筹":"chóu","算":"suàn","疲":"pí","耗":"hào","册":"cè","秉":"bǐng","钓":"diào","播":"bō","俭":"jiǎn","衮":"gǔn","表":"biǎo","梅":"méi","践":"jiàn","仕":"shì","宦":"huàn","晏":"yàn","箦":"zé","荼":"tú","叮":"dīng","咛":"níng","銮":"luán","辂":"lù","挑":"tiāo","赠":"zèng","协":"xié","柩":"jiù","窜":"cuàn","带":"dài","轴":"zhóu","职":"zhí","朋":"péng","状":"zhuàng","桥":"qiáo","碑":"bēi","侵":"qīn","虹":"hóng","旁":"páng","洙":"zhū","倾":"qīng","吕":"lǚ","靖":"jìng","耽":"dān","癯":"qú","萧":"xiāo","粮":"liáng","丙":"bǐng","寅":"yín","稇":"kǔn","桧":"guì","宵":"xiāo","穴":"xué","峙":"zhì","晃":"huàng","膺":"yīng","拳":"quán","荐":"jiàn","悬":"xuán","芳":"fāng","哲":"zhé","享":"xiǎng","族":"zú","爵":"jué","辽":"liáo","呜":"wū","涛":"tāo","鞭":"biān","蹶":"juě","雨":"yǔ","骤":"zhòu","淋":"lín","漓":"lí","砌":"qì","井":"jǐng","拘":"jū","渴":"kě","医":"yī","伊":"yī","赜":"zé","磬":"qìng","忙":"máng","乏":"fá","壮":"zhuàng","丧":"sàng","婢":"bì","眷":"juàn","怠":"dài","髓":"suǐ","孟":"mèng","沛":"pèi","珪":"guī","悖":"bèi","耻":"chǐ","偷":"tōu","禧":"xǐ","午":"wǔ","谭":"tán","旦":"dàn","搢":"jìn","绅":"shēn","钧":"jūn","挥":"huī","景":"jǐng","迃":"yū","悠":"yōu","阜":"fù","拨":"bō","把":"bǎ","鹏":"péng","搏":"bó","驯":"xùn","付":"fù","柳":"liǔ","迺":"nǎi"},"title":"乐邦遗稿","titleChanges":[0,"lè",1,"bāng",2,"yí",3,"gǎo"],"by":"宋 宗晓编","white":false,"vols":[{"label":"卷上","kicker":"净土论疏 · 卷上","guide":"","lines":[["h","净饭王与七万释种皆生净土",[0,"jìng",1,"fàn",2,"wáng",3,"yǔ",4,"qī",5,"wàn",6,"shì",7,"zhǒng",8,"jiē",9,"shēng",10,"jìng",11,"tǔ"],"",""],["p","《大宝积经》第七十六卷「佛告父王净饭曰：『汝于佛法中，当勤精进修不放逸。大王！一切诸法皆是佛法。』王言：『若一切法是佛法者，一切众生亦应是佛。』佛言：『若不放逸颠倒见众生者，即是佛也。大王！",[],"净饭王与七万释种皆生净土"],["p","一切法无生，无动无摇、无取无舍、无有相貌、无有自性。大王！今可于此法中而安其心，勿信于他。』佛说是法时，王与七万释种得无生忍。尔时世尊而现微笑，马胜比丘以偈问佛。佛答曰：『我现寂灭笑，马胜当谛听，我今如实说，释种决定智。",[]],["p","诸法不可得，释种皆得知，是故于佛法，决定心安住。人中命终已，得生安乐国，面奉无量寿，无畏成菩提。』」",[]],["h","十二光如来尊号",[0,"shí",1,"èr",2,"guāng",3,"rú",4,"lái",5,"zūn",6,"hào"],"",""],["p","《大本无量寿经》「佛告阿难：『无量寿佛光明最尊第一，一切诸佛光明所不能及，或照百佛世界、或照千佛世界。",[],"十二光如来尊号"],["p","取要言之，乃照恒河沙佛刹，故无量寿佛亦号无量光佛、无边光佛、无碍光佛、无对光佛、炎王光佛、清净光佛、欢喜光佛、智慧光佛、不断光佛、难思光佛、无称光佛、超日月光佛。其有众生遇斯光者，三垢消除，身意柔软。』」",[]],["h","弥陀佛国说三乘法",[0,"mí",1,"tuó",2,"fó",3,"guó",4,"shuō",5,"sān",6,"shèng",7,"fǎ"],"",""],["p","《大智度论》云「佛出五浊恶世，于一乘道分为三乘。」若尔，阿弥陀佛不于五浊恶世受生，何以复设三乘耶？答：诸佛初发心时，见诸佛以三乘度生，自发愿云：「我今亦当以三乘法度生。」",[],"弥陀佛国说三乘法"],["h","净土水鸟树林说法",[0,"jìng",1,"tǔ",2,"shuǐ",3,"niǎo",4,"shù",5,"lín",6,"shuō",7,"fǎ"],"",""],["p","大论又云「净土风吹七宝之树而出声者，欲使众生易闻法故。」问曰：诸佛有无量神通，何以不变作，何须树木音声耶？答：众生甚多，若佛处处现身，众生不信，谓为幻化，心不敬重。有众生从人闻法不悟，若从畜生闻法则信受，以希有故。又畜生心直不诳故。",[73,"wèi"],"净土水鸟树林说法"],["p","有人谓：畜生是有情之物，皆有欺诳。以树木无心而有音声，则皆信受。",[]],["h","僧问讲弥陀经座主",[0,"sēng",1,"wèn",2,"jiǎng",3,"mí",4,"tuó",5,"jīng",6,"zuò",7,"zhǔ"],"",""],["p","《传灯录》「有僧问讲弥陀经座主曰：『水鸟树林皆悉念佛念法念僧。作么生？』讲座主曰：『基法师道「真友不待请，如母赴婴儿。」』僧曰：『如何是真友不待请？』法眼代云：『此是基法师语。』」",[],"僧问讲弥陀经座主"],["h","大本弥陀忏赞佛偈",[0,"dà",1,"běn",2,"mí",3,"tuó",4,"chàn",5,"zàn",6,"fó",7,"jì"],"",""],["p","《十住毗婆沙论》，龙树菩萨造。其第四卷列法华忏所礼十方佛号，各有偈赞之，其大本弥陀忏赞佛偈出自彼中，慈云乃采改成文，约佛佛道同以赞弥陀耳。其偈曰「色相如金山」，此赞东方善德佛句。「面如净满月」，此赞南方栴檀德佛句。",[],"大本弥陀忏赞佛偈"],["p","「身光智慧明，所照无边际。摧破魔怨众，善化诸人天。」此四句赞西方无量明佛。「乘彼八道舡，能渡难度海。闻名得不退，是故稽首礼。」此四句赞北方相德佛。论在资字函。",[38,"chéng",69,"xiāng"]],["h","小本弥陀忏赞佛偈",[0,"xiǎo",1,"běn",2,"mí",3,"tuó",4,"chàn",5,"zàn",6,"fó",7,"jì"],"",""],["p","《胜鬘经》说，舍卫国有波斯匿王末利夫人之女，号曰胜鬘，妻于阿逾阇国王。末利言：「我女聪明利根，若见佛者，必速解法。」即遣使与书。胜鬘得书，即说偈曰：「仰惟佛世尊，普为世间出。亦应垂哀愍，必令我得见。」才说此偈，释迦即于空中现。",[82,"wèi",88,"yìng"],"小本弥陀忏赞佛偈"],["p","胜鬘又赞曰：「如来妙色身，世间无与等，无比不思议，是故今敬礼。如来色无尽，智慧亦复然，一切法常住，是故我归依。」胜鬘说偈陈述本怀，佛即为授记别，号曰普光如来等。天竺小本四圣忏乃用此偈赞佛，自大智大愿力下，乃忏主撰述也。",[67,"wèi"]],["h","波斯匿王观佛实相",[0,"bō",1,"sī",2,"nì",3,"wáng",4,"guān",5,"fó",6,"shí",7,"xiāng"],"",""],["p","《仁王经》「佛问波斯匿王言：『汝以何相而观如来？』王言：『观身实相，观佛亦然。无前际、无后际、无中际，不住三际、不离三际，不住五蕴、不离五蕴，不住四大、不离四大，不住六处、不离六处，不住三界、不离三界，乃至非见闻觉知，心行处灭、言语道断，同真际、等法性。",[18,"xiāng",32,"xiāng"],"波斯匿王观佛实相"],["p","我以此相观如来身。』佛言：『应如是观。若他观者，是名邪观。』」",[14,"yìng"]],["h","智者大师念佛五方便门",[0,"zhì",1,"zhě",2,"dà",3,"shī",4,"niàn",5,"fó",6,"wǔ",7,"fāng",8,"biàn",9,"mén"],"",""],["p","天台智者大师示人念佛，有五方便门，凡观想西方求往生者，不可不修治。故文曰「凡住心一境，名为凝心禅。谓行者念佛之时，谛观如来玉毫金相，凝然寂静了亮洞彻故也。复次前虽凝心，所习未惯，不觉驰散。今制之令还谛缘金相，名曰制心禅。",[44,"wèi",64,"xiāng",102,"xiāng"],"智者大师念佛五方便门"],["p","复次制心得定，既非理观，皆属事修。今体之本空，谁凝谁制？无佛无念，名曰体真禅。复次前虽体真，犹滞空寂，无量名相昧然不知。今以无所得而为方便，从空入假，万相洞至，不为空尘之所惑乱，名曰方便禅。复次前虽体真及以方便随缘，各据空有不离二边。",[54,"xiāng",66,"wèi",76,"xiāng",81,"wèi"]],["p","今谛观诤乱本无相貌，名言路断、思想亦绝，名曰息二边分别禅。如是五门乃是从浅至深，若夫圆觉体性本无浅深而浅深宛然。」",[]],["h","智者大师念佛禅门四教离念",[0,"zhì",1,"zhě",2,"dà",3,"shī",4,"niàn",5,"fó",6,"chán",7,"mén",8,"sì",9,"jiào",10,"lí",11,"niàn"],"",""],["p","如上虽用五方便门观佛真体，又须明于四教离念，以示简偏取圆之意。故文曰「夫心不孤生，必托缘起。行者念佛之时，意根为因，如来毫光为缘，所起之念即所生法，观此三相迁动念念不住，分折方空，即藏教小乘念佛也。",[55,"wèi",62,"wèi",77,"xiāng"],"智者大师念佛禅门四教离念"],["p","即观念佛心起，能生所生无不即空，妄谓心起，体之即空。所观佛相如镜中像，无佛无念，即通教大乘念佛也。即观念佛心起，即假名，假名之心洞鉴无量名相。了知此心有如来藏，历劫断证，离边显中，无佛无念，即别教大乘念佛也。",[69,"xiāng",71,"liǎo",78,"zàng"]],["p","即观念佛心起，即空即假即中，若根若尘并是法界，尘刹诸佛一念照明，六道众生刹那普应。初心即是，今始觉知，如大福人执石成宝。心无舍念别求离念，即边而中，无佛无念，此大乘圆教念佛。《璎珞经》明顿悟如来，即此也。」",[39,"yìng"]],["h","观弥陀丈六三十二相",[0,"guān",1,"mí",2,"tuó",3,"zhàng",4,"liù",5,"sān",6,"shí",7,"èr",8,"xiāng"],"",""],["p","观经第八像观云。是故行者心想佛时。是心即是三十二相八十随形好。至云想彼佛者先当想像。闭目开目见一宝像等。",[24,"xiāng"],"观弥陀丈六三十二相"],["h","观弥陀八万四千相好",[0,"guān",1,"mí",2,"tuó",3,"bā",4,"wàn",5,"sì",6,"qiān",7,"xiàng",8,"hǎo"],"",""],["p","《观经》第九真法身观云「无量寿佛身如百千万亿夜摩天阎浮檀金色，佛身高六十万亿那由他恒河沙由旬。至云无量寿佛有八万四千相，一一相各有八万四千随形好等。」",[58,"xiāng",62,"xiāng"],"观弥陀八万四千相好"],["p","四明《妙宗解》曰「前第八观观像，则似佛身。今对彼似，故名为真。然此色相是实报身，应同居士，亦名尊特，亦名胜应。而言法身者，以报应二修全是性具故。下文又云『弥陀八万相好』，是彼如来现奇特身，增长深位念佛三昧，非是凡夫心力所及。」",[28,"wèi",40,"yìng",53,"yìng",63,"yìng"]],["p","又云「行者应知，日观已来所修三观，共于事禅，伏三界思。妙观观像思破，即登第七信位。得此位已，方可观佛真法之身。八万相显，乃得名为念佛三昧。如此圆观所显之相，诚谓奇特，实匪生身凡夫小乘常所见相。」",[5,"yìng",57,"xiāng",63,"wèi",76,"xiāng",94,"xiāng"]],["h","观弥陀池上一丈六像",[0,"guān",1,"mí",2,"tuó",3,"chí",4,"shàng",5,"yī",6,"zhàng",7,"liù",8,"xiàng"],"",""],["p","《观经》第十三杂相观云「若欲至心生西方者，先当观于一丈六像在池水上，如先所说无量寿佛身量无边，非是凡夫心力所及。」",[8,"xiāng"],"观弥陀池上一丈六像"],["p","《妙宗解》曰「杂想观观佛身，略有二意：一为前观八万相好不成者，乃令舍大而观丈六。二为观前八万胜相已成之人，令其更观胜劣化用遍十方界，使品位增进。」",[20,"wèi",41,"wèi",47,"xiāng"]],["p","诸佛因修六度万行，果证本有一体三身。今弥陀丈六，应身也。六十万亿那由他恒河沙由旬，报身也。非报非应，遍一切处，法身也。然则弥陀报身既尔高大，下凡心想羸劣，不可率尔而观。",[7,"hèng",24,"yìng",48,"yìng"]],["p","佛世根利如韦提希，蒙佛说示十六境观，随言进修，至第八像观证入七信，方得遍观。矧今末代钝根，理不可便观胜相，须先观丈六。是故经曰「若欲至心生西方者，先观池上一丈六像。」",[51,"xiāng"]],["p","无量寿佛身量无边，非是凡夫心力所及，此则释迦如来异妙方便，指令机缘自小观大，故有是谓。或不如是，傥有于佛报身而便修习，则未免于望崖矣。当今道俗多不谙此意，凡礼赞称想莫不首言八万四千相好。以上佛祖之言评之，岂非越次失旨乎？",[]],["p","愚固不敢臆断，所幸圣教备存，因得考校。而今之后，或不以人废言，请依教理而敷扬之。",[]],["h","若念一佛诸佛自现",[0,"ruò",1,"niàn",2,"yī",3,"fó",4,"zhū",5,"fó",6,"zì",7,"xiàn"],"",""],["p","《宝王论》引《起信论》曰「依方故迷，方实不转。夫如是，则悟者悟于一方，群方自正；念者念于一佛，诸佛现前。所谓水不上升、月不下降，光净因缘，虚空皓月现于清水。彼佛不来、我身不往，念佛因缘，如来宝月现于心水。",[],"若念一佛诸佛自现"],["p","故颂曰：菩萨清凉月，游于毕竟空，众生心水净，菩提影现中。」",[]],["h","念佛名者必成三昧",[0,"niàn",1,"fó",2,"míng",3,"zhě",4,"bì",5,"chéng",6,"sān",7,"mèi"],"",""],["p","《宝王论》曰「浴大海者，已用于百川之水；念佛名者，必成就于三昧。亦犹清珠下于浊水，浊水不得不清；佛想投于乱心，乱心不得不佛。既契之后，心佛双亡。心佛既亡，则万缘万境无非三昧矣。」",[],"念佛名者必成三昧"],["h","文法师净行法门序",[0,"wén",1,"fǎ",2,"shī",3,"jìng",4,"xíng",5,"fǎ",6,"mén",7,"xù"],"",""],["p","夫达无心之有心、识有念之无念，有无不住，能所胡存？是则念念圆明、心心虚寂。苟昧斯旨，则法法成尤；的契其宗，乃门门通妙。今可无乖实际而示圆修，俾负重致远者获遂于息肩、流浪迷津者速登于彼岸，无先西方净业念佛观门者也。",[],"文法师净行法门序"],["p","故《净名经》云「虽知诸佛国，及以众生空，而常修净土，教化于众生。」斯之谓欤。余辄为在家士女，博采经论大纲，述成西方净行法门，示彼所修，令得其趣。有睹兹文而复不能起信立修者，类乎狂热投圊，唯露一发欲垂拯救，未如之何也。",[40,"wèi"]],["h","发菩提心求生净土",[0,"fā",1,"pú",2,"tí",3,"xīn",4,"qiú",5,"shēng",6,"jìng",7,"tǔ"],"",""],["p","《净行法门》曰「凡修净土行者，须善发心。若为自己厌五浊忻九品，则违菩提心，是声闻行，不应发也。若为众生起大悲心，求往彼国，希速成就道力神通，遍历十方救度一切，令共成佛道者，则顺菩提心，是菩萨行，应当发也。」",[21,"wèi",43,"yìng",48,"wèi"],"发菩提心求生净土"],["h","念佛者如私遇明君",[0,"niàn",1,"fó",2,"zhě",3,"rú",4,"sī",5,"yù",6,"míng",7,"jūn"],"",""],["p","《净行法门》曰「忏悔似勤磨古镜，旋消历代之昏尘；念佛如私遇明君，顿获他时之征拔。春夏秋冬之内、行住坐卧之间，勤思净土庄严、常忆阿弥陀佛，如是则念佛三昧现前矣。」",[],"念佛者如私遇明君"],["h","杨无为题净土忏法",[0,"yáng",1,"wú",2,"wéi",3,"tí",4,"jìng",5,"tǔ",6,"chàn",7,"fǎ"],"",""],["p","钱唐法慧宝阁照律师，为出家五众修净土忏法。无为子见而题其后曰「乐土清净，非愿力不能生；浊世罪尤，非忏悔不能去。罪如瓦石，投水必沈；愿力为舟，载之则济。既超彼岸，念念菩提，三宝威神，恶皆消殒。如是观者，下品之忏悔也。",[10,"wèi",67,"wèi"],"杨无为题净土忏法"],["p","罪如冰雪积于最阴、大阳融和冰雪消释，严凝一变，润泽萠芽。如是观者，中品之忏悔也。如太虚旷彻空寂，尘不能坌、水不能洗，行住坐卧孰非弥陀？生死去来孰非净土？如是观者，上品之忏悔也。苟悟于此，心灭罪亡，或未圆成，尤先忏法。",[]],["p","示五众等，当遵是言。」",[]],["h","陈了翁谈唯心净土",[0,"chén",1,"le",2,"wēng",3,"tán",4,"wéi",5,"xīn",6,"jìng",7,"tǔ"],"",""],["p","了翁，讳瓘书，与延庆明智法师论台宗三千法。其间示唯心净土之义曰「一念心起，三千性相一时起；一念心灭，三千性相一时灭。念外无一毫法可得、法外无一毫念可得，此乃本性不迁之法、中理圆明之体。此体以如理为命，其寿无量，非报得命根，亦无连持。",[0,"liǎo",40,"xiāng",53,"xiāng",97,"wèi"],"陈了翁谈唯心净土"],["p","本无名字而不拒诸名，名其土曰极乐国、名其身曰阿弥陀，身土交参融乎一妙，故能说法之音不离彼土，而广长舌相具足周遍。其具如是，是体具乎？是佛具乎？是众生具乎？若有能知彼具之乐者，其有不愿往生者乎？向实际之中，要在不往而往；",[48,"cháng",50,"xiāng"]],["p","于方便之内，何妨去已还来。机熟感深，足须成办。」",[]],["h","一念佛力能断诸障",[0,"yī",1,"niàn",2,"fó",3,"lì",4,"néng",5,"duàn",6,"zhū",7,"zhàng"],"",""],["p","唐道绰禅师甞着《安乐集》三卷述赞西方。其间问曰：何因缘故，一念佛力能断一切诸障？答：如经云「譬如有人，用师子筋为琴弦，一奏一切余弦悉断。若人于菩提心中行念佛三昧，一切诸烦恼障皆悉断灭。",[55,"wèi",75,"háng"],"一念佛力能断诸障"],["p","亦如有人，取牛羊驴马诸乳置一器中，若将师子乳一渧投之，一切诸乳悉化为水。若人于菩提心行念佛三昧，一切恶魔诸障直过无难。」",[]],["h","念佛者命终绝无魔事",[0,"niàn",1,"fó",2,"zhě",3,"mìng",4,"zhōng",5,"jué",6,"wú",7,"mó",8,"shì"],"",""],["p","文法师《念佛正信诀》「问曰：或云临终见佛菩萨放光持台来迎往生，并是魔事。此说如何？答：有依《首楞严经》修习三昧，或发动阴魔。有依《摩诃衍论》修习三昧，或发动外魔。有依止观修习三昧，或发动时魅。",[],"念佛者命终绝无魔事"],["p","此等并是约自力修禅之人，先有魔种，被定击发。傥能明达对治，则成就圣法；若暗坐痴禅之人，则被障碍矣。今所修念佛三昧者，托彼佛力，如近帝王，谁敢干犯？",[]],["p","盖弥陀有大慈悲誓愿威神三昧等力，有大摧邪力、有大降魔力，天眼远见、天耳遥闻、他心彻鉴，光明遍照摄取众生。有如是等功德之力，岂不能护持念佛之人临终令无障碍耶？佛若不护持，慈悲等力何在耶？",[]],["p","故《观经》云『阿弥陀佛有八万四千相好光明，一一光明遍照十方世界念佛众生，摄取不舍』是也。若人不信佛有如是等力，是人则于佛功德海生于减谤。且金台来迎等事，此皆出自《观经》，金口所说，何得贬为魔境耶？今为彼决破邪疑，当生正信可也。」",[39,"shě",93,"wèi",99,"wèi"]],["h","议世人善轻恶重",[0,"yì",1,"shì",2,"rén",3,"shàn",4,"qīng",5,"è",6,"zhòng"],"",""],["p","孤山法师《弥陀西资钞》曰「观世人，为善心轻、为恶心重，何以得生净土？请以现事验之。对佛像则不如接大宾之恭谨、学经法则不如求财利之勤劬，毁他则气粗言滑、赞彼则气缓语澁，或以我恶之则覆善扬恶、我好之则掩短美长，或为积恶而怒他私说、或作微善恨人不知，于恶事则阴费千金亦能钤口、施善人则方营一食便自矜功。",[17,"wèi",22,"wèi",23,"ě",101,"cháng",104,"wèi"],"议世人善轻恶重"],["p","凡此用心，方沈恶趣。欲以少善而求生净土者，难乎哉。」",[]],["h","题远法师影堂壁",[0,"tí",1,"yuǎn",2,"fǎ",3,"shī",4,"yǐng",5,"táng",6,"bì"],"",""],["p","远公事迹，学者虽见而鲜能尽之，使世不昭昭见先贤之德，亦后学之过也。予读《高僧传．莲社记》及九江新旧录，爱远公凡六事，谓可以劝也，乃引而释之，列之于影堂，以示来者。陆修静，异教学者，而送过虎溪，是不以人而弃言也。",[],"题远法师影堂壁"],["p","陶渊明，酖湎于酒，而与之交，盖简小节而取其达也。跋陀高僧，以显异被摈，而延且誉之，盖重有识而矫嫉贤也。谢灵运，以心杂不取，而果没于刑，盖识其器而慎其终也。卢循欲叛，而执手求旧，盖自信道也。桓公振威，而抗对不屈，盖有大节也。",[]],["p","大凡古今人情，莫不畏威而苟免、忘义而避疑，好名而昧实、党世而忍孤，饰行而畏累、自是而非人。孰有道尊一代、为贤者师，肯以片言而从其人乎？孰有夙禀胜德、为行耿洁，肯交醉乡而高其达乎？孰有屈人师之尊、礼斥逐之客，而伸其贤乎？",[52,"wèi",74,"wèi"]],["p","孰有拒盛名之士、不与于教，而克全于终乎？孰有义不避祸、敦睦故旧，而信道乎？孰有临将帅之威、在杀罚暴虐之际，守道不挠而全节乎？此故远公识量远大，独出于古今矣。若其扶荷至教、广大圣道、垂裕于天人者，非蒙乃能尽之，其圣欤贤耶伟乎。",[67,"liáng"]],["p","大块噫气、六合清风，远公之名闻也。四海秋色、神山中耸，远公之清高也。人龙僧凤、高揖巢许，远公之风轨也。白云丹嶂、玉树瑶草，远公之栖处也。蒙后公而生，虽慕且恨也。瞻其遗像，稽首作礼，愿以弊文题于屋壁。",[]],["h","齐已大师留题远公影堂",[0,"qí",1,"yǐ",2,"dà",3,"shī",4,"liú",5,"tí",6,"yuǎn",7,"gōng",8,"yǐng",9,"táng"],"",""],["p","余纪莲社始祖远法师传，内有齐已「陶令醉多招不得」之句，惜乎不得其全。后读贤良陈舜俞《庐山记》得之，曰「白藕池边旧影堂，刘雷风骨尽龙章，共轻天子诸侯贵，同爱吾师一法长。陶令醉多招不得，谢公心乱入无妨，何人到此思高躅，风飐苔痕满粉墙。」",[81,"cháng"],"齐已大师留题远公影堂"],["h","文通大师留题东林",[0,"wén",1,"tōng",2,"dà",3,"shī",4,"liú",5,"tí",6,"dōng",7,"lín"],"",""],["p","《庐山记》载僧匡白留题东林，爱其句佳而有响慕西方之志，就而录之。「东林佳境一何长，兰蕙生多地亦香，堪叹世人来不得，便随云树老何妨。倚天苍翠晴当户，谷口潺湲夜绕廊，到此秖除重结社，自余闲事莫思量。」",[39,"cháng"],"文通大师留题东林"],["h","慧持法师割爱",[0,"huì",1,"chí",2,"fǎ",3,"shī",4,"gē",5,"ài"],"",""],["p","庐山十八贤传云「慧持，师远公之弟也，冲然远量、风神俊爽。一日辞远入蜀，远留之不可，乃叹曰：『人生爱聚，汝独乐离耶？』持曰：『若滞情爱聚者，本不应出家。今既割爱求道，正以西方为期耳。』于是怅然而别。」",[21,"liáng",71,"yìng"],"慧持法师割爱"],["h","僧显得十六观经而大喜",[0,"sēng",1,"xiǎn",2,"dé",3,"shí",4,"liù",5,"guān",6,"jīng",7,"ér",8,"dà",9,"xǐ"],"",""],["p","昔有僧僧显，得新译《十六观经》列净土三事因愿、九品往生，而大喜曰：「吾以身居五浊、众苦婴缠，而遽得此经，若飞出涂炭、羽翼太虚，而今之后念有归矣。」于是僶俛而修者凡九月。一日忽见阿弥陀佛放光接引，身登金刚台而逝。",[],"僧显得十六观经而大喜"],["h","刘遗民厌官爵",[0,"liú",1,"yí",2,"mín",3,"yàn",4,"guān",5,"jué"],"",""],["p","《往生传》曰「东晋刘遗民，初至庐山见远法师。远曰：『官禄巍巍，欲何不为？』刘曰：『君臣相疑、疣赘相戏，晋室无磐石之固、物情有累卵之危。吾何为哉？』远闻之大相器重，遂相与结白莲社。」",[34,"wèi",43,"xiāng",48,"xiāng",69,"wèi",77,"xiāng",82,"xiāng"],"刘遗民厌官爵"],["h","纪诸法师皆生西方",[0,"jì",1,"zhū",2,"fǎ",3,"shī",4,"jiē",5,"shēng",6,"xī",7,"fāng"],"",""],["p","《阿弥陀经不思议神力传》曰「昔长安僧叡法师、慧崇、僧显、慧通，近后周实禅师、西河鸾法师等数百余人，并生西方。西河绰禅师等，因见鸾公得生净土，各率有缘专修净业。绰公又撰西方记验，名『安乐集』，行于世。」",[15,"cháng"],"纪诸法师皆生西方"],["h","净土名义",[0,"jìng",1,"tǔ",2,"míng",3,"yì"],"",""],["p","《法苑珠林》曰「世界皎絜，目之为净。即净所居，名之为土。」《摄论》云「所居之土无于五浊，名曰清净土也。」",[15,"wèi",25,"wèi"],"净土名义"],["h","莲社名义",[0,"lián",1,"shè",2,"míng",3,"yì"],"",""],["p","《释氏要览》云「东晋远法师，雁门人也。止于庐山虎溪，招十八贤士，修西方净业，凿池栽白莲华。又弥陀佛国以莲华分九品，次第接人，故称莲社。或有云：嘉此社人不为名利淤泥所染，喻如莲华，故以名之。",[76,"wèi"],"莲社名义"],["p","又有云：远公有弟子名法要，能刻木为十二莲华，植于水中、用以机关，凡析一叶是一时，与刻漏无差，俾礼念不失时。因此名其社为莲社也。」",[16,"wèi",58,"wèi"]],["h","西域与西方净土不同",[0,"xī",1,"yù",2,"yǔ",3,"xī",4,"fāng",5,"jìng",6,"tǔ",7,"bù",8,"tóng"],"",""],["p","此方儒典盛说西方，如《周书异记》「苏由奏周昭王曰：『有大圣人，生在西方。』」又《列子》「商太宰问孔子，孔子答曰：『西方有圣者焉。』」《文中子》曰「佛法乃西方之教。」此等儒书皆以佛教为西方，乃是西土五天竺国，非所谓西方净土也。",[90,"wèi"],"西域与西方净土不同"],["p","且一三千大千世界，即释迦佛一化之境，五天竺国当阎浮之中，神州在彼东南，以此望彼故号西方。若是阿弥陀佛西方净土，出在大千世界之外，复过十万亿佛刹，即知与此南阎浮提西方五天竺国远近霄壤诚不可雷同也。",[]],["h","庐山莲社图记",[0,"lú",1,"shān",2,"lián",3,"shè",4,"tú",5,"jì"],"",""],["p","白莲社图，熙宁龙眠李公麟伯时所作也。即云松泉石遂为道场，不以屋室碍所见也。挈经乘马以入者，谢康乐灵运也。篮舆而出随以酒者，陶潜渊明也。捉手相遇而笑谈者，社主法师慧远与简寂先生陆修静也。坐石相对者，罽宾佛陀耶舍尊者与佛驮跋陀罗尊者也。",[24,"wèi",39,"chéng",69,"xiāng",94,"xiāng"],"庐山莲社图记"],["p","设师子金像而赞佛事者，雁门周续之道祖与法师昙常道昺也。围坐于石台而翻经者，彭城刘遗民仲思、南阳张诠秀硕、西林释觉寂大师慧永，与法师慧持、慧叡也。观流瀑而浣足者，南阳张野莱民也。据胡床而凭几者，东林普济大师竺道生也。",[]],["p","坐兽皮而执白羽者，豫章雷次宗仲伦也。展法具而趺坐者，法师昙诜与道敬也。策杖而行于山径间者，法师昙顺、南阳宗炳少文也。盖雷仲伦、刘仲思周、道祖、宗少文、张莱民、张秀硕，皆慕远师名德而投社者也。",[]],["p","若释慧永、道生、耶舍尊者、跋陀罗尊者、慧叡，皆与远师道德相契者也。慧持，则远师之睠弟也。昙顺、昙常、道昺、道敬、昙诜，皆远师之弟子也。是为十八贤。至于陆修静，则远公每与之游，必过虎溪者也。陶渊明，则远公为置酒邀之，而不肯入社者。",[28,"xiāng",68,"wèi",101,"wèi"]],["p","谢灵运，则常种池莲愿入社，远公止之者也。右三人，外驰驱行者，执经俗士。与僮行胡奴，凡十七人，皆附于图。自远公而下十八贤，陈舜俞令举为庐山记，自有传。龙眠李楶德素为书其略。绍兴改元岁次辛亥腊月望日谨记。",[65,"wèi",80,"wèi"]],["h","念佛三昧宝王论跋",[0,"niàn",1,"fó",2,"sān",3,"mèi",4,"bǎo",5,"wáng",6,"lùn",7,"bá"],"",""],["p","夫子曰：「立则见其参于前也，在舆则见其倚于衡也，夫然后行。」《汉书》曰「坐则见尧于墙，食则见尧于羹，道之不可须臾离如此。」虽然，此特域中之道尔。《楞严经》云「若诸众生忆佛念佛，现前当来必定见佛，不假方便自得心开。」",[],"念佛三昧宝王论跋"],["p","余谓修念佛三昧，亦当如参前倚衡与夫见尧之义，行住坐卧皆应忆念，何患不见佛哉。此真出世成道之要津也，岂特见尧于墙于羹但虚想乎。",[27,"yìng"]],["p","政和七年十一月三日，于符离境舟中，因观飞锡《念佛三昧宝王论》，遂思夫吾夫子与汉史之言，与佛合若符契，乃纪于此帙，冀时观之以自策焉。凡见闻者，其亦勉诸。黄伯思长孺父谨书。",[78,"cháng"]],["h","发心决定必得生",[0,"fā",1,"xīn",2,"jué",3,"dìng",4,"bì",5,"dé",6,"shēng"],"",""],["p","智觉寿禅师《神栖安养赋》注文曰「但发心者，决定得生。祇虑信不坚牢，前后间断耳。」禅师此语真实，读者幸窃铭心。",[35,"jiàn"],"发心决定必得生"],["h","净土有三十种利益",[0,"jìng",1,"tǔ",2,"yǒu",3,"sān",4,"shí",5,"zhǒng",6,"lì",7,"yì"],"",""],["p","《群疑论》云「西方净土，凡有三十种益。一受用清净佛土；二得大法乐；三亲近佛身；四游历十方供养诸佛；五于诸佛所得受记莂；六福慧圆满；七速证菩提；八天人同会；九常无退转；十行愿增益；十一灵禽演法；十二风树乐音；十三水说苦空；十四乐声微妙；",[84,"hèng",100,"yuè"],"净土有三十种利益"],["p","十五永绝三涂；十六身真金色；十七形无丑陋；十八具足五通；十九常住正定；二十无诸不善；二十一寿命永长；二十二衣食自然；二十三但受诸乐；二十四三十二相；二十五无有女人；二十六无有小乘；二十七离于八难；二十八得三法忍；二十九身常光明；",[48,"cháng",72,"xiāng"]],["p","三十得那罗延身。」",[]],["h","决定求生当起忻厌",[0,"jué",1,"dìng",2,"qiú",3,"shēng",4,"dāng",5,"qǐ",6,"xīn",7,"yàn"],"",""],["p","天台《十疑论》曰「今欲决定求生，未知作何行业？且俗人皆有妻子，不断淫欲，还得生彼否？答：若决欲生，须具二行。一者厌离行。常观此身脓血屎尿恶露臭秽，一观淫欲身从贪爱生，即是种子不净；二观父母交会赤白和合，即是受生不净。",[52,"háng"],"决定求生当起忻厌"],["p","三住母胎藏，即是住处不净。四在母胎时唯食母血，即是食噉不净。五月满从产门出，即是初生不净。六身内脓血，即是举体不净。七死后胮胀烂坏，即是究竟不净。观自既尔，观所爱人亦然。如是观者，纵使妻房不能顿断，亦渐渐减小。二者忻愿行。",[]],["p","所以求生者，为欲救拔一切众生苦故。然后希心起想，缘弥陀佛金色相好，又观彼土七宝庄严妙乐。此谓忻愿门也。」",[6,"wèi"]],["h","净土十疑论叙",[0,"jìng",1,"tǔ",2,"shí",3,"yí",4,"lùn",5,"xù"],"",""],["p","事有难见则有疑，纷疑委感不唯干众人，虽其鹙子，犹且在小乘而怀以厌、趋大乘而疑以难。其居净秽则疑混。混也者，隐而有以不能辨者也。疑也者，似而有以不能决者也。以鹙子最大之智，不能决疑混之理，是岂有所未思哉？佛道之难思，所未至也。",[],"净土十疑论叙"],["p","故曰四果之明不能测如来之奥，十地之圣不能穷极果之妙。矧籍凡夫生无慧目，陷三界，有必因之妄；指净土，胶难转之疑。疑之于身，知五蕴之未灭；疑之于心，知万惑之未遣；疑之于行，知六度之未济。",[]],["p","由漂流未济之行，期济于己济之域，在于其己犹惑之，况他人哉。此物情难信，为道俗所共疑也。隋智者大师，心与物冥，智将神会，乘时翼教，异迹尤着。因其所异，考其所证，不知其三贤之人乎？十圣之人乎？其为应正等觉妙神化于难思乎？盖亦思之不能知也。",[35,"wèi",59,"chéng",95,"wèi",96,"yìng"]],["p","但大师念定总持昭晣行业，期生净土间无容发。发大师之所有存者，其《十疑》之文乎。然其文，远取诸经、近取诸论，去就其意以取诸传，无离经以备事、无饰辞以增巧，审辞达意，能极九品之所生，乃见大师之用心也。见大师之心者，其于净土有疑乎？",[]],["p","所谓高天无云、群星列彩，经纪之所相殊、躔次之所相异，粲粲然无一而隐者也。余得其文，载念能仁所称净土者累焉，诸佛证而成之者，或舌相以覆大千、或潮音而可梵说。余与大师遐年相隔，不得一时以相辉映，乌有今日尚无言哉？",[16,"xiāng",23,"xiāng",63,"xiāng",83,"xiāng",91,"xiāng"]],["p","故于论首略陈一二，以庆于所怀。虽辞肤理浅，不足起大师之化，在其先佛证成之义且有归矣。",[]],["h","刻净土十疑论跋",[0,"kè",1,"jìng",2,"tǔ",3,"shí",4,"yí",5,"lùn",6,"bá"],"",""],["p","吴兴黄公钺，顷甞刊印天台《十疑论》。题其后曰「古人以惧心怵迫，发矢入石；怒气激烈，刺山飞泉。诚一由中，无情能感。况于裂除疑网、凝结信根，念佛三昧精进不变，净土虽远决定得生。",[],"刻净土十疑论跋"],["p","而世人疑信相半，是用掇智者之答问，列无为之序引，刊印普施，用广流传，助我善友坚持信心者也。」",[5,"xiāng"]],["h","劝念三世诸佛偈",[0,"quàn",1,"niàn",2,"sān",3,"shì",4,"zhū",5,"fó",6,"jì"],"",""],["v","过去诸如来，　安住秘密藏，\n现在十方佛，　成道转法轮，\n未来诸世尊，　三乘六道是。\n由妄想执着，　结烦恼盖缠，",[46,"zhuó"],"劝念三世诸佛偈"],["v","迷成六道身，　虚受三界苦，\n唯念过去佛，　不敬未来尊。\n与佛结冤雠，　或烹宰杀害，\n不了众生相，　全是法性身。",[43,"liǎo"]],["v","昔有常不轻，　礼拜于一切，\n言我不轻汝，　汝等当作佛。\n若能念自他，　同是未来佛，\n现在增福寿，　生生生佛国。",[]],["h","慈慧梵行法门偈",[0,"cí",1,"huì",2,"fàn",3,"xíng",4,"fǎ",5,"mén",6,"jì"],"",""],["v","酒肉与淫欲，　三者不相离，\n若人噉酒肉，　色力既充盛，\n必思行淫欲。　若人荒淫欲，\n血气既枯燥，　必思噉酒肉。",[10,"xiāng"],"慈慧梵行法门偈"],["v","若人断酒肉，　自然离淫欲，\n若人离淫欲，　自然忘酒肉，\n能除此三事，　一切戒具足。\n若不断此三，　长囚三有狱，",[49,"cháng"]],["v","谈禅与说教，　悉是谤佛法。\n智觉禅师云：　若不诫食肉，\n永断慈悲种；　若不诫饮酒，\n永断智慧种；　若不诫淫欲，",[]],["v","永断清净种。　诫肉显本慈，\n诫酒发本慧，　诫淫复本净，\n本净即法身，　本慧是般若，\n本慈为解脱，　三身及三德，",[39,"rě",44,"wèi"]],["v","悉由三事生。　是故此法门，\n名慈慧梵行，　咸依大乘教，\n尽是诸佛言。　普愿如说行，\n同生极乐国。",[]],["h","淫欲杀害更相助发",[0,"yín",1,"yù",2,"shā",3,"hài",4,"gèng",5,"xiāng",6,"zhù",7,"fā"],"",""],["p","《龙舒净土文》曰「饮食男女，人之大欲。制之若无，斯为圣人；节而不纵，可为贤人；纵而不节，是为下愚。盖此二者，造业之所，更相助发。盖饮食充则血气盛使淫欲多，淫欲多则反损血气，又赖饮食以滋补。若俱能省减，此乃安身延年之道也。",[25,"wèi",35,"wèi",45,"wèi",60,"xiāng"],"淫欲杀害更相助发"],["p","慈觉师云：『饮食于人日月长，精粗随分塞饥疮，才过三寸成何物？不用将心细校量。』务实野夫云：『皮包骨肉并尿粪，强作娇娆诳惑人，千古英雄皆坐此，百年同作一坑尘。』果戒得此二事，在世何由有疾病夭折、身后何由有地狱鬼畜？",[12,"cháng",35,"jiào"]],["p","若决欲求生净土，当谨护于此。」",[]],["h","国清寺三隐士",[0,"guó",1,"qīng",2,"sì",3,"sān",4,"yǐn",5,"shì"],"",""],["p","唐贞观中有寒山、拾得、丰干三人，隐于天台国清寺。始者正谏大夫闾丘胤出刺于台州，尚未登途而遽尔沈疴，欲起不能。忽见一僧曰：「吾丰干也，其止者天台。以公病故来。」因取水噀其面，病即而稣。",[28,"dài"],"国清寺三隐士"],["p","公幸其复生，因复请曰：「天台吾属邑，其有贤者可亲乎？」干曰：「可亲而不可见，寒山焉。可见而不可附，拾得焉。彼文殊、普贤二大士也。」胤至郡之五日，访之，僧道翘曰：「丰干院在经藏后，今已无人。寒拾见在厨然爨。」又问：「丰干作何行业？」",[86,"zàng"]],["p","答曰：「唯事供舂，夜则唱歌自乐，时复骑虎松径往来。」公至厨，见而礼之。且诟且骂曰：「丰干饶舌。彼自弥陀不识，却来礼我何为？」徒众惊之，二子隐矣。古人有言曰：「圣贤混迹，而世难见。」岂其人耶？三士之诗，警世良多，具见本集。",[59,"wèi"]],["h","评龙牙禅师颂",[0,"píng",1,"lóng",2,"yá",3,"chán",4,"shī",5,"sòng"],"",""],["p","《传灯录》纪龙牙遁禅师颂曰「成佛人稀念佛多，念来岁久却成魔。君今欲得自成佛，无念之心不校多。」",[],"评龙牙禅师颂"],["p","多见禅人常举此颂以障念佛之人，盖彼专以空寂为宗，遂将念佛为着相者。殊不知《胜天王般若》有所谓「以无所念而修念佛」，是岂有着相之病乎？谨和一颂以破其惑云：念佛人多成佛多，谁云岁久却成魔？清珠浊水喻亲切，唤不回头争柰何。",[21,"wèi",28,"wèi",30,"xiāng",41,"rě",61,"xiāng"]],["h","圆泽法师报缘生死",[0,"yuán",1,"zé",2,"fǎ",3,"shī",4,"bào",5,"yuán",6,"shēng",7,"sǐ"],"",""],["p","士人李源与僧圆泽以道相契，一日相约游西蜀。李欲自荆州路，泽欲自长安路，泽不得已，从源之志。舟抵荆州南浦，忽见妇人锦裆负汲。泽见而泣曰：「吾不欲行，此为是也。王氏，吾当为之子，孕三岁矣。吾既来，无可逃者。",[10,"xiāng",15,"xiāng",31,"cháng",74,"wèi",83,"wèi"],"圆泽法师报缘生死"],["p","过三日浴儿，愿公临我，以一笑为信。后十二年中秋月夜，可于杭州天竺寺外相见。」言已坐亡。妇人竟产，过三日，源往请见儿，果一笑。自后十二年，源赴其约，至西湖葛洪川畔，忽闻牧童扣角而歌曰：「三生石上旧精魂，赏月吟风不要论。",[14,"wèi",34,"xiāng"]],["p","惭愧情人远相访，此身虽异性长存。」源因问曰：「泽公健否？」彼答曰：「李公真信人也。然俗缘未尽，切勿相近。唯勤修不堕，乃复见。」言已又歌曰：「身前身后事芒芒，欲话因缘恐断膓。吴越江山寻已遍，却回烟棹上瞿塘。」言已遂去。",[5,"xiāng",13,"cháng",49,"xiāng"]],["p","余观泽公能出入生死不昧，颇为达者。虽然，亦以生死未尽之故，所以累经胎狱之苦也。窃甞闻：诸小教初果圣人为欲惑所牵，七返人间天上，次第受诸生死。故《大论》有「初果生屠儿家」之说。至二果位，犹有一来欲界生者。",[13,"wèi"]],["p","今详泽师所为，为大乘上位权示生死如此耶？为小乘根性次第实受生死耶？若实小乘初果人，虽未出三界，其任运必出三界；虽未入大乘，其于方便土中必任运入大乘，固无可虑者。苟惟不然，则轮转五道，方未有涯矣。",[5,"wèi",7,"wèi",20,"wèi"]],["p","然则生死之难出有如此者，较之净土横截径路之修，可不加勉哉。",[]],["h","布法师净土非所愿",[0,"bù",1,"fǎ",2,"shī",3,"jìng",4,"tǔ",5,"fēi",6,"suǒ",7,"yuàn"],"",""],["p","准《续高僧传》，慧布法师，广陵人，姓郝氏，家本将师。少怀道操，从师剃染，于道深研，时号得慧布，陈朝诸王甞从受戒。师甞有言曰：「方土虽净，非吾愿也。若使十二大劫莲华中不得见佛，但自受乐，不若三涂救苦众生也。」殆师之终，七日大地震动。",[],"布法师净土非所愿"],["p","坐脱之次，手屈三指。太史奏云「得道人星灭矣。」",[]],["p","布公此说固发于悲智心者，然兹乃是已得无生忍位，及粗垢先落之人方能尔耳。降此已还至乎博地，则自尚不能救，安能救他？犹无船援溺，则彼此俱没矣。今观布公临终手屈三指，纵未为应生菩萨，抑亦愿生果位无疑矣。苟未到此田地，要须常不离佛。",[82,"wèi",83,"yìng"]],["p","俟我道力既成，然后却来五浊度生可也。不然则《大论》所谓「具缚凡夫有大悲心，愿生恶世救苦，无有是处」者，可不鉴乎。",[]],["h","徐陵丞相发五誓愿",[0,"xú",1,"líng",2,"chéng",3,"xiàng",4,"fā",5,"wǔ",6,"shì",7,"yuàn"],"",""],["p","《国清百录》纪陈朝宰相发愿云：「陵和南。弟子思出樊笼，无由羽化。既善根微弱，觊愿力庄严。一愿临终正念成就，二愿不更地狱三涂，三愿却来人间不高不下处托生，四愿童真出家如法奉戒，五愿不坠流俗之僧。凭此誓心以策西暮，今书丹悃仰乞证明。」",[72,"chǔ"],"徐陵丞相发五誓愿"],["h","评世人发来生出家愿",[0,"píng",1,"shì",2,"rén",3,"fā",4,"lái",5,"shēng",6,"chū",7,"jiā",8,"yuàn"],"",""],["p","灵芝大智律师《观经义疏》曰「有人发愿，愿未得道前，所生之处值佛闻法、童真出家。今谓若生净土，则任运值佛、出家为僧。秖由不知净土，故有此愿。亦犹徐陵愿云『愿却来人间不高不下处托生、童真出家。』彼在儒流，不在言责。",[54,"wèi",85,"chǔ"],"评世人发来生出家愿"],["p","禅讲宗师率多此见，甞试语曰：汝今已得男子出家，秖合便求出离。何乃复求男子，再愿出家？略无胜进乎？」",[]],["p","灵芝评徐相不在言责，实责之深矣。虽然徐之为儒，固非常流，盖甞禀学吾祖天台，是实深谙教观者。其五誓愿，乃对智者以陈之，故见之于《百录》中。斯盖有志为物洪通，是故然尔。",[4,"xiāng",20,"wèi",72,"wèi"]],["p","殆乎改报而来，果酬夙愿，为僧学道、师承章安，补天台第六祖，即所谓法华智威尊者者是也。故高丽智淳师赞之曰：「亲逢智者陈良愿，果作宗师副夙期。」夫如是，灵芝疏记虽欲救弊，何玉石之不分耶？",[12,"wèi"]],["h","评晁太傅以净土为小乘",[0,"píng",1,"cháo",2,"tài",3,"fù",4,"yǐ",5,"jìng",6,"tǔ",7,"wèi",8,"xiǎo",9,"shèng"],"",""],["p","晁太傅《耄智遗书》曰「作净土观法，乃小乘权术也。有能有所、有取有舍，尽为生死轮回。见大乘之人，当自了知。」",[],"评晁太傅以净土为小乘"],["p","晁公逈显官于仁庙朝，引年多暇，广阅内外典籍，详求理味，慕超尘世，着《道院集》及《法藏碎金》，读者谁不赏心。然观其造趣，唯以一真虚静为所诣之处。晚节又譔《耄智》一书，中间建言净土是小乘权术等者，此失旨之尤也。",[41,"zàng",65,"wèi"]],["p","嗟夫晁公高明卓识，而不晓佛教大小乘，遽出此言，骥𫘧不追矣。余固不敏，且欲要与公结净土缘，故勉强论之。原夫小乘之为教，以教偏行拙故，唯诠一真空。若见思破已，则身沦太虚，亦无国土可生。安得言小乘权观净土乎？",[46,"qiǎng",55,"wèi"]],["p","当知大乘方说中道妙理、身土交参，故有尘尘佛刹之谓。若论受生，盖生即无生、无生即生矣。故杨无为曰：「有念同无念，无生即是生，不劳移一步，透彻觉皇城。」是也。广明此义，如天竺行愿决疑及四明答杨文公书，味道君子试捡详之。",[85,"hèng"]],["h","世有六种人于净土自障",[0,"shì",1,"yǒu",2,"liù",3,"zhǒng",4,"rén",5,"yú",6,"jìng",7,"tǔ",8,"zì",9,"zhàng"],"",""],["p","《观经义疏》云「略说于净土自生障隔，有六种人。一云：净土难生，吾无力量，非敢过望，但不失人身足矣。一云：吾毁戒破斋，恶业深重，净土何由可生？一云：佛说西方，权诱众生且令为善，皆无其实。见修净业，返生嗤笑。",[84,"wèi"],"世有六种人于净土自障"],["p","一云：聪明利智直悟己心，任己所为无非合道，岂同下士念佛耶？一云：凡夫血气所聚，假名为身。及乎死去，百骸归空。何有净土可生耶？一云：临终作想，夺彼胎阴，刹那换报，不必历胞胎也。大哉我佛大慈，开示净土、殷勤劝往。",[15,"wèi",41,"wèi"]],["p","自甘沈溺，如来说为可怜悯者。慈恩法师有言『唯安养净业捷直可修，欲得临终离诸怖畏、众圣现前授手接引，当学此法。』古贤法语能无从乎？」",[8,"wèi"]],["h","斥人谓修净土为取着",[0,"chì",1,"rén",2,"wèi",3,"xiū",4,"jìng",5,"tǔ",6,"wèi",7,"qǔ",8,"zhe"],"",""],["p","《观经义疏》云「有人谓求生净土、念佛修观，皆是执着取相，殊非超越之法。今谓佛言不着相者，盖令不着我人众生寿者，不住所修法相，遣荡人法二执，即达人法二空，何甞以系念进修而为着相乎？今谓若修念佛三昧，定非着相，以佛身无相，有何可着？",[24,"zhuó",26,"xiāng",41,"xiāng",84,"wèi",86,"xiāng",101,"xiāng"],"斥人谓修净土为取着"],["p","夫般若真空，元为修六度人令不住相。六度不修，般若焉用？真学道者，达修无修、了念无念，终日修而未始修、终日念而未甞念。故《金刚经》云『无我人众生寿者，修一切善法，则得阿耨菩提。』故知了达之士何甞不修善耶？」",[2,"rě",7,"wèi",15,"xiāng",23,"rě",37,"liǎo",90,"liǎo"]],["h","辨于色声求佛名为邪道",[0,"biàn",1,"yú",2,"sè",3,"shēng",4,"qiú",5,"fó",6,"míng",7,"wèi",8,"xié",9,"dào"],"",""],["p","《观经义疏》「问曰：经云『若以色见我，以音声求我，是人行邪道，不能见如来。』今观佛念佛，岂非色见声求耶？答曰：三十二相犹皎月落于百川、四辨八音若清响发于幽谷。然有披潭捉月、入谷寻声，不了性空故不见佛。",[58,"xiāng",92,"liǎo"],"辨于色声求佛名为邪道"],["p","达士不尔，了色非色，何妨端想于圣容；达声非声，岂碍侧闻于妙法。故《华严》云『色相不是佛，音声亦复然，亦不离色声，见佛神通力。』觌兹妙语，宁复生疑障乎？」",[5,"liǎo"]],["h","世有十种人命终不得念佛",[0,"shì",1,"yǒu",2,"shí",3,"zhǒng",4,"rén",5,"mìng",6,"zhōng",7,"bù",8,"dé",9,"niàn",10,"fó"],"",""],["p","《群疑论》云「予观世间，有十种人命终不得念佛。一者善友未必相遇，故无劝念之理。二者业苦缠身，不遑念佛。三或偏风失语，不能称佛，四者狂乱失心，注想难成。五或遭水火，不暇志诚。六遭遇豺狼，无复善友。七临终恶友，坏彼信心。",[29,"xiāng"],"世有十种人命终不得念佛"],["p","八饱食过度，昏迷致死。九军阵斗战，奄尔而亡。十忽坠高岩，伤坏性命。如是十种众生，命终断不念佛往生。应须预修使净业先成，纵经难缘，必得弥陀接引而往也。」",[49,"yìng"]],["h","答净土是被钝根权说问",[0,"dá",1,"jìng",2,"tǔ",3,"shì",4,"bèi",5,"dùn",6,"gēn",7,"quán",8,"shuō",9,"wèn"],"",""],["p","隆兴中台宗有思梵讲主，久居临平山，解明行峻，深造一家教观渊源。每与士大夫往复，随有所问，答释粲然，具见于《会宗集》。一日有通判郑公问曰：「经教中所明念弥陀佛愿生净土。此莫专为钝根方便权说否？上根一超佛地，岂假他佛之力耶？」",[86,"wèi"],"答净土是被钝根权说问"],["p","师答曰：「吾宗先达呵此说云『佛世文殊、普贤，灭后马鸣、龙树，此土智者、智觉，皆愿往生。应是钝根乎？释迦劝父王净饭并六万释种往生，应尽是凡器乎？若以此为权，将何为实？』",[64,"yìng",74,"wèi",79,"wèi"]],["p","昔孙莘老亦疑于此，因会杨次公、王敏仲辩论，遂息此疑，乃云『则知净土非圣人之权设，真禅侣之栖止也。』当知本朝洞晓净土，唯杨、王二贤矣。杨叙《决疑集》引《华严》云『知一切法犹如影像，目心如水。佛不来此，我不往彼。",[]],["p","我若欲见阿弥陀佛，随心即见。』是知注念者定见，斯乃称性实言，非权教也。」",[]],["h","念佛成就三力则易超往",[0,"niàn",1,"fó",2,"chéng",3,"jiù",4,"sān",5,"lì",6,"zé",7,"yì",8,"chāo",9,"wǎng"],"",""],["p","《会宗》云「多见世间人，从前念佛，及乎病苦，乃怕说着死字，秖念观音求救。吾谓斯人颠倒之甚。今为说三种之力，可决疑情，令念佛有味。一者众生本具佛性力，众生本心自具佛性，与阿弥陀等无有异。",[46,"wèi"],"念佛成就三力则易超往"],["p","如《如来藏经》云『佛观一切众生烦恼心中，有如来身结加趺坐，俨然不动、德相具足。』即其义也。二弥陀慈光摄取力。经云『佛心者大慈悲是，以无缘慈摄诸众生。』又佛有八万四千光明，摄取念佛众生，其心不舍。是其义也。三者信心念佛功勋力。",[4,"zàng",35,"xiāng",95,"shě"]],["p","信心念佛人如子叫母，母必护之。如经云『忆佛念佛，现前当来必定见佛。』是也。此三种力，如三股绳合为大索，能牵重物至他方也。又如水火镜子，若将对日，以艾引之，即得火矣。对月得水亦然。",[47,"wèi"]],["p","今以镜体具水火性，可喻众生本具佛性力也，须假日月之光来照，可喻弥陀慈光摄取力也。以镜艾能引水火，可喻信心念佛功勋力也。此三种物和合水火方生，喻三力相资得生净土则易也。」",[73,"xiāng"]],["h","辨般舟念佛心有想则痴",[0,"biàn",1,"bān",2,"zhōu",3,"niàn",4,"fó",5,"xīn",6,"yǒu",7,"xiǎng",8,"zé",9,"chī"],"",""],["p","《会宗》「问曰：《般舟经》中令念念想阿弥陀佛，此则心有想也。而经后乃云『心有想则痴，无想即涅槃。』前后相违何耶？答曰：彼经初明观想弥陀，不可无念。",[9,"bān",51,"xiāng"],"辨般舟念佛心有想则痴"],["p","后约三昧功成，见十方佛住立空中，此时当了我心佛心同一真性不可思议，故云『有想则痴，无想即涅槃。』非谓从初不得观想也。又复无念无生之智，佛地方成。今人未入观行之门，便说无生无念，岂知马鸣所教从念至于无念、从说至于无说。",[]],["p","《文殊般若经》云『如人学射，久习即巧。后虽无心，箭发皆中。若人欲入一行三昧，专称名字，念念相续，即于念中见十方佛。』是知以念止念、以言遣言，皆佛祖修行之正辙也。」",[4,"rě",45,"xiāng"]],["h","辨志公愚人乐往西方",[0,"biàn",1,"zhì",2,"gōng",3,"yú",4,"rén",5,"lè",6,"wǎng",7,"xī",8,"fāng"],"",""],["p","《会宗》「问曰：经教有云『智者炽然求生净土。』禅集中有志公语曰『智者知心是佛，愚人乐往西方。』是则修净土者是愚人耶？答：此或后人造语耳。纵是志公之言，盖取唯心即佛之意，不取观念弥陀，此名以理夺事故也。",[],"辨志公愚人乐往西方"],["p","如先德曰『若以理夺事，则无净秽取舍之殊。若以事夺理，则有舍苦得乐之异。』应更问曰：若事理一如、体非相夺，又作么生？答曰：也知秖在秋江上，明月芦花何处寻。」",[16,"shě",36,"yìng",49,"xiāng"]],["h","三菩萨愿生兜率天",[0,"sān",1,"pú",2,"sà",3,"yuàn",4,"shēng",5,"dōu",6,"shuài",7,"tiān"],"",""],["p","《十疑论》云「兜率天弥勒所居，又有女人，诸天爱着。不如弥陀净土。昔西国有无着、世亲、师子觉三菩萨，结契同生兜率。若先去者得见弥勒，誓来相报。师子觉前亡，数年不来。后世亲亡，三年已方来。无着问曰：『何故尔迟？』",[8,"shuài",54,"shuài",67,"xiāng"],"三菩萨愿生兜率天"],["p","世亲曰：『吾至彼听弥勒一坐说法，旋遶即来。彼天日长，故此三载。若师子觉生彼，在外天宫，著于五欲。自去总不见弥勒，是故不来。』诸小菩萨生彼尚着五欲，何况凡夫。为此故劝生西方，不劝生兜率也。」",[24,"cháng",78,"wèi",90,"shuài"]],["h","辨心净则国土净",[0,"biàn",1,"xīn",2,"jìng",3,"zé",4,"guó",5,"tǔ",6,"jìng"],"",""],["p","世有寂室净土文小卷，观其语言谆谆，其必王龙舒之为文也。余读之颇爱渠评禅宗不修净业者云「游心禅定悟性宗人，示以净土，必曰：『净土唯心。我心既净，则国土净。何用别求生处？』今复问之：且《净名经》中，如来以足指案地，见娑婆悉皆严净。",[23,"wèi"],"辨心净则国土净"],["p","而众会不见，唯螺髻梵王得知。今之修禅者能如梵王所见清净土否？况汝所居卑室陋屋，必羡之以大厦高堂。脱粟藜羹，必羡之以珍羞甘美。弊袍端褐，必羡之以绫罗轻縠。若云心净土净，则不消如上分别也。况当老病死苦世间违情之时，颜色与未悟者同。",[]],["p","是则口唱心净土净之言，身被秽土苦恼之缚。其自欺之甚也。不然，应须信教仰理，于净土一门择善从而修之。」",[30,"yìng"]],["h","求生净土托佛愿力则易",[0,"qiú",1,"shēng",2,"jìng",3,"tǔ",4,"tuō",5,"fó",6,"yuàn",7,"lì",8,"zé",9,"yì"],"",""],["p","寂室曰：「众生泛修善业，唯依自力，故难成就。若修净土，依佛愿力，故易建立。自力难成者，众生心志劣弱、恶业厚重，以劣弱之心，敌厚重之业，是故难胜。而况外为恶友魔外所折，或为酒色财帛所汩，所修善法岂易得成乎？",[75,"wèi",84,"wèi"],"求生净土托佛愿力则易"],["p","依佛愿力易立者，良由弥陀本愿度生，下至十念功成即往，依怙佛之是愿，故修善法即易建立。譬如二人欲渡大海，往诣宝山求宝。一人种树，待其长大，造船以往。无何其树为霜雹人畜所摧，竟不成材者有之。纵复成材，岁月长久，云何卒得成船？",[77,"wèi",100,"cháng"]],["p","自力修行亦复如是之难。一人者更不造船，即于海岸等候，忽偶商主乘一大舶，是人即便投告。商主悯之，即便引手招接上船，风帆利便，撚指之间便到宝山。依佛愿力得生西方，亦复如是。其商主者，以譬如来接引众生。",[30,"chéng"]],["p","其大舶者，即是佛之大愿，普度一切海，是越生死之长流。宝山，乃极乐国土也。龙树《十住毗婆沙论》赞佛，所谓『乘彼八道船，能渡难度海』，即此旨也。",[23,"cháng",52,"chéng"]],["p","大哉阿弥陀佛与二菩萨，乘大愿船泛生死海，就此娑婆苦恼之乡，呼引一切众生上大愿船、越生死海，到于西方涅槃彼岸。谅无余蕴矣。」",[11,"chéng"]],["h","道门成仙不出轮回",[0,"dào",1,"mén",2,"chéng",3,"xiān",4,"bù",5,"chū",6,"lún",7,"huí"],"",""],["p","寿禅师《安养赋》注文曰「西方佛土十刹宝王，长舌称扬，不同道门之书，皆云青乌衔来、石崖崩得。既无能说之人，又无所说之处，足知诳诞不可依据。设得上升，不出轮回三界也。」",[21,"cháng"],"道门成仙不出轮回"]]},{"label":"卷下","kicker":"净土论疏 · 卷下","guide":"","lines":[["h","释不可以少善根得生彼国",[0,"shì",1,"bù",2,"kě",3,"yǐ",4,"shǎo",5,"shàn",6,"gēn",7,"dé",8,"shēng",9,"bǐ",10,"guó"],"",""],["p","慈恩《弥陀通赞钞》云「经云『不可以少善根福德因缘得生彼国』者，良恐众生曾闻佛说临终十念即得往生，我今天命未尽，且当放逸。为遮于此故，言不可以少善根得生彼国。言我今天命未尽者，即愚人见解也。人命无常，如同转烛，何得久住乎？",[60,"wèi"],"释不可以少善根得生彼国"],["p","如佛在世，有诸比丘作无常观，佛问云何？比丘答言：『出息不保入息。』佛言：『真得无常相也。』」",[41,"xiāng"]],["h","海慧禅师示心净土净",[0,"hǎi",1,"huì",2,"chán",3,"shī",4,"shì",5,"xīn",6,"jìng",7,"tǔ",8,"jìng"],"",""],["p","《传灯录》载海慧禅师一日有学人问曰：「愿生净土，未审实有净土否？」师曰：「经云『欲得净土，当净其心。随其心净，即佛土净。』若心清净，所在之处皆为净土。譬如生国王家，决定绍王基业。发心向佛道，是生净佛国。其心若不净，在所生处皆是秽土。",[71,"wèi"],"海慧禅师示心净土净"],["p","净秽在心，不在国土也。」",[]],["h","大智律师示事理不二",[0,"dà",1,"zhì",2,"lǜ",3,"shī",4,"shì",5,"shì",6,"lǐ",7,"bù",8,"èr"],"",""],["p","师甞为山阴慈慧文法师作净土集序，其略曰：古今学佛多惑事理，谓理则纤尘不立、言事则万像森罗，凝心住寂则为理观、动用造修则为事行。遂引古云「实际理地不受一尘，佛事门中不舍一法。」斯乃理事敌立、空有并驰也。",[2,"wèi",50,"wèi",59,"wèi",82,"shě"],"大智律师示事理不二"],["p","予甞变其语曰：实际理地不少一尘、佛事门中不立一法。何则？由实际理具一切法，岂少一尘乎？由佛事门离一切相，岂存一法乎？如此则方见理事一如、空有不二矣。",[50,"xiāng"]],["h","女子坐亡骨生莲华",[0,"nǚ",1,"zǐ",2,"zuò",3,"wáng",4,"gǔ",5,"shēng",6,"lián",7,"huā"],"",""],["p","杂说云「温州民间有一女子，忽坐亡，后于灰骨器中乃生青莲华一朵，众人奇之。」时智觉寿禅师闻见，说偈赞之曰：「性心之门，千圣同伦。神归净土，莲出灰盆。」",[],"女子坐亡骨生莲华"],["h","圆辨法师说唯心净土",[0,"yuán",1,"biàn",2,"fǎ",3,"shī",4,"shuō",5,"wéi",6,"xīn",7,"jìng",8,"tǔ"],"",""],["p","延庆圆辨法师有唯心净土说，已刻前录。今于《宝珠集》又得其要曰：唯心净土，一而已矣。良由弥陀悟我心之宝刹、我心具弥陀之乐邦，虽远而近不离一念、虽近而远过十万亿刹。譬如青天皓月，影临众水，水不上升、月不下降，水月一际自然照映者也。",[],"圆辨法师说唯心净土"],["h","解空法师弥陀尊像赞",[0,"jiě",1,"kōng",2,"fǎ",3,"shī",4,"mí",5,"tuó",6,"zūn",7,"xiàng",8,"zàn"],"",""],["p","四明宝云道场有义学思觉，命工画阿弥陀佛接引化像，冀欲增长念佛三昧也。持见延庆竹庵，可观稽首说偈赞之曰。",[],"解空法师弥陀尊像赞"],["v","紫金光聚，　白玉明毫，　唯心本性，\n境界非高。　三辈九品，　八德四光，\n一念清净，　即见西方。",[]],["h","补净土礼文法宝赞",[0,"bǔ",1,"jìng",2,"tǔ",3,"lǐ",4,"wén",5,"fǎ",6,"bǎo",7,"zàn"],"",""],["p","天台白云山有净圆法师，传天台教观，甞作西方礼文，灵芝大智律师序而行之。语造天成，诚与天竺忏本并驾。于中但列四圣，而缺赞法一章。霅川李楫居士克意净业，甞补之曰：至心归命礼西方安乐土一切法门微妙圆乘清净法藏。",[96,"chéng",100,"zàng"],"补净土礼文法宝赞"],["v","佛演圆乘今十劫，　法门无尽等虚空，\n风吟宝叶契真经，　波动金渠诠妙典。\n变化又闻鹦鹉舌，　宣流复有频伽声，\n七经专赞义洪深，　法性如空无所说。",[3,"chéng"]],["h","怀玉禅师乘金台往生",[0,"huái",1,"yù",2,"chán",3,"shī",4,"chéng",5,"jīn",6,"tái",7,"wǎng",8,"shēng"],"",""],["p","大宋《高僧传》曰「台州有禅师怀玉，执持律法，名节峭然，唯服布衣一食，长坐不卧。日诵弥陀佛五万声，通课《弥陀经》三十万卷。一日忽见西方圣众，数若河沙。内有一人，擎一银台从窓而入。玉曰：『我自欲得金台往生。』于是而隐。",[34,"cháng"],"怀玉禅师乘金台往生"],["p","玉倍复精进，后时即闻空声曰：『师头上已有光晕，请加趺结印。』时佛光满室，师乃言：『去。』弟子问：『何往？』师说偈曰：『清净皎洁无尘垢，莲华化生为父母。我修道来经十劫，出示阎浮厌众苦。一生苦行超十劫，永离娑婆归净土。』说已含笑而终。",[71,"wèi"]],["p","太守段怀然见而异之，作偈赞曰：『我师一念登初地，佛国笙歌两度来。唯有门前古槐树，枝低秖为挂金台。』」",[43,"wèi"]],["h","宪章法师誓取金台往生",[0,"xiàn",1,"zhāng",2,"fǎ",3,"shī",4,"shì",5,"qǔ",6,"jīn",7,"tái",8,"wǎng",9,"shēng"],"",""],["p","政和中有宪章师仲悯，三衢人也。受业于郡之祥符寺，少年负笈趋永嘉忠法师之室，久之冰寒蓝碧，即往钱唐南屏文公轮下卒其业，众服其议论，遂以虎子称之。后还乡董浮石山，户外屦满。师大其言曰：「吾座下若无五百众，则不讲本部。」",[24,"shào",72,"huán"],"宪章法师誓取金台往生"],["p","师遽出此言，故一生唯讲小部帙耳。洎师之终，乃急归本业寺，集大众于大法堂上。师登师子座，方趺足，忽见西方银台而至，乃喝一声曰：「吾平生解第一义，誓取金台往生。何为不然？」于是瞑目而终。见者莫不惊呼。",[79,"wèi"]],["p","所谓师子座者，盖以木雕饰，宛其生者，高一丈余，上安莲华台座。是寺多出高流，每以是为升陟之阶。唯师一登之，后无复继者。于今寺革为禅，则弃之于殿角矣。吾宗有志昭师，经由是寺，偶一耆宿得其说云。",[40,"wèi",62,"wèi"]],["h","生死本无随妄而有",[0,"shēng",1,"sǐ",2,"běn",3,"wú",4,"suí",5,"wàng",6,"ér",7,"yǒu"],"",""],["p","孤山《闲居编》云「夫枝必有根、流必有源。生实死之根源也。既有其生，安得无死？故《大经》曰『功德黑暗，姊妹相随。有智主人，二俱不受。』此则不受其生，故无其死。若夫天理寂然曾无生灭之朕，妄情纷动遂见去来之迹。譬以清净目观晴明空，都无瑕翳。",[52,"xiāng"],"生死本无随妄而有"],["p","苟瞪目劳视，则狂华乱生。华既有生而亦有灭，愚者好华生而恶华灭，而不知华本自无也。故《楞严》曰『一切众生皆由不知常住真心性净明体，用诸妄想。此想不真，故有流转。』」",[]],["h","唐肃宗皇帝问南阳国师",[0,"táng",1,"sù",2,"zōng",3,"huáng",4,"dì",5,"wèn",6,"nán",7,"yáng",8,"guó",9,"shī"],"",""],["p","《直指净土决疑集》云「唐肃宗皇帝一日召南阳忠国师，问曰：『舍此阴身，当生何处耶？』师答曰：『一真妙性圆同太虚，本无生灭，若随物应现，亦随众生作念去来耳。若也念合太虚真性，舍此已后，随意往生十方佛国。",[63,"yìng"],"唐肃宗皇帝问南阳国师"],["p","如古德道「各各自努力，龙华会中相见」是也。昔有无着等三人，并随愿往生慈氏天宫。若人见性，舍此秽身，并归诸佛会里也。』」",[15,"xiāng"]],["p","问意甚亲，答犹通漫。且随意往生之语，并归诸佛会里之言，既不能专修佛国之行，何缘托识他方？余爱杨无为颂，曰「净土周沙界，云何独指西？但能从一入，触处是菩提。」此则通示而不妨别修。世人可不慕西方一其志而修之乎？",[]],["h","唐温尚书问圭峰禅师",[0,"táng",1,"wēn",2,"shàng",3,"shū",4,"wèn",5,"guī",6,"fēng",7,"chán",8,"shī"],"",""],["p","《传灯录》纪温造尚书问圭峰密公曰：「悟理息妄之人不结业，一期寿尽，灵性何依耶？」师答曰：「一切众生具有觉性灵明，与佛无殊。但以无始未曾了性，妄执我相，故生爱恶等情。随情造业，遂长劫轮回。然则身中觉性未曾生死。",[73,"xiāng",88,"cháng"],"唐温尚书问圭峰禅师"],["p","若能明悟，此性即是法身，本自无生，何有依托？但多生习性喜怒哀乐微细流注难以卒除，须长觉察，岂可一生所修便同诸佛力用？但可以空寂为体，勿认色身。以灵知为心，勿认妄念。妄念若起，都不随之。临命终时，自然业不能系。",[41,"cháng",63,"wèi",74,"wèi"]],["p","虽有中阴，所向自由，天上人间随意寄托。若爱恶之念已泯，即不受分段之身，唯圆觉大智朗然独存，名之为佛矣。」",[47,"wèi"]],["p","若言天上人间随意寄托，则是所修不超三界。既不超三界，则还堕轮回之中。古人所谓「野火烧难尽，春风吹又生」者也。若言不受分段之身，毕竟此人托生何处？若言大智独存名佛，毕竟此佛四教辨判成何佛身？",[]],["p","固知若不善吾台宗一家所用经论五住二死三身四土之旨，则未可与言修行趣果之道也。昔苕溪论席解纷委明此义，其略曰：六住大士尚存分段之生，四果真人犹有变易之死。果能深究此等言教，则超登彼岸自有捷径，诚难以惑于他修矣。",[]],["h","真歇禅师示众文",[0,"zhēn",1,"xiē",2,"chán",3,"shī",4,"shì",5,"zhòng",6,"wén"],"",""],["p","真歇了禅师示众云：「悟得纸衣下事，只解恁么去。明得一色边事，未会先师意。自余则隐峰倒卓、灌溪步归，无业问随后之人、大颠说无声三昧，或闻鼯鼠而便脱、或为愚痴而再来，或竖指而休、或翻船而往，一一坐亡立化、个个逞神现通。其显也，目击正容；",[74,"wèi"],"真歇禅师示众文"],["p","其混也，忘踪失迹。用得纯熟，措手自由，满路光生，逈无依着。此乃衲僧平常转身，亦未足为奇也。若也已见未明、眼光落地，如生龟脱壳、似方木逗圆，为形躯之所滞、被火风之所迫。",[41,"wèi",69,"wèi"]],["p","盖一生念念散乱、心识分飞，临终之时暂欲澄心静虑、闭目合眼，意不为幻妄磨灭者，岂易得乎？要须硬鱍鱍地壁立千仞，一念恁么去彻底休歇去、气息都无去、那边了却去，直得行如鸟道、坐若虚空，空想亦无个点、灵明逈然超卓，曾无改变也。",[5,"sǎn",31,"wèi",73,"liǎo"]],["p","只如今日，还有光影落时不昧生死底汉么？」良久云：「五蕴身全尚不知，百骸散后何处觅？」",[]],["h","王朝散劝修西方文",[0,"wáng",1,"cháo",2,"sàn",3,"quàn",4,"xiū",5,"xī",6,"fāng",7,"wén"],"",""],["p","《宝珠集》曰「嘉禾王衷，居钱唐西湖。政和中举隐逸，朝廷以处士旌之。甞结莲社，作文告谕曰：愚甞参小本禅师。师严，重动皆抵拒。唯衷再三，许进一步，然于自省处犹未了了。",[28,"chǔ",74,"xǐng",78,"liǎo",79,"liǎo"],"王朝散劝修西方文"],["p","续㳂干止宿秀州崇宁寺，晨朝偶闻众僧讽《弥陀经》，心忽有所感曰：『我禅门用心有年，自恨无劄脚处。今闻阿弥陀佛居西方，令我信愿求生。岂非究竟处乎？』于是发心修之已一十九年，未甞一日违缺。盖于心警悟自得，有若禅宗之了达也。",[]],["p","既得此已，复念利他。昔有僧法持，专修净业。命终闻天乐异香，良久复稣，曰：『吾生平修净业，而不能利他为恨。吾死后，乞露尸于松林之下，施与乌鸢蝼蚁，使食我血肉者皆生净土。』言已瞑目，寺僧即睹神幡数首从日西下，幡出异光以烛其室。",[25,"yuè",49,"wèi"]],["p","故知自利者必利人。今衷谨于居处结白莲社，募人同修。有欲预者，不限尊卑贵贱、士庶僧尼，但发心愿西归者，普请入社也。左朝散大夫处士王衷谨劝。然处士建修此社，经历年所愿行之功，后果不疾，面西而化。",[59,"dài",61,"chǔ"]],["p","其净土经教真不负于人，但患世人不肯于经教耳。」",[]],["h","论唯心净土有理有迹",[0,"lùn",1,"wéi",2,"xīn",3,"jìng",4,"tǔ",5,"yǒu",6,"lǐ",7,"yǒu",8,"jì"],"",""],["p","龙舒曰：「世有专于参禅者，云：『唯心净土，岂复更有净土。自性弥陀，不必更见弥陀。』此言似之而非也。何则？西方净土有理有迹。论其理，则能净其心，故一切皆净，诚为唯心净土矣。论其迹，则实有极乐世界，佛详覆言之，岂妄语哉？",[78,"wèi"],"论唯心净土有理有迹"],["p","人人可以成佛，所谓自性弥陀者，固不妄矣。然卒未能至此，譬如良材可以雕圣像，必加功力然后能成，不可遽指良材而谓物象之华丽也。是所谓唯心净土而无复更有净土、自性阿弥不必更见阿弥者，非也。",[]],["p","又或信有净土，而泥唯心之说，乃谓西方不足生者，谓参禅悟性超佛越祖阿弥不足见者，皆失之矣。盖此言甚高切，恐不易到也。故修西方见佛得道则易。若止在此世界，欲参禅悟性超佛超祖，为甚难。况修净土者且不碍于参禅，何参禅者必薄于净土也。」",[85,"wèi"]],["h","劝参禅者不妨修西方",[0,"quàn",1,"cān",2,"chán",3,"zhě",4,"bù",5,"fáng",6,"xiū",7,"xī",8,"fāng"],"",""],["p","龙舒曰：「参禅大悟，遂脱生死轮回，固为上矣。然至此者恐少。若修西方，则直截轮回，万不漏一。故今劝参禅之人，每日留顷刻之暇修于西方。若果大悟得超轮回，去佛地尚远，更往见阿弥陀佛，展礼致敬，有何不可？",[18,"wèi"],"劝参禅者不妨修西方"],["p","若未得大彻悟者，寿数忽尽，且径往西方见佛闻法，何患不大悟也？若不修西方，则未免随业受异报也。」",[]],["h","修西方如现受官职",[0,"xiū",1,"xī",2,"fāng",3,"rú",4,"xiàn",5,"shòu",6,"guān",7,"zhí"],"",""],["p","龙舒曰：「参禅取大悟，不肯修西方。如人有一品官而不受，必欲修学为大魁。其志甚美，然大魁不可必得。不如且受一官，然后一面修学，如得大魁，则锦上添花。若不得，则不失其为官人。修西方者，且受一官之谓也。一面修学，兼参禅之谓也。",[31,"wèi",81,"wèi"],"修西方如现受官职"],["p","不得大魁者，参禅未悟之谓也。不失其为官人者，直脱轮回之谓也。既生西方，乌有不大悟者哉？」",[17,"wèi"]],["h","弘觉法师为昙谛师",[0,"hóng",1,"jué",2,"fǎ",3,"shī",4,"wèi",5,"tán",6,"dì",7,"shī"],"",""],["p","梁《高僧传》纪僧昙谛，吴兴人。父彤，为冀州别驾。母黄氏昼寝，梦见一僧呼黄为母，寄一麈尾并二铁镂书镇。眠觉，见二物具存，因而怀孕生谛。谛五岁时，母以二物示之。谛曰：「前身为秦王讲《法华经》，赐我者也。」年至十岁出家，随父见关中僧道䂮。",[18,"wèi",36,"wèi",84,"wèi"],"弘觉法师为昙谛师"],["p","忽唤䂮名，䂮曰：「童子何以呼宿士名？」谛曰：「和尚是谛沙弥，为众僧采药，被野猪所伤，不觉失声也。」䂮悟而泣曰：「子即先师弘觉法师也。」因问弘觉舍命，正是寄物之日。事实验矣。",[30,"wèi",71,"shě"]],["h","乘禅师为薛刺史作子",[0,"chéng",1,"chán",2,"shī",3,"wèi",4,"xuē",5,"cì",6,"shǐ",7,"zuò",8,"zǐ"],"",""],["p","《续高僧传》云「元魏间乘禅师，专持《法华经》。命终托生河东薛氏家，生而能言宿世事，而不乐处俗，复愿为僧。其父任泗州守，随父赴官，便往中山七帝寺，恍然记得昔处。因寻本时弟子，语曰：『汝颇记从吾渡水往狼山时，乘禅师者，我身是也。』",[11,"chéng",43,"yào",49,"wèi",102,"chéng"],"乘禅师为薛刺史作子"],["p","弟子唯然。父母恐其出家，便与纳室。从此即忘宿世之事矣。」",[2,"wěi"]],["h","齐君佐前身是讲僧",[0,"qí",1,"jūn",2,"zuǒ",3,"qián",4,"shēn",5,"shì",6,"jiǎng",7,"sēng"],"",""],["p","大宋《高僧传》载「吴郡士人齐君佐，勤学为诗，常困游吴楚间。元和中经钱唐，欲求飡天竺，至孤山，饥不能前，因临流而泣。忽有一梵僧顾而笑曰：『法师秀才旅游贶味足否？』佐曰：『贶味已足。法师之呼何耶？』僧曰：『子不记讲《法华经》于同德寺乎？』",[19,"wèi"],"齐君佐前身是讲僧"],["p","佐曰：『不记。』僧即于囊中出一枣子与食，佐乃悟知前世讲经之事。僧曰：『当时五人，唯我一人得度，独汝为冻饿之士。』佐曰：『余四十许年，日唯一飡，身拥一褐，福不完也。』僧曰：『由汝师子座上广说异端，使后学生疑。戒缺质伛，报应宜然。』",[49,"wèi",109,"yìng"]],["p","僧言已不见。佐即投灵隐寺，出家为僧，更名鉴空。后立行高节而终。」",[15,"wèi",18,"gēng",25,"háng"]],["h","永禅师后身为房太尉",[0,"yǒng",1,"chán",2,"shī",3,"hòu",4,"shēn",5,"wèi",6,"fáng",7,"tài",8,"wèi"],"",""],["p","《唐明皇杂录》云「房琯，字次律，开元中宰桐庐。与形真人和璞携手闲步，至夏口村，入一废佛寺。璞坐于松下，以杖扣地，令侍人掘深数尺，得一瓦瓮，内皆是娄师德与永禅师书画。璞曰：『君省此否？』琯恍然记前世为永禅师也。",[98,"wèi"],"永禅师后身为房太尉"],["p","僧仲殊诗曰：陋以房次律，因循堕流俗。盖讥其失志也。」",[]],["h","逊长老后身为李侍郎",[0,"xùn",1,"zhǎng",2,"lǎo",3,"hòu",4,"shēn",5,"wèi",6,"lǐ",7,"shì",8,"láng"],"",""],["p","《夷坚志》曰「李侍郎，名弥逊，字似之，为临川太守。一日父忌辰，往疎山饭僧，与堂头行满长老共饭。满年八十余，熟视李曰：『公乃逊老乎？』李不应。满又曰：『逊老，余同门兄也，上下字与公皆同。余自公守此土，已疑之。",[19,"wèi",68,"yìng"],"逊长老后身为李侍郎"],["p","今日察公言笑、动止精彩，无少异。公必其后身也。』李扣逊之亡，则元祐戊辰正月，乃李初生之岁也。李本号弥远，偶梦中有人为改为逊，后果中第。李信之，归家揭燕寝名小云堂，赋诗见意曰：老子何因一念差，肯将簪发换袈裟。",[35,"zhēng"]],["p","同参尚有满兄在，异世犹将逊老夸。结习未忘能作舞，因缘那得见拈花？却将净业寻归路，淡泊何如居土家。」",[]],["h","诵法华经尼堕倡妓",[0,"sòng",1,"fǎ",2,"huā",3,"jīng",4,"ní",5,"duò",6,"chàng",7,"jì"],"",""],["p","《遯斋闲览》记：欧阳文忠公知颕州日，有官奴卢媚儿，姿貌端秀善谈笑，口中常作莲华香，散越满座。人皆奇之，而莫测其由。俄有一僧，自蜀地来，颇知人前生事。公因语之，僧曰：「此女前身甞为尼，诵《莲经》三十年。一念之误，流堕至此。」",[88,"wèi"],"诵法华经尼堕倡妓"],["p","公未之信，因问之曰：「汝曾读《法华经》否？」奴曰：「失身于此，所不暇也。」公命取是经示之，一览辄诵，如素熟者，易以他经则不能也。僧言真可信矣。",[]],["h","青草堂后身为曾鲁公",[0,"qīng",1,"cǎo",2,"táng",3,"hòu",4,"shēn",5,"wèi",6,"céng",7,"lǔ",8,"gōng"],"",""],["p","《龙舒净土文》曰「本朝有二青草堂，在前者年九十余，有曾家妇女常为斋供及布施衣物。草堂感其恩，乃语之曰：『老僧死，当为夫人作儿子。』一日妇人忽产，遣人往看草堂，已坐亡矣。所生子即曾鲁公也。以前世为僧修福慧故，少年登科，其后作宰相。",[31,"wèi",57,"wèi",96,"wèi",103,"shào"],"青草堂后身为曾鲁公"],["p","此亦误也，盖不出生死而在轮回世界中，以区区恩惠为人作子，不脱贪爱。其失计甚矣。」",[23,"wèi"]],["h","喆禅师后身为大贵人",[0,"zhé",1,"chán",2,"shī",3,"hòu",4,"shēn",5,"wèi",6,"dà",7,"guì",8,"rén"],"",""],["p","《龙舒净土文》曰「有真如喆禅师，名行尊宿也。住京师大刹，四十年坐禅不睡。归寂后，虽纸袄亦出舍利。中贵爱乐，以三十千买之。禅师若修西方，必为不退转菩萨矣。而不曾修此，死后乃生大富贵处，一生忧苦。可哀也哉。",[68,"wèi"],"喆禅师后身为大贵人"],["p","永嘉云：『了即业障本来空，未了应须还宿债。』喆之不了生死大事，生大富贵处，满前生愿心，而多忧苦者，还百生千世之宿债也。」",[5,"liǎo",14,"liǎo",15,"yìng",25,"liǎo"]],["h","古长老后身生宰相家",[0,"gǔ",1,"zhǎng",2,"lǎo",3,"hòu",4,"shēn",5,"shēng",6,"zǎi",7,"xiàng",8,"jiā"],"",""],["p","《龙舒净土文》曰「有惠古长老云：『先住舒州太平，次迁浙东大刹，道德名世，缁白归之。无何死后托生一宰相家。』前生多修福慧报，今生高科及第，世固为荣。使古老曾修西方，则脱轮回去矣，何有今日坠堕哉？《楞伽经》谓『世间修行人如澄浊水。",[70,"wèi"],"古长老后身生宰相家"],["p","澄之虽清，未去浊脚，搅之复浊。』古老之谓也。若人生西方，见佛得道，复来此界，则是刷去浊脚，虽搅之不复浊矣。」",[]],["h","齐君房遇梵僧悟前身",[0,"qí",1,"jūn",2,"fáng",3,"yù",4,"fàn",5,"sēng",6,"wù",7,"qián",8,"shēn"],"",""],["p","《纂异记》曰「齐君房，吴郡人。自幼虽力学，而寡才思，常为贫苦所役，进谒公侯亦无顾遇。唐元和间游钱唐，意欲求飡天竺。至于孤山，饥不能前，因临流悲泣。俄见一梵僧顾谓曰：『法师秀才，旅游滋味足否？』齐曰：『旅味即足。法师之称何耶？』",[27,"wèi"],"齐君房遇梵僧悟前身"],["p","僧曰：『子不忆讲《法华经》于洛中同德寺乎？』齐曰：『某平生盘游吴楚，未甞涉京江，又何洛中之说耶？』僧曰：『子应为饥火所恼，不忆前世也。』僧乃探钵囊出一枣子曰：『此吾国所产者，食之能知过未事。』齐食讫乃掬泉而饮，枕石而睡。",[54,"yìng",55,"wèi"]],["p","觉而忽悟前身如昨日，因礼其僧而问言：『震和尚安否？』曰：『专精未至，再为蜀僧，今则断攀缘矣。』『神上人安在？』曰：『前愿未满，又闻为法师矣。』『悟法师安在？』曰：『岂不忆香山寺石像前戏发大愿：若不证无上菩提，必愿为朝贵。",[35,"wèi",65,"wèi",106,"wèi"]],["p","昨闻已为武将矣。当时五僧，唯吾得脱。独尔为冻馁之士。』齐曰：『某四十余年，日唯一食、身拥一褐。此福不全，修乃尔也。』僧曰：『过由师子座上广说异端，使学者心生疑惑。戒珠有缺，禅不兼修，质伛影曲，报应宜然。』齐曰：『为之柰何？』",[3,"wèi",5,"jiàng",20,"wèi",97,"yìng",106,"wèi"]],["p","僧曰：『今日之事，已无计矣。他生之事，庶有警于君也。』乃出一镜，背面皆莹彻。『汝欲知贵贱修短佛法兴替等事，宜一鉴之。』齐觉，镜已言曰：『诸事已审。』僧收镜而行，旋失所在。齐至灵隐，遂祝发为僧，改名镜空。",[93,"wèi"]],["p","大和元年，李玫习业在龙门天竺，空访之，遂说上事，再语玫曰：『我生五十七，尚有九年在世。我去后，佛法其衰乎？』玫讫之不答，乃援笔书于经藏之北垣曰：不与一沙衰恒沙，兔而[罩-卓+耳]、犬而拏，牛虎相交亡角牙，宝檀终不灭其华。",[66,"zàng",96,"xiāng"]],["p","此谶唐武帝废释教之事，后果验也。」",[]],["h","顾况失子哀悼再生",[0,"gù",1,"kuàng",2,"shī",3,"zǐ",4,"āi",5,"dào",6,"zài",7,"shēng"],"",""],["p","《北梦琐言》曰「顾况，字退翁，有一子名非熊。在暮年间，其子忽暴亡。况哀悼不胜，乃吟曰：『老人失爱子，日暮千行血。老人年七十，不作多年别。』非熊于冥中闻之，以情告于冥官。冥官悯之，遣令再生况家。既生三岁，乃能言冥中闻父苦吟之事。",[53,"háng"],"顾况失子哀悼再生"],["p","后应举擢第，大为声名人。」",[1,"yìng",7,"wèi"]],["h","韦皐前身诸葛武侯",[0,"wéi",1,"gāo",2,"qián",3,"shēn",4,"zhū",5,"gě",6,"wǔ",7,"hóu"],"",""],["p","《唐明皇杂录》云「成都尹韦皐，始生一月，时有一胡僧见之曰：『别久，得无恙乎？』婴儿若有喜色。众问其故，僧曰：『此子乃诸葛武侯之后身。我昔与之交游，今复与之相见也如此。』」",[10,"dū",77,"xiāng"],"韦皐前身诸葛武侯"],["h","梵僧愿为王侍中作子",[0,"fàn",1,"sēng",2,"yuàn",3,"wèi",4,"wáng",5,"shì",6,"zhōng",7,"zuò",8,"zǐ"],"",""],["p","《冥祥记》云「南宋侍中王珉，时与一梵僧为方外友。僧每瞻珉风彩不常，辄语同辈曰：『我后世若得与此人作子，愿亦足矣。』珉潜闻，一日戏之曰：『法师才高行峻，他日还与谁为子耶？』僧颔而不答，后日忽病亡。珉妻岁余生一子，始能言，便解外国语。",[19,"wèi",80,"wèi"],"梵僧愿为王侍中作子"],["p","至于绝国奇货，莫不识之。珉既审其前身，因小字之曰阿练，后遂为大名之人。」",[29,"wèi"]],["h","僧玄高托生赵氏",[0,"sēng",1,"xuán",2,"gāo",3,"tuō",4,"shēng",5,"zhào",6,"shì"],"",""],["p","《法苑珠林》云「唐贞观末，相州滏阳县智力寺僧玄高，俗马氏。临死日顾谓母曰：『儿子于赵家有宿缘，此去当为其子也。』母弗信，乃以墨点于左肘。既终，赵妻忽梦此僧来曰：『某当与娘为息也。』从而有娠。既产，果有墨点在肘。",[13,"xiāng",50,"wèi",85,"wèi"],"僧玄高托生赵氏"],["p","三岁无人导引能自往马家去，乃言：『此我旧舍也。』」",[]],["h","王鄂前身柏堂寺童子",[0,"wáng",1,"è",2,"qián",3,"shēn",4,"bǎi",5,"táng",6,"sì",7,"tóng",8,"zǐ"],"",""],["p","《太平广记》云「唐王鄂，尚书鄑之弟也。西京乱离鄑，挈家入蜀。㳂嘉陵江，至利州柏堂寺前。鄂年七岁，忽曰：『我曾有经一卷，藏此寺石龛中。』父母异之，因令人随访，果获之，至于所用木栉犹存。寺僧曰：『此我童子也。』问其所夭之年，正鄂所生之岁。",[],"王鄂前身柏堂寺童子"],["p","其前生父母尚在。厥后为官至令录。」",[10,"wèi"]],["h","裴相国为于阗国王子",[0,"péi",1,"xiàng",2,"guó",3,"wèi",4,"yú",5,"tián",6,"guó",7,"wáng",8,"zǐ"],"",""],["p","《北梦琐言》曰「唐丞相裴休，留心释宗，精于禅教。圭峰密公凡所著述，裴悉制序。常着毳衲，于歌妓院持钵乞食，自言：『不为俗情所染，可以说法度人。』每发愿：世世为国王，弘护佛法。后于阗国王生一太子，手纹有裴休二字。",[10,"xiāng",57,"wèi",77,"wèi"],"裴相国为于阗国王子"],["p","闻于中朝，裴之子通书欲奉迎，不允乃止。」",[]],["h","衲僧愿为崔氏作子",[0,"nà",1,"sēng",2,"yuàn",3,"wèi",4,"cuī",5,"shì",6,"zuò",7,"zǐ"],"",""],["p","《玉堂闲话》曰「昔有一僧，常游崔慎之门。崔每以无子告之，僧曰：『但请夫人盛装游长安大寺院，见有老僧处，彼若不顾，更之他所。若有顾盻，宜厚结之，俾动其心，则后身任运为公之子也。』崔与妻信其言，初至二三处，皆不之顾。",[39,"cháng",81,"wèi"],"衲僧愿为崔氏作子"],["p","后至一院，见一老僧近六旬，相接勤笃。崔乃厚施，自是供给不绝。老僧感承自揣无以为报，发愿后世为其作子。不数年间僧亡，崔妻产一子，其手有衲僧二字。因小字衲僧，亦曰缁郎。」",[13,"xiāng",25,"gōng",45,"wèi"]],["h","岐王得爱敬寺僧为子",[0,"qí",1,"wáng",2,"dé",3,"ài",4,"jìng",5,"sì",6,"sēng",7,"wèi",8,"zǐ"],"",""],["p","《广异志》曰「唐开元中，岐王范以无子，求道士叶静能奏天曹。报云：『范分当无子。』静能又牒送天曹，天曹不得已，遣二使者取爱敬寺僧为之子。二使误至圣善寺，取某大德。其僧曰：『某平生修兜率天业，不当为人作子。』二使者乃去。",[63,"wèi",90,"shuài",96,"wèi"],"岐王得爱敬寺僧为子"],["p","时爱敬寺僧竟以此日亡，经一年岐王得一子。方六七岁，恒求往爱敬寺游玩，王纵之，每见僧如旧识者。无何长大乃多好弹射之事，斯亦逐物则意移也。」",[]],["h","杜鸿渐发愿为僧",[0,"dù",1,"hóng",2,"jiàn",3,"fā",4,"yuàn",5,"wèi",6,"sēng"],"",""],["p","《湘山野录》云「唐相杜鸿渐初抚巴蜀，至益州见白云山无住禅师，得佛法大意，自是栖心禅悦。有诗曰『长愿栖禅理，安能揖化源。』晚年入相，以疾辞退。垂终，顾命诸子曰：『当为吾沐浴剃除须发，加以僧加梨衣，用火焚躯。此吾愿也，切不可违。』」",[9,"xiāng",47,"cháng",63,"xiāng",81,"wèi",88,"fà"],"杜鸿渐发愿为僧"],["h","石延年堕鬼仙",[0,"shí",1,"yán",2,"nián",3,"duò",4,"guǐ",5,"xiān"],"",""],["p","《湘山野录》云「宰相石延年，字曼卿，性懆磊落，豪于诗酒。明道中病而薨，平日与张生为友爱。既而数日，张忽梦曼卿骑一青驴到家曰：『我已作鬼仙，得来召君同往也。』张以母老固辞，曼卿怒而去，乃言曰：『今当命补之同行矣。』不日之间，补之果卒。",[40,"wèi"],"石延年堕鬼仙"],["p","补之，即范讽字也。事见仪兴石刻。」",[]],["h","尹道士为李宗固子",[0,"yǐn",1,"dào",2,"shì",3,"wèi",4,"lǐ",5,"zōng",6,"gù",7,"zǐ"],"",""],["p","驾部员外郎李宗固守汉州，时有道士尹可元，精练善画，以遗火得罪当死。李缓其狱，会赦获免，可元时年八十一。自誓后世为李公子，以报其德。洎可元死经二十余年，李之儿妇梦可元入房，后果生子，乳名蜀孙。",[55,"wèi"],"尹道士为李宗固子"],["p","幼而善画，喜读庄老，仍复为道士，名曰妙应，事母以孝。其写真妙绝，一时东坡甞作长篇纪其事。其略曰：千年鼻祖守关门，一念还为李耳孙。香火旧缘何日尽？丹青余习至今存。",[12,"wèi",19,"yìng",38,"cháng",59,"wèi"]],["h","蔡元度子悟前身",[0,"cài",1,"yuán",2,"dù",3,"zǐ",4,"wù",5,"qián",6,"shēn"],"",""],["p","朱或《可谈》纪「蔡元度子，乃悟前身是润州丹阳王家儿子。访之，果然妻子尚在。来见与语，叙旧宛合。至八九岁，渐熟世境，旋忘前事。",[],"蔡元度子悟前身"],["h","李氏女知前世为男子」",[0,"lǐ",1,"shì",2,"nǚ",3,"zhī",4,"qián",5,"shì",6,"wèi",7,"nán",8,"zǐ"],"",""],["p","《可谈》云「雍丘李三礼有女子，名小师，年数岁乃曰：『我前身是黄陂典吏雷泽儿子，名曰亭甫。年十七岁，因患足疮而死，有今世也。』时雍丘牛商多在黄陂寻问，宛尔符契。他日雷泽往见，小师一见便呼为父。政和八年，小师来黄陂，抱其旧母号泣不已。",[92,"wèi",110,"háo"],"李氏女知前世为男子」"],["p","又数与邑人说其平昔之事，皆验。」",[]],["h","岳阳王前身许玄度",[0,"yuè",1,"yáng",2,"wáng",3,"qián",4,"shēn",5,"xǔ",6,"xuán",7,"dù"],"",""],["p","《传灯》注文「越州沙门昙彦，与檀越许询字玄度同造二塔。彦有神异，天降相轮。塔未就，玄度遽亡。彦寿一百二十余岁，待玄度再来。时岳阳王来抚越州，彦预告曰：『许玄度来。』弟子谓师老耄而言。岳阳王曾受志公密示，才到便入寺寻访于彦。",[34,"xiāng"],"岳阳王前身许玄度"],["p","彦遥见便称：『许玄度来。』王曰：『弟子箫登，何尔称之？』彦曰：『未达宿命，焉知是事。』彦即以三昧力加被于王，忽悟前身与彦同造二塔。由是塔事再加兴振。」",[]],["h","海印禅师托生朱防御",[0,"hǎi",1,"yìn",2,"chán",3,"shī",4,"tuō",5,"shēng",6,"zhū",7,"fáng",8,"yù"],"",""],["p","《武库》云「海印，信和尚嗣，瑯琊桂府人也，住苏州定慧寺。年八十余，平日受朱防御家供养，屡到其宅。一日朱问曰：『和尚后世能来弟子家中托生得否？』师微笑诺之。及归寺，即不快，数日而化。其迁化日，朱室生一女子，不胜悲叹。",[],"海印禅师托生朱防御"],["p","时圆照本禅师住瑞光，闻其事往访之。方出月抱，出一见便笑。圆照唤云：『海印！尔错了也。』女子哭数声死去。」",[]],["h","宣禅师通郭祥正书求生",[0,"xuān",1,"chán",2,"shī",3,"tōng",4,"guō",5,"xiáng",6,"zhèng",7,"shū",8,"qiú",9,"shēng"],"",""],["p","《武库》云「归宗宣禅师，汉州人，瑯琊广照之嗣，与郭功甫厚善。忽一日南康守以事临之，宣令人驰书与郭功甫，且祝送书者：『莫令县君见。』功甫时任南昌尉，书云『某更有六年，世缘未尽。今日不柰抑逼何，欲托生君家，望君相照。』乃化去。",[103,"xiāng"],"宣禅师通郭祥正书求生"],["p","功甫得书，惊喜盈怀。至中夜，妻梦寐仿髴见宣入卧内，不觉失声云：『此不是和尚来处。』功甫问其故，妻答所见。功甫呼灯，以宣书示之，果有娠。及生，即名宣老。才周岁，记问如昔。逮三岁，白云端和尚过其家，功甫唤出相见，望见便呼师姪。",[101,"xiāng"]],["p","端云：『与和尚相别几年耶？』宣出指，云：『四年也。』端云：『在甚处相别？』宣云：『白莲庄上。』端云：『以何为验？』宣云：『爷爷妈妈，明日请和尚斋。』忽门外推车过，端云：『门外什么声？』宣作推车势。端云：『过后知何？』",[7,"xiāng",33,"xiāng",53,"wèi"]],["p","宣云：『平地两条沟。』及六岁，无疾而化。」",[]],["h","陈康伯前身羊毛笔庵主",[0,"chén",1,"kāng",2,"bó",3,"qián",4,"shēn",5,"yáng",6,"máo",7,"bǐ",8,"ān",9,"zhǔ"],"",""],["p","昔闽地有张圣者，幼时甞牧牛于竹林中，偶见二道人着碁。张看之，不觉终局。道人悯张久而饥，折与苦笋一茎。张食之，初甜后苦，乃弃其余。洎还家，子孙已四世矣。从此不食烟火之物，而能作颂，断人死生祸福等事。由此人称之为张圣者。",[103,"wèi"],"陈康伯前身羊毛笔庵主"],["p","后为僧游方，至兴化军。时陈康伯未第，往求颂，但书「羊毛笔」三字，康伯不晓其意。继中秋选将过省，复诣求颂，仍写前三字与之，自此一举成名。初作尉某处，差往漳州漳甫验事，手吏具路程。",[1,"wèi"]],["p","次日早饭羊毛笔庵，康伯问其处，吏答：「昔有一道人居此，颇有高行，善系羊毛笔。每日只卖二十管，得钱六伯，以养道众；余时杜门而已。后坐亡，人敬之，以漆饰，其身尚在，由此得名羊毛笔庵。」",[]],["p","康伯至彼，顶拜之余问道人死之日，乃康伯生之辰，于此始悟前身是羊毛笔庵主也，张圣者所写真不谬矣。康伯遂题石纪其事，仍给俸置田广庵宇，延接方来，至今不绝。康伯，淳熙中官至左丞相。",[57,"gěi"]],["h","王正言问新老夺胎者而生",[0,"wáng",1,"zhèng",2,"yán",3,"wèn",4,"xīn",5,"lǎo",6,"duó",7,"tāi",8,"zhě",9,"ér",10,"shēng"],"",""],["p","《武库》云「王正言为江西漕，谒云岩新长老问曰：『二缘和合而生人身，又闻即死即生，何故有夺胎者？』新曰：『此事如正言作漕，随所至处即居其位。』正言于言下领解。」",[9,"wèi"],"王正言问新老夺胎者而生"],["h","魏丞相发愿为清净僧",[0,"wèi",1,"chéng",2,"xiàng",3,"fā",4,"yuàn",5,"wèi",6,"qīng",7,"jìng",8,"sēng"],"",""],["p","孝庙朝大丞相端明魏文节公𣏌，晚年奉祠归于四明小溪。公为一代勋臣，言行高节。在朝野平生笃信佛法，每发誓愿，祈来世为一清净僧。一日命丹青写为僧相，揭之高堂，常想像之。时育王佛照光禅师垂访，因请为之赞。",[26,"wèi",33,"háng",55,"wèi",67,"wèi",69,"xiāng",94,"wèi"],"魏丞相发愿为清净僧"],["p","赞曰：身从果位中来，位冠百僚之上，只缘熟处难忘，故现比丘之相。千载希奇，古今榜样。拙庵特为证明，留与人间供养。洎公之薨，乃顾命诸子曰：「吾去已，当为我剃发着袈裟，以僧相殓之。」诸子不违重命，且以三衣一钵奉安棺中。",[29,"xiāng",44,"wèi",73,"wèi",83,"xiāng"]],["h","旻师为董司户作女",[0,"mín",1,"shī",2,"wèi",3,"dǒng",4,"sī",5,"hù",6,"zuò",7,"nǚ"],"",""],["p","《夷坚志》曰「僧善旻者，长沙人也，住持洪州观音院，已而退居光孝之西堂。绍兴二十三年秋得病，鄱阳董述为司户，摄新建尉，居寺之侧。怜其病，日具粥饵供之。旻食之，必再三致谢。光孝主僧祖璇语之曰：『汝为方外人，而受俗人供养，倦倦有欲报之意。",[12,"cháng",49,"wèi",96,"wèi"],"旻师为董司户作女"],["p","以某观之，他日必为董氏子矣。』旻虽感其言，终不能自免。时董妻注氏方娠，昱病益笃，以十月一日巳时死。寺中方撞钟诵佛，外人有入者云：『司户妻娩身得女子矣。』时刻恰同，人颇信之矣。」",[8,"wèi"]],["h","通纪诸公前身后报",[0,"tōng",1,"jì",2,"zhū",3,"gōng",4,"qián",5,"shēn",6,"hòu",7,"bào"],"",""],["p","李昌龄着《乐善集》最为龟鉴。其间有言「方朝请，政和初为歙县。一日病笃，见一道士，曰：『公武后时人也。时河北大疫，死者如林。公以所藏秘方揭之通衢，饵者多愈。上帝嘉汝有活人之功，录为上清仙伯。后与侍女宋道华起人间夫妇之念，遂谪之于世也。』",[10,"wèi",26,"wèi",88,"wèi"],"通纪诸公前身后报"],["p","晁逈太傅前生是净居天主，王待制素前生是玉京黄阙，西门侍郎杨文公亿前身是武夷君，陈康肃公尧咨前生是南庵庵主，张文公方平前身是山藏院知藏僧，曾相国前生是青草堂和尚。苏文忠公轼自言：『母夫人初孕时，梦一僧来投宿，尚记其颀然而眇一目。",[]],["p","盖陕右戒禅师也。』寇莱公准自言：『初生时两耳垂肩，各有肉环，七岁方合。』王文正公且自记前身曾为僧，与房琯事相似。文政为太平宰相二十年，薨时乃言：『愿世世常得为一清净真僧，味道自乐。不敢更入富贵之乡。』",[46,"wèi",53,"xiāng",58,"wèi",78,"wèi"]],["p","且遗嘱子孙，当为我剃发着袈裟以殓之。」",[7,"wèi"]],["h","张文定公前身为僧书楞伽",[0,"zhāng",1,"wén",2,"dìng",3,"gōng",4,"qián",5,"shēn",6,"wèi",7,"sēng",8,"shū",9,"léng",10,"qié"],"",""],["p","《楞伽经．序》曰「蒋之奇过南都谒张公，亲闻公说《楞伽》因缘。始张公自三司使翰林学士出守滁，一日入瑯琊僧舍，见一经函，发而视之，即《楞伽经》也。恍然觉其前生之所书，笔画宛然，其神先受之甚明也。之奇闻：羊叔子五岁时，令乳母取所弄金环。",[],"张文定公前身为僧书楞伽"],["p","乳母谓之曰：『汝初无此物。』祐即自诣邻人李氏东垣桑木中探得之。主人惊曰：『此吾亡儿所失之物也。云何持去？』乳母具言之，知祐之前身为李氏子也。白乐天始生七日，姆指之无两字，虽试百数不差。九岁谙识声律，笃于才章。而乐天固自以为宿习矣。",[64,"wèi"]],["p","人之生死去来于天地之间，其为草木为筹，不能算之。然以沦于生死，神识疲耗，不能复记。惟圆明不昧之人有如张公，以高文大册再中制等，登侍从、秉钓相，出入朝廷逾四十年，风烈事业播人耳目。则其前身甞为大善知识，无足疑矣。」",[13,"wèi",16,"wèi",69,"xiāng",94,"wèi"]],["h","王文正公愿来世为僧",[0,"wáng",1,"wén",2,"zhèng",3,"gōng",4,"yuàn",5,"lái",6,"shì",7,"wèi",8,"sēng"],"",""],["p","《湘山野录》云「王文正公且为宋真庙之良相，平生勤俭多衣布褐，补衮之余尤通内典。一日因读《高僧传》有遗世绝俗者，遂表之曰：昔之有道者，功业尚不足以累其怀，况身后之名乎？",[13,"wèi",19,"xiāng"],"王文正公愿来世为僧"],["p","如亮师之逃西山、常公之庵大梅、归宗之昧其迹、法正之不言名姓，是诸老皆能践其所闻者也。且又自念，沦于仕宦，恨不早为释子。忽病革，召内翰杨大年，嘱以后事曰：『且深厌俗尘，志慕释典，愿未来世得为比丘，林间晏坐，观心为乐。",[55,"wèi",93,"wèi",104,"wèi"]],["p","将易箦之时，君为我剃须发服坏色衣，勿以金帛等置棺内。用荼毗法，藏骨于先莹之侧，起一卵塔，以酬宿愿。吾虽已深诫子孙，恐其循俗，托子叮咛之。』大年曰：『余事敢不如教。若剃发三衣事，此必难遵。",[7,"wèi",11,"fà"]],["p","公三公也，若薨背，銮辂必有挑被之临，自当殓赠公衮，岂可加于僧体乎？』至薨日，大年与诸孤协议，但以三衣置柩中，不藏宝货而已。」",[]],["h","苏东坡前身五祖戒禅师",[0,"sū",1,"dōng",2,"pō",3,"qián",4,"shēn",5,"wǔ",6,"zǔ",7,"jiè",8,"chán",9,"shī"],"",""],["p","《龙舒净土文》曰「五祖戒禅师，乃东坡前身，应验非一。以前世修行故，今世聪明过人。以其习气未除，致今生多缘诗语意外受窜谪。生此世界，多受苦如是。闻东坡南行，唯带阿弥陀佛一轴。人问其故，答云：『此轼生西方公据也。』",[21,"yìng"],"苏东坡前身五祖戒禅师"],["p","若果如是，则东坡今生得计矣。」",[]],["h","黄山谷前身诵莲经妇人",[0,"huáng",1,"shān",2,"gǔ",3,"qián",4,"shēn",5,"sòng",6,"lián",7,"jīng",8,"fù",9,"rén"],"",""],["p","《龙舒净土文》曰「闻鲁直前世是妇人，长《诵法华经》。以诵经功德故，今世聪敏有官职。此故随业随缘来者也。若生西方，岂但如是而已哉？」",[18,"cháng"],"黄山谷前身诵莲经妇人"],["h","王状元前身万年严首座",[0,"wáng",1,"zhuàng",2,"yuán",3,"qián",4,"shēn",5,"wàn",6,"nián",7,"yán",8,"shǒu",9,"zuò"],"",""],["p","永嘉王十朋状元，前身即万年山严首座，严曾手写石桥一碑而现在。状元一日游山，次到石桥庵礼方广。应真庵僧是夜忽梦严首座到山，梦觉思惟：「严公圆寂已久，何缘到此？」侵晨乃状元王公至，首僧言其梦，王亦自说平生多梦入此中。",[46,"yìng"],"王状元前身万年严首座"],["p","信知不谬，因赋二诗以见意：路隔仙凡意可通，石桥容我□长虹，桥旁方广神游久，不在登临杖屦中。石桥未到先已到，入眼端如入梦时，僧唤我为严首座，先身曾写此山碑。",[26,"cháng",64,"wèi"]],["h","尹舍人隐几而逝",[0,"yǐn",1,"shè",2,"rén",3,"yǐn",4,"jǐ",5,"ér",6,"shì"],"",""],["p","《百家诗选》曰「尹洙，字师鲁，洛阳人也。天圣中登第，官至起居舍人，直龙图阁。公一日与一佛者谈，自言以静退为乐。其人曰：『此犹有所系，不若进退两忘。』公顿若有省。遗世之日，范文正公访之，公隐几而坐，言曰：『己与公别，安用复来？",[52,"wèi"],"尹舍人隐几而逝"],["p","死生，常理也。希文岂不达此？』乃相揖而逝。俄倾举头曰：『亦无鬼神亦无恐怖。』言已长往。师鲁所养至此，可谓有力矣。」",[16,"xiāng",40,"cháng"]],["h","吕中书病知前路资粮少",[0,"lǚ",1,"zhōng",2,"shū",3,"bìng",4,"zhī",5,"qián",6,"lù",7,"zī",8,"liáng",9,"shǎo"],"",""],["p","《百家诗选》曰「吕本中，字居仁，靖康年擢第，历官及中书舍人，落职奉祠。公平生缘诗以穷、耽禅而病，清癯之甚若不胜衣者，所居一室萧然裕如也。",[],"吕中书病知前路资粮少"],["p","公每以前路资粮为念，因赋诗寄刘器之曰：病知前路资粮少，老觉平生事业非，无数青山隔江海，与谁同往却同归？至绍兴丙寅夏六日，公无病忽加趺而逝。考其修蕴，定知稇载而去矣。」然纪录家谓公稇载而去，余谓毕竟载归何处也？",[7,"wèi"]],["h","秦太师留题雁荡灵峰寺",[0,"qín",1,"tài",2,"shī",3,"liú",4,"tí",5,"yàn",6,"dàng",7,"líng",8,"fēng",9,"sì"],"",""],["p","高庙朝太师秦公桧太夫人未生公之日，忽梦一僧古貌魁岸登门化缘。夫人诺之。「汝何处僧？」答曰：「我自温州雁峰来，自省与宅中有缘，求托一宿也。」夫人喜诺之。继而乳于公。洎公之长登士路，一宵偶梦入岩穴中禅坐，心甚异之。",[55,"xǐng",84,"cháng"],"秦太师留题雁荡灵峰寺"],["p","后因历官即道台温，洎于灵峰，即游五百罗汉洞。顾见岩穴幽奇、石壁峭峙，晃然如旧物。遂思太夫人初生之梦，乃作绝句题于壁：梦中石室尚依然，游宦于今二十年，欲了世缘何日了？服膺至教但拳拳。",[]],["p","洎公之薨，有一才人作荐公之疏，有「愍海悬百战之难，起石室三昧之定」之句，盖其事也。文见《播芳集》。",[]],["p","宗晓粗阅群书，眇观先哲精修白业欲逃生死者，诚有其人矣。然而生死难逃，而竟不能超越者，亦复不少焉。于是录其昙谛已下师凡二十余公，惟其先世所修有异，故再出享受种族不同。且夫居尊爵食厚禄者，以世间之法言之，固可健羡；",[]],["p","以出世间之法言之，则犹未免生死流转之苦。彼若先世知有西方径路，域意进功，则一念托生彼国，便得不退。与夫再入胞胎者，岂不大相辽远乎？唯除悲愿度生，生死不能为累者耳。若夫未了生死，来享富贵，其不为五欲所动者几何人哉？",[60,"xiāng",76,"wèi",84,"liǎo",95,"wèi"]],["p","纵复发愿为清净僧，亦未必果如其愿。其间虽有坐脱立亡之者，又未必托生胜处，岂非欲脱生死而返入生死乎？呜呼！生死海深、波涛甚急，凡造修者，快须着鞭无致颠蹶。如或不然，究观群贤出没之际，可不鉴其覆辙哉。",[4,"wèi",86,"mò"]],["h","修净业人如得安下处",[0,"xiū",1,"jìng",2,"yè",3,"rén",4,"rú",5,"dé",6,"ān",7,"xià",8,"chǔ"],"",""],["p","龙舒曰：「譬如人入大城中，必先觅安下处，却出干事，抵暮昏黑则有投宿之地。先觅安下处者，修净土之谓也。抵暮昏黑者，大限到来之谓也。有投宿之地者，生莲华中不落恶趣之谓也。又如春月远行，先须备雨具，骤雨忽来则无淋漓之患。",[18,"chǔ",22,"gàn",40,"chǔ"],"修净业人如得安下处"],["p","先备雨具者，修净土之谓也。骤雨忽来者，大命将尽之谓也。无淋漓之患者，不至沈沦恶趣受苦之谓也。且先觅安下处者，不害其干事；先备雨具者，不害其远行。是修净土者，皆不妨一切世务，人何为而不修乎？」",[51,"chǔ",57,"gàn",88,"wèi"]],["h","修一切善法回向西方",[0,"xiū",1,"yī",2,"qiè",3,"shàn",4,"fǎ",5,"huí",6,"xiàng",7,"xī",8,"fāng"],"",""],["p","龙舒曰：「供佛齐僧、造塔建寺、念诵礼忏、孝养父母、兄友弟恭，宗族之间无不和睦、乡党邻里恩礼相与，事君则赤心为国、为官则仁慈利民，为长则善以安众、为下则勤以事上，或指教愚迷、或扶助孤弱，或救人急难、或惠施贫穷，或造桥砌井、或施食散药，或减己奉养以利人、或临财饶人以自省，或教人为善，善或护善止恶，但随所作世出世间一切善事，不拘小大多少，止以一钱与人、或以一水止渴，至于毫芒之善，并须起念云：『愿此善缘，回向西方。』",[45,"xiāng",53,"wèi",56,"wèi",64,"wèi",65,"cháng",72,"wèi",132,"xǐng"],"修一切善法回向西方"],["p","念心不断，必生上品也。」",[]],["h","一念在净土必定得生",[0,"yī",1,"niàn",2,"zài",3,"jìng",4,"tǔ",5,"bì",6,"dìng",7,"dé",8,"shēng"],"",""],["p","龙舒曰：「大医王能治一切病，不能治命尽之人。佛能度一切众生，不能度一切不信之人，以不信此命尽者可谓极矣。盖信者，一念也。若人在生时，心念要去身则随去，心念欲住身则随住，是身常随念也。亦有念欲去而身被牵系者。至人死时，唯一念而已。",[],"一念在净土必定得生"],["p","是以一念在净土莲华中，则必定托生。况佛菩萨以大誓愿而招引乎？」",[]],["h","念佛人七宝池生莲华",[0,"niàn",1,"fó",2,"rén",3,"qī",4,"bǎo",5,"chí",6,"shēng",7,"lián",8,"huā"],"",""],["p","龙舒曰：「或者疑之云：此间念佛，西方七宝池中如何便生莲华一朵？余告云：此不难知也。譬如大明镜，凡有物来便现其影。镜何甞有心哉？以其明而自然耳。弥陀佛国清净明洁，照见十方世界，犹如明镜睹其面像。",[],"念佛人七宝池生莲华"],["p","是故此间念佛，西方七宝池中自然生莲华一朵，待伊托生。无足疑也。」",[]],["h","劝父母念佛为出世间之孝",[0,"quàn",1,"fù",2,"mǔ",3,"niàn",4,"fó",5,"wèi",6,"chū",7,"shì",8,"jiān",9,"zhī",10,"xiào"],"",""],["p","龙舒曰：「长芦赜禅师作《劝孝文》百二十篇，前百篇论奉养甘旨为世间之孝，后二十篇劝父母修净土为出世间之孝。盖世间之孝一世而止，出世之孝无时能尽。能使父母生净土，莫大之孝也。父母现在，而不以此劝勉，他日徒伤其心、徒为厚礼，亦何益乎？",[5,"cháng",29,"wèi",45,"wèi",105,"wèi"],"劝父母念佛为出世间之孝"],["p","《观经》前后两说孝养父母为净业，即此意也。」",[12,"wèi"]],["h","孝养父母唯在命终助往",[0,"xiào",1,"yǎng",2,"fù",3,"mǔ",4,"wéi",5,"zài",6,"mìng",7,"zhōng",8,"zhù",9,"wǎng"],"",""],["p","《劝孝文》曰「父母信知念佛，莲华种植时也。一心念佛，莲华出水时也。念佛功成，华开见佛时也。孝子察其往生时至，预以父母平生众善聚为一疏，时时读之，令生欢喜。又请父母坐卧向西，不忘净土。设弥陀像，然香鸣磬，念佛不绝。",[63,"wèi"],"孝养父母唯在命终助往"],["p","舍报之时，更须用意，无以哀哭失其正念。父母得生净土受诸快乐，岂不嘉哉！平生孝养，正在此时。寄语孝子顺孙无忘此事。」",[]],["h","修净业人不得托事延缓",[0,"xiū",1,"jìng",2,"yè",3,"rén",4,"bù",5,"dé",6,"tuō",7,"shì",8,"yán",9,"huǎn"],"",""],["p","寂室曰：「世人修行净业，勿得言我今忙迫且待闲暇、我今贫乏且待富足、我今少壮且待老时。若己分定常忙、分定贫乏、分定夭折，即于净业无缘修习。忽尔丧亡，虽悔何及。是故奉劝诸人，即今安健，努力修之。」",[35,"shào"],"修净业人不得托事延缓"],["h","世人但将养此身不思后报",[0,"shì",1,"rén",2,"dàn",3,"jiāng",4,"yǎng",5,"cǐ",6,"shēn",7,"bù",8,"sī",9,"hòu",10,"bào"],"",""],["p","寂室曰：「世人但知生时将养此身营求资给，而不思舍此身已神识不灭，若无善因则沦坠苦涂。何为生时爱惜此身，死后其心亦是汝者，而不思救度。何也？又世人专为妻子男女奴婢眷属，广营衣食无有少怠。",[18,"gěi",43,"wèi",73,"wèi"],"世人但将养此身不思后报"],["p","而不思命终之时妻子男女等虽爱彻骨髓，不能相救，唯当独往。今劝世人，不当以养生故而忘畏死，不当以为他故而忘自为。」",[20,"xiāng",53,"wèi"]],["h","修此净行功在纯熟",[0,"xiū",1,"cǐ",2,"jìng",3,"xíng",4,"gōng",5,"zài",6,"chún",7,"shú"],"",""],["p","龙舒曰：「孟子谓『夫仁者亦在乎熟之而已。故君子无终食之间违仁，造次必于是、颠沛必于是，是欲其熟也。则无往而不为仁矣。』修净土者亦然，故起居饮食、见闻动意皆在净土，则身虽居五浊，其心已在彼土矣。」",[54,"wèi"],"修此净行功在纯熟"],["h","龙门莲社诗",[0,"lóng",1,"mén",2,"lián",3,"shè",4,"shī"],"",""],["p","富阳龙门有居士孙公如珪，子名应辰、犹子名应祥，俱习儒业。方图折桂以荣其亲，复能观父之志兼修净业，真得道并行而不相悖之理。且耻独善其身，遂师同辈逾三十人共为之。其劝发之言有曰「三界无安，犹如火宅；九莲超往，自有法门。」",[14,"yìng",20,"yìng",55,"xiāng",76,"wèi"],"龙门莲社诗"],["p","又曰「莫待老来方学道，要知忙里好偷闲。」余一见喜甚，遂述古风以赞其美云。开禧改元重午东阳吴克己书。",[]],["v","卓哉西圣释迦文，　口轮垂范亿代遵，\n开显一化无余蕴，　复谭乐土拔沈沦。\n马鸣龙树皆赞述，　首传震旦得遗民，\n自是搢绅多响慕，　岂特缁侣蒙陶钧。",[]],["v","河东先生具正见，　发挥此道尤谆谆，\n景迃曾见立与照，　有文炳然名略因。\n纵陷异宗亦牵复，　杨公陈公即其伦，\n每嗟先哲不可作，　悠悠谁与继芳尘？",[]],["v","龙门忽逢孙氏子，　肯约同辈并为仁，\n短疏一读起遐想，　如见庐阜山中人。\n乃知儒俊最易晓，　拨拨便转陶家轮，\n更把一乘扶壮志，　鹏搏九万谁能驯！",[14,"wèi"]],["p","马鸣、龙树乃《付法藏传》中第十二、十四祖师，皆造论赞扬净土。庐山十八贤，刘遗民为上首。河东先生，即柳子厚，有无姓和尚碑、龙兴净土院记、东海若文。景迃者迺晁待制，曾见延庆立法师、灵芝照律师，作净土略因。",[9,"zàng",39,"wèi"]],["p","杨无为、陈了翁皆晚年留心净土，杨有十疑论序、直指净土决疑集序，陈作延庆净土院记等。并见于乐邦文类。",[2,"wèi"]]]}],"terms":{"如是我闻":"经文开头的传述语，意为「我曾这样听闻」。","我闻如是":"经文传述者说「我曾这样听闻」。","尔时":"就在那个时候。","一时":"在某个时候，常用来引出一场说法的因缘。","世尊":"对佛的尊称，表示为世间所尊敬。","如来":"佛的尊号之一，含有如实证悟真理之意。","善逝":"佛的尊号之一，意为善于到达解脱彼岸者。","阿难":"佛的弟子，以多闻著称。","舍利弗":"佛的弟子，又称舍利子，以智慧著称。","须菩提":"佛的弟子，以善于解说空义著称。","善男子":"佛在经中称呼有善根的男子。","善女人":"佛在经中称呼有善根的女子。","比丘尼":"受具足戒的出家女性。","比丘":"受具足戒的出家男性。","优婆塞":"在家修学的男性佛弟子。","优婆夷":"在家修学的女性佛弟子。","阿罗汉":"已经断除烦恼、解脱生死的圣者。","声闻":"听闻佛陀教法而修行证悟的人。","缘觉":"由观察因缘生灭而觉悟的圣者。","菩萨":"发心求觉悟并愿帮助一切众生的人。","摩诃萨":"大士，常用来尊称大菩萨。","善知识":"能引导、帮助人在正道上修学的良师益友。","法王子":"承继如来法教者，常指大菩萨。","南无":"梵语音译，表示礼敬、归依。","稽首":"头触地面，行敬礼。","顶礼":"以头顶触地或礼足，表示恭敬。","瞻仰":"怀着敬意仰望。","供养":"以物品、礼敬或依教修行等表达敬意。","道场":"修行、礼忏或说法的场所，也可指成道之处。","三宝":"佛、法、僧，是佛弟子归依的对象。","归依":"以佛、法、僧作为修行的依止。","忏悔":"如实承认过失，生起悔意，愿意改过。","业障":"过去所作的行为给现在修行带来的障碍。","果报":"行为在因缘具足时所产生的结果。","三业":"身体的行动、言语和内心的意念。","身口意":"行为、言语与心念三个方面。","发愿":"立下愿心，决定依愿去行。","回向":"把行善修学所得的功德转向所愿，例如愿众生离苦。","随喜":"见到他人的善行或成就，心生欢喜。","怨结":"由相互伤害或怨恨留下的隔阂。","菩提心":"为了利益一切众生而愿成就佛道的心。","阿耨多罗三藐三菩提":"无上正等正觉，指佛圆满究竟的觉悟。","菩提":"觉悟，常指成佛所证的智慧。","大乘":"以自觉觉他、广度众生为志向的修行道路。","一乘":"令一切众生最终成佛的道路。","方便":"随众生的条件与需要而采取的善巧引导方法。","善根":"能生长善行、帮助修道的内在条件。","精进":"不断努力止恶修善，持续用功。","布施":"把财物、佛法或安心无畏给予他人。","持戒":"受持并遵守戒律，约束身口意。","忍辱":"在逆境、伤害和侮辱中不随嗔恨而动。","禅定":"使纷乱的心安定、专注。","般若":"能如实洞察事物本性的智慧。","波罗蜜":"到彼岸，指使人从烦恼走向解脱的圆满修行。","三摩地":"定，心专注于所缘而不散乱。","三昧":"音译，意为定，指专注、稳定的心境。","念佛":"忆念佛的功德、形相或称念佛的名号等修行。","本愿":"佛菩萨在修行之初所立的誓愿。","极乐":"阿弥陀佛的净土，又称安乐世界。","阿弥陀佛":"西方极乐世界的佛，名号有无量光、无量寿的含义。","无量寿佛":"阿弥陀佛的名号之一。","净土":"佛所成就的清净国土。","往生":"舍此生之后生到另一国土，净土经中常指生到极乐世界。","庄严":"以功德等使国土、身心清净美好，或指所显现的美好相状。","法藏比丘":"《无量寿经》中阿弥陀佛成佛以前的名字。","正定聚":"决定能趋向正觉、不再退失的一类众生。","不退转":"在修行、觉悟的道路上不再退失。","阿鞞跋致":"音译，意为不退转。","娑婆":"释迦牟尼佛教化的世界，意译为堪忍。","十方":"东南西北、四个斜方以及上下，泛指一切方向。","三世":"过去、现在、未来。","无量":"多得难以衡量。","阿僧祇":"音译，形容大到难以计算的数目。","恒河沙":"以恒河中的沙粒比喻数量极多。","无始":"久远得找不到最初的起点。","刹那":"极短的一瞬间。","无常":"一切因缘所生的事物都在变化。","无我":"身心之中找不到一个独立、常恒、主宰一切的自我。","因缘":"产生一种结果所依靠的原因和条件。","缘起":"一切现象依赖各种条件而生起。","诸法":"一切事物和现象，有时也指种种教法。","自性":"自身固有的性质，须依具体经论理解。","五蕴":"色、受、想、行、识，概括构成身心的五类现象。","五阴":"五蕴的旧译，指色、受、想、行、识。","六根":"眼、耳、鼻、舌、身、意这六种认识能力。","六尘":"色、声、香、味、触、法，是六根所面对的对象。","六入":"通常指眼、耳、鼻、舌、身、意六种感知的入口。","四大":"地、水、火、风，表示坚实、凝聚、温热、运动等性质。","无明":"对事物真相缺乏明了，是烦恼和流转的根源。","妄想":"由错误分别和执著生起的虚妄想法。","烦恼":"扰乱身心、妨碍觉悟的贪嗔痴等心理活动。","三界":"欲界、色界、无色界，一切生死流转的范围。","六道":"天、人、阿修罗、畜生、饿鬼、地狱六类生存境况。","恶道":"经中常指地狱、饿鬼、畜生三种苦境。","轮回":"随业力在生死中不断流转。","解脱":"脱离烦恼和生死的束缚。","涅槃":"烦恼止息、超越生死的寂静解脱境界。","圆通":"圆满通达真实之理，也指达到这种证悟的修行法门。","如来藏":"大乘经论中说明众生本具成佛可能性等义的用语。","无生法忍":"亲证诸法本来不生，并能安住于此而不动摇。","法身":"以所证真理为身，佛身的一种说法。","授记":"佛预先说明弟子未来成佛等事。","受记":"领受佛对自己将来成佛等事的预言。","受持":"领受教法，牢记在心并照着实践。","读诵":"阅读或出声诵念经文。","陀罗尼":"意译总持，指能摄持不失，也常指咒语。","偈颂":"用有节奏的诗句表达或重述法义。","重宣此义":"把前面讲过的意思再说一次，常引出偈颂。","白佛言":"向佛禀告或请问。","谛听":"专心仔细地听。","过去世":"过去的一生或许多生。","善哉":"表示赞许，相当于「很好」。"}}</script>
+</main>
+<div class="float">
+  <button id="return" data-action="focus" hidden aria-label="退出专注阅读" title="退出专注阅读"><svg class="icon" aria-hidden="true"><use href="#i-focus"/></svg></button>
+  <button data-action="add" id="pin" aria-label="添加当前位置书签" title="添加当前位置书签"><svg class="icon" aria-hidden="true"><use href="#i-add"/></svg></button>
+  <button data-action="up" hidden id="toTop" aria-label="回到本卷开头" title="回到本卷开头"><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></button>
+</div>
+<dialog id="panel" aria-labelledby="panelTitle">
+  <div class="panel-top"><h2 id="panelTitle"></h2><button class="x" data-action="close" aria-label="关闭"><svg class="icon" aria-hidden="true"><use href="#i-cross"/></svg></button></div>
+  <div id="panelBody">
+    <div id="library" hidden><a href="index.html">[[lotus]]<div><strong>地藏菩萨本愿经</strong><small>上下两卷 · 十三品</small></div>[[right]]</a><a href="guanjing.html">[[lotus]]<div><strong>佛说观无量寿佛经</strong><small>一卷 · 十六观与九品往生</small></div>[[right]]</a><a href="mituojing.html">[[lotus]]<div><strong>佛说阿弥陀经</strong><small>一卷 · 极乐庄严与执持名号</small></div>[[right]]</a><a href="library.html" class="all-books"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg><div><strong>全部经目</strong><small>搜索、筛选与收藏</small></div><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></a><p class="note" id="offlineTip" hidden>离线换经时，请将书库和各部 HTML 文件放在同一文件夹。</p></div>
+    <div id="find" hidden><label class="searchbox"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><input id="query" type="search" autocomplete="off" placeholder="搜索本经中的字词" aria-label="搜索经文" maxlength="80"></label><div id="found" class="note" role="status"></div><div class="results" id="hits"></div></div>
+    <div id="marks" hidden><button class="wide" data-action="add"><svg class="icon" aria-hidden="true"><use href="#i-add"/></svg> 收藏当前段落</button><div id="saved" class="results"></div></div>
+    <div id="settings" hidden>
+      <fieldset><legend>纸色</legend><div class="row">
+        <button data-theme="paper"><i class="paper"></i>暖纸</button><button data-theme="green"><i class="green"></i>青竹</button><button data-theme="dark"><i class="dark"></i>深夜</button>
+      </div></fieldset>
+      <fieldset><legend>字体</legend><div class="row">
+        <button data-font="song">宋体</button><button data-font="hei">黑体</button><button data-font="kai">楷体</button>
+      </div></fieldset>
+      <fieldset><legend>字号 <output id="sizeLabel"></output></legend><div class="scale">
+        <button aria-label="减小字号" data-action="smaller">小</button><input aria-label="正文字号" type="range" min="18" max="40" step="1" id="size"><button aria-label="增大字号" data-action="larger">大</button>
+      </div></fieldset>
+      <fieldset><legend>行距</legend><div class="row">
+        <button data-gap="tight">紧凑</button><button data-gap="normal">适中</button><button data-gap="open">宽松</button>
+      </div></fieldset>
+      <label class="switch">显示拼音<input type="checkbox" id="showPy"></label>
+      <label class="switch">显示随文词释与导读<input type="checkbox" id="showTranslation"></label>
+      <label class="switch">选中经文时显示浮窗<input type="checkbox" id="selectionTip"></label>
+      <p class="note">选中经句可查看本段已收录的词释或导读，部分段落尚无解释。触屏也可以轻点一段。按 Esc 或轻点空白处即可收起。</p>
+      <label class="switch">专注阅读<input type="checkbox" id="zen"></label>
+      <button class="wide" data-action="reset">恢复默认设置</button>
+    </div>
+    <div id="book" class="about" hidden>
+      <div class="bookplate"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg><div><strong>乐邦遗稿</strong><div>宋 宗晓编</div></div></div>
+      <button class="wide" data-action="library"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg> 切换经文</button>
+      <p>经文取自佛教电子佛典基金会（CBETA）《大正新修大藏经》T1969B《乐邦遗稿》。目录中部分段名为方便定位所加。</p>
+      <p><a href="https://cbeta.org/copyright" target="_blank" rel="noopener noreferrer">CBETA 使用说明</a> · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a>。依校订正文排印，使用 OpenCC 和常用异体字转换为简体。长段按原标点分行，不含校勘注。仅供非商业使用，原始文件头随本页保存。</p>
+      <p>已有词语的浅释及部分篇目的导读由 AI 辅助整理，仅供理解大意，未经法师审定。此本尚无完整逐段白话。请以原经为准。</p>
+      <p>拼音由程序生成，依据佛经世界已有读音记录和上下文校正。标注本调，少数生僻字保留原字，缺少可靠读音时留空。咒文按汉字标音，未作梵音转写。不同诵读传统的读法可能有别，注音仅供参考。</p>
+      <p>阅读位置、书签和偏好仅保存在当前浏览器。换设备或清除浏览器数据后无法同步。</p>
+      <a href="https://cbetaonline.dila.edu.tw/zh/T1969B" rel="noopener noreferrer" target="_blank">查看电子底本 ↗</a>
+      <a id="offline" download="t1969b.html" href="t1969b.html">下载离线版 ↓</a>
+      <button class="wide" data-action="restart">从头开始阅读</button>
+    </div>
+  </div>
+</dialog>
+<aside id="translation" aria-label="随文释义" hidden>
+  <div class="pop-head"><strong>随文释义</strong><span id="where"></span><small id="continuation" hidden>下滑阅读 ↓</small><button data-action="closeTranslation" class="x" aria-label="关闭释义"><svg class="icon" aria-hidden="true"><use href="#i-cross"/></svg></button></div>
+  <div id="meaning" tabindex="0" aria-live="polite"></div>
+</aside>
+<div role="status" id="message" hidden></div>
+<script>(()=>{
+  'use strict';
+  // Only the current volume needs ruby nodes. Keep the text of all volumes searchable.
+  const payload=JSON.parse(document.getElementById('scripture').textContent);
+  const {base,vols,terms}=payload;
+  const make=(tag,cls='',txt='')=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt)n.textContent=txt;return n};
+  const pages=document.getElementById('pages'), notes=new WeakMap(),volumes=[],parts=[];
+  const escape=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+  function ruby(s,change){
+    const a=Array.from(s),sounds={};
+    for(let i=0;i<change.length;i+=2)sounds[change[i]]=change[i+1];
+    let lines='',prefix='';
+    for(let i=0;i<a.length;i++){
+      const c=a[i];
+      if('「『（《〈“'.includes(c)){prefix+=c;continue}
+      if(!/\p{Script=Han}/u.test(c)){lines+=prefix+escape(c);prefix='';continue}
+      const tone=sounds[i]??base[c]??'';
+      const ch='<ruby>'+c+'<rt aria-hidden="true">'+(tone||'&#160;')+'</rt></ruby>';
+      let end='';
+      while(i+1<a.length&&'，。！？；：、」』）》〉”—…'.includes(a[i+1]))end+=a[++i];
+      lines+=prefix||end?'<span class="unit">'+prefix+ch+end+'</span>':ch;
+      prefix='';
+    }
+    return lines+prefix;
+  }
+  const dictionary=Object.keys(terms).sort((a,b)=>b.length-a.length);
+  const pattern=new RegExp(dictionary.join('|'),'g');
+  function gloss(s){
+    const unique=new Set(s.match(pattern)||[]);
+    return Array.from(unique).slice(0,4).map(k=>'〔'+k+'〕'+terms[k]).join('\n');
+  }
+  function intro(text){
+    const box=make('aside','guide');
+    box.append(make('b','','导读'),text);return box;
+  }
+  function footButton(text,step){
+    const b=make('button','',text);
+    if(step)b.dataset.step=step;
+    else{b.className='middle';b.dataset.action='contents'}
+    return b;
+  }
+  const lot=document.querySelector('#title svg');
+  for(const [i,v] of vols.entries()){
+    const num=i+1,section=make('section','chapter'),head=make('div','chapter-head'),h=make('h1');
+    section.hidden=true;section.id='ch'+num;section.dataset.name=v.label;
+    section.setAttribute('aria-labelledby','h'+num);
+    h.id='h'+num;h.tabIndex=-1;h.innerHTML=ruby(payload.title,payload.titleChanges);
+    const ornament=make('div','ornament');ornament.append(lot.cloneNode(true));
+    head.append(make('div','vol',v.kicker),h,make('div','author',payload.by),ornament);
+    const passages=make('div','passages'),footer=make('footer');
+    section.append(head,passages,footer);pages.append(section);
+    const rows=[];
+    if(v.guide)passages.append(intro(v.guide));
+    let count=0,guide=v.guide,label=v.label;
+    for(const [kind,s,changes,part,localGuide,meaning] of v.lines){
+      if(kind==='h'){
+        const title=make('h2');title.innerHTML=ruby(s,changes);passages.append(title);
+        if(localGuide){guide=localGuide;passages.append(intro(localGuide))}
+        continue;
+      }
+      if(part)label=v.label===part?part:v.label+' · '+part;
+      const p=make('p',kind==='v'?'verse':'');p.dataset.text=s;p.dataset.label=label;
+      p.id='p'+num+'-'+(++count);passages.append(p);
+      notes.set(p,{meaning,guide});
+      rows.push([p,changes]);
+    }
+    const prev=i?footButton('‹ 上一卷','prev'):make('span');
+    const next=num<vols.length?footButton('下一卷 ›','next'):footButton('回到卷首','start');
+    footer.append(prev,footButton(v.label, null),next);
+    volumes.push(rows);
+  }
+  for(const el of document.querySelectorAll('[data-jump]')){
+    const n=+el.dataset.jump.slice(1).split('-')[0],p=document.getElementById(el.dataset.jump);
+    (parts[n]??=[]).push([el,p]);
+  }
+  let active=0,currentPart;
+  window.updatePart=(n,top)=>{
+    const next=parts[n]?.findLast(pair=>pair[1].getBoundingClientRect().top<=top)?.[0];
+    if(next===currentPart)return false;
+    currentPart?.removeAttribute('aria-current');currentPart=next;
+    next?.setAttribute('aria-current','location');return true;
+  };
+  window.readingNote=p=>{
+    const info=notes.get(p);
+    if(info.meaning)return info.meaning;
+    const def=gloss(p.dataset.text);
+    const summary=info.guide?'导读　'+info.guide:'';
+    if(def||summary)return [def,summary].filter(Boolean).join('\n\n');
+    const py=Array.from(p.querySelectorAll('rt'),el=>el.textContent.trim()||'□').join(' ');
+    return '这段暂无白话或词释。\n\n本段读音　'+py;
+  };
+  window.renderScripture=n=>{
+    if(active===n)return;
+    if(active)for(const [p] of volumes[active-1]){
+      p.replaceChildren();
+      if(p.nextElementSibling?.classList.contains('gloss'))p.nextElementSibling.remove();
+    }
+    active=n;
+    for(const [p,changes] of volumes[n-1]){
+      p.innerHTML=ruby(p.dataset.text,changes);
+      const info=notes.get(p),note=info.meaning||gloss(p.dataset.text);
+      if(!note)continue;
+      const g=make('aside','gloss');g.id='v'+p.id;
+      g.append(make('b','',info.meaning?'白话':'词释'),note);p.after(g);
+    }
+  };
+})();
+
+(()=>{
+'use strict';
+const $=(s,base=document)=>base.querySelector(s);
+const $$=(s,base=document)=>[...base.querySelectorAll(s)];
+const root=document.documentElement, body=document.body, mobile=matchMedia('(max-width:1050px)');
+const key='lotus.t'+root.dataset.book+'.v1.', chapters=$$('.chapter'), links=$$('[data-chapter]');
+const points=$$('[data-point]'), sections=[...new Set(points.map(a=>a.dataset.point))];
+let activePoint='',arrival=0;
+const defaults=()=>({theme:'paper',font:'song',size:innerWidth<=760?23:26,gap:'normal',py:true,translate:false,pop:true});
+const read=(name,fallback)=>{try{return JSON.parse(localStorage.getItem(key+name))??fallback}catch{return fallback}};
+const write=(name,value)=>{try{localStorage.setItem(key+name,JSON.stringify(value));return true}catch{return false}};
+const clamp=(n,min,max)=>Math.max(min,Math.min(max,n));
+let prefs={...defaults(),...read('preferences',{})};
+let lastLight=read('light','paper'),marks=read('bookmarks',[]),chapter=1,ps=[];
+let timer=0,saveTimer=0,raf=0,zen=false,notice=0,cache=null,activeHit=null;
+const panel=$('#panel');
+const valid=id=>/^p\d+-\d+$/.test(id)&&document.getElementById(id);
+if(!Array.isArray(marks))marks=[];
+marks=marks.filter(id=>valid(id));
+if('scrollRestoration' in history)history.scrollRestoration='manual';
+const textOf=p=>{if(!p.dataset.text){let clone=p.cloneNode(true);$$('rt',clone).forEach(n=>n.remove());p.dataset.text=clone.textContent}return p.dataset.text};
+function toast(str){
+  clearTimeout(notice);const box=$('#message');box.textContent=str;box.hidden=false;
+  notice=setTimeout(()=>box.hidden=true,2300);
+}
+function sync(){
+  for(const name of ['theme','font','gap']){
+    root.dataset[name]=prefs[name];
+    $$('button[data-'+name+']').forEach(b=>b.setAttribute('aria-pressed',b.dataset[name]===prefs[name]));
+  }
+  prefs.size=clamp(+prefs.size||defaults().size,18,40);
+  root.style.setProperty('--size',prefs.size+'px');
+  root.classList.toggle('plain',!prefs.py);
+  $('#pinyin').setAttribute('aria-pressed',!!prefs.py);
+  root.classList.toggle('parallel',!!prefs.translate);
+  $('#translate').setAttribute('aria-pressed',!!prefs.translate);
+  $('#showTranslation').checked=!!prefs.translate;
+  $('#selectionTip').checked=!!prefs.pop;
+  $('#showPy').checked=!!prefs.py;
+  $('#size').value=prefs.size;
+  $('#sizeLabel').textContent=prefs.size;
+  $('.night').setAttribute('aria-pressed',prefs.theme==='dark');
+  $('[data-action=smaller]').disabled=prefs.size<=18;
+  $('[data-action=larger]').disabled=prefs.size>=40;
+  $('#zen').checked=zen;
+  body.classList.toggle('zen',zen);
+  $('#return').hidden=!zen;
+  $('.focus').setAttribute('aria-pressed',zen);
+  if(prefs.theme!=='dark'){lastLight=prefs.theme;write('light',lastLight)}
+  write('preferences',prefs);
+}
+const topMargin=()=>zen?20:$('#top').offsetHeight+18;
+function current(){
+  const y=topMargin()+Math.min(90,innerHeight*.13);
+  // An expanded translation belongs to the paragraph immediately before it.
+  return ps.find(p=>(prefs.translate&&p.nextElementSibling?.classList.contains("gloss")?p.nextElementSibling:p).getBoundingClientRect().bottom>y)||ps.at(-1);
+}
+function position(){
+  const p=current(),r=p.getBoundingClientRect(),limit=root.scrollHeight-innerHeight;
+  return {chapter,updated:Date.now(),label:p.dataset.label,id:p.id,hash:location.hash,ratio:(topMargin()-r.top)/r.height,start:scrollY<16,bottom:limit>0&&scrollY>=limit-2};
+}
+function restore(pos){
+  if(!pos||pos.start||!valid(pos.id))return scrollTo(0,0);
+  if(pos.bottom)return scrollTo(0,root.scrollHeight);
+  const rect=valid(pos.id).getBoundingClientRect();
+  scrollTo(0,scrollY+rect.top+rect.height*(pos.ratio||0)-topMargin());
+}
+function keepPlace(fn){
+  const pos=position(),p=valid(pos.id),relative=p.getBoundingClientRect().top-topMargin();
+  fn();
+  if(!pos.start&&relative>0&&!pos.bottom)scrollTo(0,scrollY+p.getBoundingClientRect().top-topMargin()-relative);
+  else restore(pos);
+  refresh();
+}
+function configure(fields){keepPlace(()=>{Object.assign(prefs,fields);sync()})}
+function highlightSection(target){
+  if(!target||activePoint===target)return;
+  activePoint=target;
+  for(const a of points){
+    if(a.dataset.point===target)a.setAttribute('aria-current','location');
+    else a.removeAttribute('aria-current');
+  }
+  reveal();
+}
+function refresh(){
+  const amount=Math.round(clamp(scrollY/Math.max(1,root.scrollHeight-innerHeight),0,1)*100);
+  $('#progress').style.width=amount+'%';
+  $('#progress').setAttribute('aria-valuenow',amount);
+  const active=marks.includes(current().id);
+  $('#pin').classList.toggle('active',active);
+  const verb=active?'移除当前段落书签':'添加当前位置书签';
+  $('#pin').title=verb;$('#pin').setAttribute('aria-label',verb);
+  $('#toTop').hidden=scrollY<innerHeight*.65;
+  if(points.length){
+    const atEnd=scrollY>=root.scrollHeight-innerHeight-2;
+    const jumped=location.hash.replace('#read-','');
+    const target=atEnd?(sections.includes(jumped)&&valid(jumped).getBoundingClientRect().top>=topMargin()-1?jumped:sections.at(-1)):
+      sections.findLast(id=>valid(id).getBoundingClientRect().top<=topMargin()+5)||sections[0];
+    if(pop.hidden)highlightSection(target);
+  }
+  if(window.updatePart){const target=window.updatePart(chapter,topMargin()+8);if(target)reveal()}
+  clearTimeout(saveTimer);
+  saveTimer=setTimeout(()=>write('position',position()),150);
+}
+function drawer(open){
+  body.classList.toggle('drawer',open&&mobile.matches);
+  $('.scrim').hidden=!open||!mobile.matches;
+  $('#toggle').setAttribute('aria-expanded',mobile.matches?open:!body.classList.contains('fold'));
+  if(mobile.matches){
+    $('#pages').inert=open;
+    $('#top').inert=open;
+    $('.float').inert=open;
+    if(open){$('.tabtop .x').focus();reveal()}
+  }
+  if(!open)for(const s of ['#pages','#top','.float'])$(s).inert=false;
+}
+function contents(){
+  if(zen){zen=false;sync()}
+  if(mobile.matches)drawer(!body.classList.contains('drawer'));
+  else keepPlace(()=>{body.classList.toggle('fold');drawer(false);reveal()});
+}
+function reveal(){
+  const rail=$('.toc'),target=$('.toc [data-jump][aria-current]')||links[chapter-1]||$('.grades [aria-current]')||$('.toc [aria-current]')||points[0];
+  if(!target||!rail.clientHeight)return;
+  if(target.offsetTop<rail.scrollTop||target.offsetTop+target.offsetHeight>rail.scrollTop+rail.clientHeight)
+    rail.scrollTop=target.offsetTop-rail.clientHeight*.48;
+}
+function clearHit(){
+  if(activeHit)$$('.hit',activeHit).forEach(n=>n.classList.remove('hit'));
+  activeHit=null;clearTimeout(timer);
+}
+function goto(num,anchor=null,push=true){
+  clearHit();hidePopup();
+  chapter=clamp(Number(num)||1,1,chapters.length);
+  if(panel.open)panel.close();
+  drawer(false);
+  chapters.forEach((el,i)=>{el.hidden=i!==chapter-1;links[i]?.removeAttribute('aria-current')});
+  links[chapter-1]?.setAttribute('aria-current','page');
+  const active=chapters[chapter-1];
+  window.renderScripture?.(chapter);
+  ps=$$('.passages p',active);
+  document.title=chapters.length>1?active.dataset.name+' · '+root.dataset.title:root.dataset.title+' · 简体注音本';
+  reveal();
+  if(push){
+    const hash='#read-'+(typeof anchor==='string'&&valid(anchor)?anchor:'ch'+chapter);
+    if(location.hash!==hash)try{history.pushState(null,'',hash)}catch{location.hash=hash}
+  }
+  clearTimeout(arrival);$('.arrived')?.classList.remove('arrived');
+  if(typeof anchor==='string'&&valid(anchor)){
+    const p=valid(anchor);
+    let heading=p.previousElementSibling;
+    if(heading?.classList.contains('guide'))heading=heading.previousElementSibling;
+    if(heading?.tagName==='H2'){
+      scrollTo(0,scrollY+heading.getBoundingClientRect().top-topMargin());
+    }else restore({id:anchor});
+    p.classList.add('arrived');arrival=setTimeout(()=>p.classList.remove('arrived'),2300);
+  }
+  else restore(anchor);
+  if(push)$('h1',active).focus({preventScroll:true});
+  refresh();
+}
+function fromHash(initial=false){
+  const match=location.hash.match(/^#(?:read-)?(?:ch(\d+)|p(\d+)-(\d+))$/);
+  const pos=initial?read('position',null):null;
+  const num=match?Number(match[1]||match[2]):Number(pos?.chapter)||1;
+  const id=match?.[2]?'p'+match[2]+'-'+match[3]:null;
+  const resume=pos&&num===pos.chapter&&valid(pos.id)&&(!location.hash||pos.hash===location.hash);
+  goto(num,resume?pos:id,false);
+  if(resume&&!pos.start)toast('已续读至'+chapters[chapter-1].dataset.name);
+}
+function mark(id=current().id,remove=true){
+  if(!valid(id))return;
+  if(marks.includes(id)){
+    if(!remove){panel.close();toast('这段经文已有书签');return}
+    marks=marks.filter(x=>x!==id)
+  }else marks.unshift(id);
+  const added=marks.includes(id);
+  valid(id).classList.toggle('marked',added);
+  if(panel.open&&added)panel.close();
+  if(panel.open)paintMarks();
+  refresh();
+  const kept=write('bookmarks',marks);
+  toast(kept?(added?'已收藏当前段落':'已移除书签'):'当前浏览器未允许保存，书签只在本次阅读中有效');
+}
+function row(p,offset=-1,len=0){
+  const entry=document.createElement('div'),btn=document.createElement('button'),title=document.createElement('small');
+  const txt=textOf(p),n=Number(p.id.slice(1).split('-')[0]);
+  entry.className='entry';title.textContent=p.dataset.label;
+  btn.append(title);entry.append(btn);
+  if(offset>=0){
+    const matched=document.createElement('mark');matched.textContent=txt.slice(offset,offset+len);
+    btn.append((offset>10?'…':'')+txt.slice(Math.max(0,offset-10),offset),matched,txt.slice(offset+len,offset+len+23)+(txt.length>offset+len+23?'…':''));
+  }else{
+    btn.append(txt.slice(0,35)+(txt.length>35?'…':''));
+    const del=document.createElement('button');del.textContent='移除';del.setAttribute('aria-label','移除书签 '+txt.slice(0,8));del.addEventListener('click',()=>mark(p.id));entry.append(del);
+  }
+  btn.addEventListener('click',()=>{
+    goto(n,p.id);
+    if(offset<0)return;
+    activeHit=p;
+    const count=t=>(t.match(/\p{Script=Han}/gu)||[]).length;
+    const first=count(txt.slice(0,offset)),nodes=$$('ruby',p).slice(first,first+count(txt.slice(offset,offset+len)));
+    nodes.forEach(node=>node.classList.add('hit'));
+    if(nodes.length)nodes[0].scrollIntoView({block:'center'});
+    timer=setTimeout(clearHit,6000);
+  });
+  return entry;
+}
+function paintMarks(){
+  const list=$('#saved');list.replaceChildren();
+  if(!marks.length){const hint=document.createElement('p');hint.className='note';hint.textContent='还没有书签。收藏后，可以从这里回到原段落。';list.append(hint)}
+  marks.forEach(id=>list.append(row(valid(id))));
+}
+function search(){
+  const query=$('#query').value.trim(),results=$('#hits'),msg=$('#found');
+  results.replaceChildren();msg.textContent='请输入想查找的字词。';
+  if(!query)return;
+  if(!cache)cache=$$('.passages p').map(p=>[p,textOf(p)]);
+  const matches=[];
+  for(const [p,txt] of cache){
+    for(let at=txt.indexOf(query);at!==-1;at=txt.indexOf(query,at+query.length))matches.push([p,at]);
+  }
+  msg.textContent=matches.length?'共找到 '+matches.length+' 处':'未找到匹配的经句，请换个词试试。';
+  let shown=0;
+  const more=document.createElement('button');more.className='wide';more.textContent='显示更多';
+  function batch(){
+    more.remove();
+    for(const [p,at] of matches.slice(shown,shown+30))results.append(row(p,at,query.length));
+    shown+=30;
+    if(shown<matches.length)results.append(more)
+  }
+  more.onclick=batch;batch();
+}
+function show(name){
+  hidePopup();drawer(false);
+  const labels={library:'切换经文',marks:'阅读书签',find:'搜索经文',settings:'阅读设置',book:'经目与版本说明'};
+  $('#panelTitle').textContent=labels[name];
+  for(const el of $('#panelBody').children)el.hidden=el.id!==name;
+  if(name==='marks')paintMarks();
+  if(name==='find')search();
+  panel.showModal();panel.scrollTop=0;
+  if(name==='find')$('#query').focus();
+}
+// Match DOM ranges to original paragraphs. Never use pinyin or the text as a lookup key.
+const pop=$('#translation'), meaning=$('#meaning');
+let selected=[],delay=0,dragging=false,anchorRange=null,touch=null;
+function hidePopup(clear=false){
+  clearTimeout(delay);
+  const wasOpen=!pop.hidden;
+  selected.forEach(p=>p.classList.remove('reading'));
+  selected=[];pop.hidden=true;anchorRange=null;
+  if(wasOpen&&ps.length&&points.length)refresh();
+  if(clear)getSelection()?.removeAllRanges();
+}
+function scrollHint(){
+  $('#continuation').hidden=meaning.scrollHeight-meaning.scrollTop-meaning.clientHeight<3;
+}
+meaning.addEventListener('scroll',scrollHint,{passive:true});
+function placePopup(){
+  if(pop.hidden)return;
+  const view=window.visualViewport,x=view?.offsetLeft||0,y=view?.offsetTop||0;
+  const w=view?.width||innerWidth,h=view?.height||innerHeight;
+  const pad=12,top=y+(zen?pad:$('#top').offsetHeight+8),bottom=y+h-pad;
+  const rect=anchorRange?.getBoundingClientRect()||selected[0].getBoundingClientRect();
+  const space=Math.max(88,bottom-top);
+  pop.style.width=Math.min(478,w-2*pad)+'px';
+  pop.style.maxHeight=Math.min(space,Math.max(144,h*.46))+'px';
+  const width=pop.offsetWidth,height=pop.offsetHeight;
+  const left=clamp((rect.left+rect.right-width)/2,x+pad,x+w-width-pad);
+  const down=bottom-rect.bottom-10,up=rect.top-top-10;
+  let py=down>=height?rect.bottom+10:up>=height?rect.top-10-height:down>=up?bottom-height:top;
+  pop.style.left=Math.round(left)+'px';
+  pop.style.top=Math.round(clamp(py,top,bottom-height))+'px';
+  scrollHint();
+}
+function displayTranslation(rows,range){
+  if(!rows.length)return hidePopup();
+  anchorRange=range;
+  if(!pop.hidden&&rows.length===selected.length&&rows.every((p,i)=>selected[i]===p)){
+    placePopup();return;
+  }
+  selected.forEach(p=>p.classList.remove('reading'));
+  selected=rows;meaning.replaceChildren();
+  if(window.readingNote)$('#translation strong').textContent=rows.every(p=>p.nextElementSibling?.querySelector('b')?.textContent==='白话')?'白话意译':'随文释义';
+  if(points.length){
+    const first=Number(rows[0].id.split('-')[1]);
+    highlightSection(sections.findLast(id=>Number(id.split('-')[1])<=first));
+  }
+  $('#where').textContent=rows.length===1?rows[0].dataset.label:rows[0].dataset.label+' · '+rows.length+' 段';
+  for(const p of rows){
+    p.classList.add('reading');
+    const item=document.createElement('p');
+    item.textContent=window.readingNote?window.readingNote(p):p.nextElementSibling.lastChild.textContent;
+    if(meaning.lastElementChild?.textContent===item.textContent)continue;
+    meaning.append(item);
+  }
+  pop.hidden=false;meaning.scrollTop=0;placePopup();
+}
+function checkSelection(){
+  if(dragging||panel.open||!prefs.pop||body.classList.contains('drawer'))return;
+  const sel=getSelection();
+  if(sel?.anchorNode&&pop.contains(sel.anchorNode))return;
+  if(!sel?.rangeCount||sel.isCollapsed){if(anchorRange)hidePopup();return}
+  const range=sel.getRangeAt(0);
+  const node=range.startContainer.nodeType===1?range.startContainer:range.startContainer.parentElement;
+  if(!node.closest('.passages')||node.closest('.gloss'))return hidePopup();
+  const rows=ps.filter(p=>{
+    if(!range.intersectsNode(p))return false;
+    if(!p.contains(range.startContainer)&&!p.contains(range.endContainer))return true;
+    const clip=range.cloneRange();
+    if(!p.contains(clip.startContainer))clip.setStart(p,0);
+    if(!p.contains(clip.endContainer))clip.setEnd(p,p.childNodes.length);
+    const fragment=clip.cloneContents();
+    $$('rt',fragment).forEach(rt=>rt.remove());
+    return /\p{Script=Han}/u.test(fragment.textContent);
+  });
+  displayTranslation(rows,range.cloneRange());
+}
+function schedule(){clearTimeout(delay);delay=setTimeout(checkSelection,100)}
+document.addEventListener('selectionchange',()=>{if(!dragging)schedule()});
+document.addEventListener('pointerdown',e=>{
+  if(pop.contains(e.target))return;
+  touch=null;
+  const p=e.target.closest('.passages p');
+  if(e.pointerType!=='mouse'&&p)touch={p,x:e.clientX,y:e.clientY,ts:performance.now(),same:selected[0]===p&&!anchorRange};
+  if(e.pointerType==='mouse'&&p&&e.button===0)dragging=true;
+  hidePopup();
+});
+document.addEventListener('pointerup',e=>{
+  if(dragging){dragging=false;schedule()}
+  if(!touch||e.pointerType==='mouse')return;
+  const {p,x,y,ts,same}=touch;
+  touch=null;
+  if(same||!prefs.pop||prefs.translate||performance.now()-ts>400||Math.hypot(e.clientX-x,e.clientY-y)>10)return;
+  // A tap is separate from a native long-press selection.
+  setTimeout(()=>{if(getSelection()?.isCollapsed&&!panel.open&&p.isConnected&&p.offsetHeight)displayTranslation([p],null)},60);
+});
+document.addEventListener('pointercancel',()=>{dragging=false;touch=null});
+window.addEventListener('blur',()=>{dragging=false;touch=null});
+addEventListener('scroll',()=>{if(!pop.hidden)hidePopup()},{passive:true});
+addEventListener('resize',placePopup);
+window.visualViewport?.addEventListener('resize',placePopup);
+
+const actions={
+  translate:()=>{hidePopup();configure({translate:!prefs.translate})},
+  closeTranslation:()=>hidePopup(true),library:()=>show('library'),
+  settings:()=>show('settings'),find:()=>show('find'),book:()=>show('book'),marks:()=>show('marks'),
+  close:()=>panel.close(),contents,dismiss:()=>drawer(false),phonetic:()=>configure({py:!prefs.py}),
+  night:()=>configure({theme:prefs.theme==='dark'?lastLight:'dark'}),add:()=>mark(current().id,!panel.open),
+  up:()=>scrollTo(0,0),restart:()=>goto(1),reset:()=>configure(defaults()),
+  smaller:()=>configure({size:prefs.size-1}),larger:()=>configure({size:prefs.size+1}),
+  focus:()=>{if(panel.open)panel.close();drawer(false);keepPlace(()=>{zen=!zen;sync()});if(zen)toast('点右下角图标或按退出键返回')}
+};
+document.addEventListener('click',event=>{
+  const b=event.target.closest('button,a');
+  if(!b)return;
+  const data=b.dataset;
+  if(data.action)actions[data.action]();
+  if(data.jump){event.preventDefault();goto(data.jump.slice(1).split('-')[0],data.jump)}
+  if(data.point){event.preventDefault();goto(1,data.point)}
+  if(data.chapter){event.preventDefault();goto(data.chapter)}
+  if(data.step)goto(data.step==='start'?1:chapter+(data.step==='next'?1:-1));
+  for(const name of ['theme','font','gap'])if(data[name])configure({[name]:data[name]});
+});
+panel.addEventListener('click',e=>{
+  if(e.target!==panel)return;const r=panel.getBoundingClientRect();
+  if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)panel.close();
+});
+$('#size').oninput=e=>configure({size:Number(e.target.value)});
+$('#showPy').onchange=actions.phonetic;$('#zen').onchange=actions.focus;
+$('#query').oninput=search;
+$('#showTranslation').onchange=actions.translate;
+$('#selectionTip').onchange=e=>configure({pop:e.target.checked});
+document.addEventListener('keydown',event=>{
+  if(panel.open||event.shiftKey||event.altKey||event.metaKey||event.ctrlKey||event.isComposing)return;
+  if(event.key==='Escape'){if(!pop.hidden){hidePopup(true);return}if(body.classList.contains('drawer'))drawer(false);else if(zen)actions.focus();return}
+  if(event.key==='/'){event.preventDefault();show('find')}
+  if(body.classList.contains('drawer'))return;
+  if(sections.length&&['ArrowRight','ArrowLeft'].includes(event.key)){
+    const i=sections.indexOf(activePoint)+(event.key==='ArrowRight'?1:-1);
+    if(sections[i])goto(1,sections[i]);else if(i<0)goto(1);
+    return;
+  }
+  if(event.key==='ArrowRight'&&chapter<chapters.length)goto(chapter+1);
+  if(event.key==='ArrowLeft'&&chapter>1)goto(chapter-1);
+});
+addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(()=>{raf=0;refresh()})},{passive:true});
+addEventListener('resize',refresh);
+mobile.addEventListener('change',()=>drawer(false));
+addEventListener('hashchange',()=>fromHash());
+addEventListener('pagehide',()=>write('position',position()));
+document.addEventListener('visibilitychange',()=>{if(document.hidden)write('position',position())});
+for(const id of marks)valid(id).classList.add('marked');
+const download=$('#offline');
+if(location.protocol==='file:'){download.hidden=true;$('#offlineTip').hidden=false;}
+else {const url=new URL(location.href);url.hash='';url.search='';download.href=url.href}
+sync();fromHash(true);
+})();
+</script>
+</body>
+</html>

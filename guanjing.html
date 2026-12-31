@@ -333,6 +333,34 @@ output{color:var(--accent);margin-left:10px}
 #contents .toc{min-height:0;position:relative;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
 #contents .edition{flex-shrink:0}
 @media(max-height:350px){#contents .edition{display:none}}
+.brand,#title,#title span{min-width:0}
+#title span{overflow:hidden;text-overflow:ellipsis;line-height:1.32}
+nav,.brandline,#toggle{flex-shrink:0}
+.shelf-back{display:flex;align-items:center;gap:9px;text-decoration:none;border-top:1px solid var(--line);padding:16px 10px 6px;margin-top:auto;font-size:15px;flex-shrink:0}
+.shelf-back svg{width:18px}.shelf-back svg:last-child{margin-left:auto;width:15px}
+#contents .edition{margin-top:0;padding:4px 10px;border:none;font-size:13px}
+.toc a.part{min-height:36px;padding:6px 10px 6px 29px;font-size:14px;line-height:1.58;color:var(--muted);position:relative;overflow-wrap:anywhere}
+.toc a.part[aria-current]{background:transparent;color:var(--accent)}.toc a.part:hover{color:var(--accent)}
+.toc a.part[aria-current]:before{content:"";width:5px;height:5px;border-radius:100%;position:absolute;left:15px;top:15px;background:var(--accent)}
+.toc a.vol-link{font-weight:600;margin-top:4px;overflow-wrap:anywhere}
+.passages h2{font:600 clamp(19px,.95em,36px)/1.9 var(--text);margin:1.7em auto .9em;text-align:center;color:var(--accent);letter-spacing:.06em}
+.passages h2:first-child{margin-top:.25em}
+.passages h2 ruby{min-width:1.4em;vertical-align:middle}
+.passages .verse{white-space:pre-line;text-align:start;text-indent:0!important}
+.passages .gloss{white-space:pre-line}
+#meaning p{white-space:pre-line}
+.guide{display:none}
+.parallel .guide{display:block;background:var(--rail);padding:.85em 1.15em;border-radius:9px;font:400 clamp(16px,calc(var(--size) * .76),26px)/1.95 var(--hei);margin:0 auto 1.6em;text-align:start}
+.guide b{color:var(--accent);margin-right:1em;font-weight:500}
+@media(max-height:450px){#contents .shelf-back{padding-top:7px}}
+@media(max-width:760px){.tabtop{padding-inline:2px;gap:6px}.tabtop h2{font-size:20px}}
+
+a.switchbook{display:flex;align-items:center;text-decoration:none;white-space:nowrap}
+a.switchbook .icon{margin-right:4px}
+#contents .tabtop{align-items:center}
+#contents .tabtop h2{flex-shrink:0}
+#contents .tabtop>span{font-size:12px}
+#book p a{display:inline;margin:0}
 </style>
 </head>
 <body>
@@ -359,6 +387,7 @@ output{color:var(--accent);margin-left:10px}
   <div class="toc"><div class="group"><span>序分</span></div><a href="#read-p1-1" data-point="p1-1">法会因缘</a><a href="#read-p1-11" data-point="p1-11">韦提希请法</a><a href="#read-p1-20" data-point="p1-20">净业三福</a><a href="#read-p1-23" data-point="p1-23">谛听受持</a>
 <div class="group"><span>十六观</span></div><a href="#read-p1-27" data-point="p1-27"><span>01</span>日想观</a><a href="#read-p1-29" data-point="p1-29"><span>02</span>水想观</a><a href="#read-p1-33" data-point="p1-33"><span>03</span>地想观</a><a href="#read-p1-35" data-point="p1-35"><span>04</span>宝树观</a><a href="#read-p1-40" data-point="p1-40"><span>05</span>宝池观</a><a href="#read-p1-43" data-point="p1-43"><span>06</span>总观</a><a href="#read-p1-45" data-point="p1-45"><span>07</span>花座观</a><a href="#read-p1-53" data-point="p1-53"><span>08</span>像想观</a><a href="#read-p1-59" data-point="p1-59"><span>09</span>真身观</a><a href="#read-p1-64" data-point="p1-64"><span>10</span>观世音观</a><a href="#read-p1-71" data-point="p1-71"><span>11</span>大势至观</a><a href="#read-p1-76" data-point="p1-76"><span>12</span>普观</a><a href="#read-p1-79" data-point="p1-79"><span>13</span>杂想观</a><a href="#read-p1-82" data-point="p1-82"><span>14</span>上辈生观</a><div class="grades"><a href="#read-p1-82" data-point="p1-82">上品上生</a><a href="#read-p1-87" data-point="p1-87">上品中生</a><a href="#read-p1-91" data-point="p1-91">上品下生</a></div><a href="#read-p1-94" data-point="p1-94"><span>15</span>中辈生观</a><div class="grades"><a href="#read-p1-94" data-point="p1-94">中品上生</a><a href="#read-p1-97" data-point="p1-97">中品中生</a><a href="#read-p1-100" data-point="p1-100">中品下生</a></div><a href="#read-p1-102" data-point="p1-102"><span>16</span>下辈生观</a><div class="grades"><a href="#read-p1-102" data-point="p1-102">下品上生</a><a href="#read-p1-106" data-point="p1-106">下品中生</a><a href="#read-p1-109" data-point="p1-109">下品下生</a></div>
 <div class="group"><span>结语</span></div><a href="#read-p1-112" data-point="p1-112">闻法得益</a><a href="#read-p1-114" data-point="p1-114">受持流通</a></div>
+  <a class="shelf-back" href="library.html"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg> 全部经目 <svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></a>
   <button class="edition" data-action="book"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg> 底本、注音与白话说明</button>
 </aside>
 <main id="pages" tabindex="-1">
@@ -498,7 +527,7 @@ output{color:var(--accent);margin-left:10px}
 <dialog id="panel" aria-labelledby="panelTitle">
   <div class="panel-top"><h2 id="panelTitle"></h2><button class="x" data-action="close" aria-label="关闭"><svg class="icon" aria-hidden="true"><use href="#i-cross"/></svg></button></div>
   <div id="panelBody">
-    <div id="library" hidden><a href="index.html"><svg class="icon" aria-hidden="true"><use href="#i-lotus"/></svg><div><strong>地藏菩萨本愿经</strong><small>上下两卷 · 十三品</small></div><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></a><a href="guanjing.html" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-lotus"/></svg><div><strong>佛说观无量寿佛经</strong><small>一卷 · 十六观与九品往生</small></div><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></a><a href="mituojing.html"><svg class="icon" aria-hidden="true"><use href="#i-lotus"/></svg><div><strong>佛说阿弥陀经</strong><small>一卷 · 极乐庄严与执持名号</small></div><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></a><p class="note" id="offlineTip" hidden>离线换经时，请将三个 HTML 文件放在同一文件夹。</p></div>
+    <div id="library" hidden><a href="index.html"><svg class="icon" aria-hidden="true"><use href="#i-lotus"/></svg><div><strong>地藏菩萨本愿经</strong><small>上下两卷 · 十三品</small></div><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></a><a href="guanjing.html" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-lotus"/></svg><div><strong>佛说观无量寿佛经</strong><small>一卷 · 十六观与九品往生</small></div><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></a><a href="mituojing.html"><svg class="icon" aria-hidden="true"><use href="#i-lotus"/></svg><div><strong>佛说阿弥陀经</strong><small>一卷 · 极乐庄严与执持名号</small></div><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></a><a href="library.html" class="all-books"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg><div><strong>全部经目</strong><small>搜索、筛选与收藏</small></div><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></a><p class="note" id="offlineTip" hidden>离线换经时，请将书库和各部 HTML 文件放在同一文件夹。</p></div>
     <div id="find" hidden><label class="searchbox"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><input id="query" type="search" autocomplete="off" placeholder="搜索本经中的字词" aria-label="搜索经文" maxlength="80"></label><div id="found" class="note" role="status"></div><div class="results" id="hits"></div></div>
     <div id="marks" hidden><button class="wide" data-action="add"><svg class="icon" aria-hidden="true"><use href="#i-add"/></svg> 收藏当前段落</button><div id="saved" class="results"></div></div>
     <div id="settings" hidden>
@@ -525,7 +554,7 @@ output{color:var(--accent);margin-left:10px}
       <div class="bookplate"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg><div><strong>佛说观无量寿佛经</strong><div>刘宋 · 西域三藏畺良耶舍 译</div></div></div>
       <button class="wide" data-action="library"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg> 切换经文</button>
       <p>经文取自佛教电子佛典基金会（CBETA）《大正新修大藏经》第十二册第 365 号，又称《观经》《观无量寿经》。收录经文一卷，不含卷前《御制无量寿佛赞》。目录中的段名是为定位增设的导读。</p>
-      <p>依校订正文排印，使用 OpenCC 和常用异体字转换为简体。长段按原标点分行，不含校勘注。仅供非商业使用，原始文件头随本页保存。</p>
+      <p><a href="https://cbeta.org/copyright" target="_blank" rel="noopener noreferrer">CBETA 使用说明</a> · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a>。依校订正文排印，使用 OpenCC 和常用异体字转换为简体。长段按原标点分行，不含校勘注。仅供非商业使用，原始文件头随本页保存。</p>
       <p>白话部分为 AI 辅助整理的现代汉语意译，供理解段落大意，未经法师审定。原经与意译分开呈现，请以经文为准。</p>
       <p>拼音由程序生成，依据佛经世界已有读音记录和上下文校正。标注本调，疑问句末的“不”读 fǒu。不同诵读传统的读法可能有别，注音仅供参考。</p>
       <p>阅读位置、书签和偏好仅保存在当前浏览器。换设备或清除浏览器数据后无法同步。</p>
@@ -595,11 +624,11 @@ const topMargin=()=>zen?20:$('#top').offsetHeight+18;
 function current(){
   const y=topMargin()+Math.min(90,innerHeight*.13);
   // An expanded translation belongs to the paragraph immediately before it.
-  return ps.find(p=>(prefs.translate?p.nextElementSibling:p).getBoundingClientRect().bottom>y)||ps.at(-1);
+  return ps.find(p=>(prefs.translate&&p.nextElementSibling?.classList.contains("gloss")?p.nextElementSibling:p).getBoundingClientRect().bottom>y)||ps.at(-1);
 }
 function position(){
   const p=current(),r=p.getBoundingClientRect(),limit=root.scrollHeight-innerHeight;
-  return {chapter,id:p.id,hash:location.hash,ratio:(topMargin()-r.top)/r.height,start:scrollY<16,bottom:limit>0&&scrollY>=limit-2};
+  return {chapter,updated:Date.now(),label:p.dataset.label,id:p.id,hash:location.hash,ratio:(topMargin()-r.top)/r.height,start:scrollY<16,bottom:limit>0&&scrollY>=limit-2};
 }
 function restore(pos){
   if(!pos||pos.start||!valid(pos.id))return scrollTo(0,0);
@@ -640,6 +669,7 @@ function refresh(){
       sections.findLast(id=>valid(id).getBoundingClientRect().top<=topMargin()+5)||sections[0];
     if(pop.hidden)highlightSection(target);
   }
+  if(window.updatePart){const target=window.updatePart(chapter,topMargin()+8);if(target)reveal()}
   clearTimeout(saveTimer);
   saveTimer=setTimeout(()=>write('position',position()),150);
 }
@@ -661,7 +691,7 @@ function contents(){
   else keepPlace(()=>{body.classList.toggle('fold');drawer(false);reveal()});
 }
 function reveal(){
-  const rail=$('.toc'),target=links[chapter-1]||$('.grades [aria-current]')||$('.toc [aria-current]')||points[0];
+  const rail=$('.toc'),target=$('.toc [data-jump][aria-current]')||links[chapter-1]||$('.grades [aria-current]')||$('.toc [aria-current]')||points[0];
   if(!target||!rail.clientHeight)return;
   if(target.offsetTop<rail.scrollTop||target.offsetTop+target.offsetHeight>rail.scrollTop+rail.clientHeight)
     rail.scrollTop=target.offsetTop-rail.clientHeight*.48;
@@ -678,6 +708,7 @@ function goto(num,anchor=null,push=true){
   chapters.forEach((el,i)=>{el.hidden=i!==chapter-1;links[i]?.removeAttribute('aria-current')});
   links[chapter-1]?.setAttribute('aria-current','page');
   const active=chapters[chapter-1];
+  window.renderScripture?.(chapter);
   ps=$$('.passages p',active);
   document.title=chapters.length>1?active.dataset.name+' · '+root.dataset.title:root.dataset.title+' · 简体注音本';
   reveal();
@@ -687,8 +718,12 @@ function goto(num,anchor=null,push=true){
   }
   clearTimeout(arrival);$('.arrived')?.classList.remove('arrived');
   if(typeof anchor==='string'&&valid(anchor)){
-    restore({id:anchor});
     const p=valid(anchor);
+    let heading=p.previousElementSibling;
+    if(heading?.classList.contains('guide'))heading=heading.previousElementSibling;
+    if(heading?.tagName==='H2'){
+      scrollTo(0,scrollY+heading.getBoundingClientRect().top-topMargin());
+    }else restore({id:anchor});
     p.classList.add('arrived');arrival=setTimeout(()=>p.classList.remove('arrived'),2300);
   }
   else restore(anchor);
@@ -817,6 +852,7 @@ function displayTranslation(rows,range){
   }
   selected.forEach(p=>p.classList.remove('reading'));
   selected=rows;meaning.replaceChildren();
+  if(window.readingNote)$('#translation strong').textContent=rows.every(p=>p.nextElementSibling?.querySelector('b')?.textContent==='白话')?'白话意译':'随文释义';
   if(points.length){
     const first=Number(rows[0].id.split('-')[1]);
     highlightSection(sections.findLast(id=>Number(id.split('-')[1])<=first));
@@ -825,7 +861,8 @@ function displayTranslation(rows,range){
   for(const p of rows){
     p.classList.add('reading');
     const item=document.createElement('p');
-    item.textContent=p.nextElementSibling.lastChild.textContent;
+    item.textContent=window.readingNote?window.readingNote(p):p.nextElementSibling.lastChild.textContent;
+    if(meaning.lastElementChild?.textContent===item.textContent)continue;
     meaning.append(item);
   }
   pop.hidden=false;meaning.scrollTop=0;placePopup();
@@ -890,6 +927,7 @@ document.addEventListener('click',event=>{
   if(!b)return;
   const data=b.dataset;
   if(data.action)actions[data.action]();
+  if(data.jump){event.preventDefault();goto(data.jump.slice(1).split('-')[0],data.jump)}
   if(data.point){event.preventDefault();goto(1,data.point)}
   if(data.chapter){event.preventDefault();goto(data.chapter)}
   if(data.step)goto(data.step==='start'?1:chapter+(data.step==='next'?1:-1));

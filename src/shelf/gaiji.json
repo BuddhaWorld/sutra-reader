@@ -1,0 +1,1000 @@
+{
+ "CB00042": {
+  "composition": "[八/異]",
+  "moe_variant_id": "a00295-001",
+  "norm_big5_char": "冀",
+  "norm_uni_char": "兾",
+  "norm_unicode": "517E",
+  "pua": "U+F002A"
+ },
+ "CB00047": {
+  "composition": "[口*(隹/乃)]",
+  "moe_variant_id": "c05220-006",
+  "pua": "U+F002F",
+  "uni_char": "𭉨",
+  "unicode": "2D268"
+ },
+ "CB00104": {
+  "composition": "[女*((奐-大)/比)]",
+  "norm_big5_char": "媲",
+  "norm_uni_char": "嫓",
+  "norm_unicode": "5AD3",
+  "pua": "U+F0068"
+ },
+ "CB00155": {
+  "composition": "[曰/月]",
+  "moe_variant_id": "a00299-001,a03312-003,a00300-004",
+  "norm_uni_char": "冐",
+  "norm_unicode": "5190",
+  "pua": "U+F009B"
+ },
+ "CB00224": {
+  "composition": "[王*梨]",
+  "moe_variant_id": "a02575-001",
+  "norm_big5_char": "琍",
+  "pua": "U+F00E0",
+  "uni_char": "𭹳",
+  "unicode": "2DE73"
+ },
+ "CB00299": {
+  "composition": "[羊*(句-口+瓦)]",
+  "pua": "U+F012B"
+ },
+ "CB00416": {
+  "composition": "[竺-二+帚]",
+  "moe_variant_id": "a01166-001",
+  "norm_big5_char": "帚",
+  "norm_uni_char": "箒",
+  "norm_unicode": "7B92",
+  "pua": "U+F01A0"
+ },
+ "CB00452": {
+  "composition": "[亭*也]",
+  "pua": "U+F01C4",
+  "uni_char": "𬽓",
+  "unicode": "2CF53"
+ },
+ "CB00477": {
+  "composition": "[病-丙+(一/艮)]",
+  "moe_variant_id": "a02676-002",
+  "norm_big5_char": "痕",
+  "norm_uni_char": "㾗",
+  "norm_unicode": "3F97",
+  "pua": "U+F01DD"
+ },
+ "CB00551": {
+  "composition": "[窗/心]",
+  "moe_variant_id": "a02964-006",
+  "norm_big5_char": "窗",
+  "norm_uni_char": "窻",
+  "norm_unicode": "7ABB",
+  "pua": "U+F0227"
+ },
+ "CB00553": {
+  "composition": "[絕-糸+月]",
+  "moe_variant_id": "a03325-007",
+  "norm_big5_char": "脆",
+  "norm_uni_char": "脃",
+  "norm_unicode": "8103",
+  "pua": "U+F0229"
+ },
+ "CB00567": {
+  "composition": "[跳-兆+專]",
+  "moe_variant_id": "c11006-001",
+  "norm_uni_char": "𨄔",
+  "norm_unicode": "28114",
+  "pua": "U+F0237"
+ },
+ "CB00584": {
+  "composition": "[颱-台+犮]",
+  "moe_variant_id": "c16282,c16276-001",
+  "norm_uni_char": "颰",
+  "norm_unicode": "98B0",
+  "pua": "U+F0248"
+ },
+ "CB00595": {
+  "composition": "[麩-夫+少]",
+  "moe_variant_id": "c17920",
+  "norm_uni_char": "麨",
+  "norm_unicode": "9EA8",
+  "pua": "U+F0253"
+ },
+ "CB00596": {
+  "composition": "[麩-夫+并]",
+  "moe_variant_id": "a04594-007",
+  "norm_big5_char": "餅",
+  "norm_uni_char": "䴵",
+  "norm_unicode": "4D35",
+  "pua": "U+F0254"
+ },
+ "CB00597": {
+  "composition": "[麩-夫+黃]",
+  "moe_variant_id": "c17973",
+  "norm_uni_char": "䵃",
+  "norm_unicode": "4D43",
+  "pua": "U+F0255"
+ },
+ "CB00629": {
+  "composition": "[(應-心)/言]",
+  "norm_big5_char": "應",
+  "norm_uni_char": "譍",
+  "norm_unicode": "8B4D",
+  "pua": "U+F0275"
+ },
+ "CB00649": {
+  "composition": "[襾/(革*月)]",
+  "moe_variant_id": "a04491-009",
+  "norm_big5_char": "霸",
+  "norm_uni_char": "覇",
+  "norm_unicode": "8987",
+  "pua": "U+F0289"
+ },
+ "CB00651": {
+  "composition": "[襾/(革*馬)]",
+  "moe_variant_id": "a03214-010",
+  "norm_big5_char": "羈",
+  "norm_uni_char": "覊",
+  "norm_unicode": "898A",
+  "pua": "U+F028B"
+ },
+ "CB00667": {
+  "composition": "[罥-口+ㄙ]",
+  "moe_variant_id": "b03514-005",
+  "norm_big5_char": "罥",
+  "pua": "U+F029B"
+ },
+ "CB00706": {
+  "composition": "[打-丁+柰]",
+  "moe_variant_id": "b01316-001",
+  "norm_big5_char": "捺",
+  "pua": "U+F02C2",
+  "uni_char": "𭡠",
+  "unicode": "2D860"
+ },
+ "CB00740": {
+  "composition": "[這-言+囉]",
+  "pua": "U+F02E4",
+  "uni_char": "𮟩",
+  "unicode": "2E7E9"
+ },
+ "CB00754": {
+  "composition": "[卄/(阿-可+辛)/木]",
+  "norm_big5_char": "櫱",
+  "pua": "U+F02F2"
+ },
+ "CB00834": {
+  "composition": "[烈-列+(里*吉)]",
+  "moe_variant_id": "a04779-002",
+  "norm_big5_char": "黠",
+  "pua": "U+F0342",
+  "uni_char": "𭶑",
+  "unicode": "2DD91"
+ },
+ "CB00849": {
+  "composition": "[跳-兆+(乏-之+(犮-、))]",
+  "norm_big5_char": "跋",
+  "norm_uni_char": "䟦",
+  "norm_unicode": "47E6",
+  "pua": "U+F0351"
+ },
+ "CB00853": {
+  "composition": "[寧*也]",
+  "pua": "U+F0355",
+  "uni_char": "𭔞",
+  "unicode": "2D51E"
+ },
+ "CB00861": {
+  "composition": "[薩/女]",
+  "pua": "U+F035D",
+  "uni_char": "𮓃",
+  "unicode": "2E4C3"
+ },
+ "CB00865": {
+  "composition": "[旃-方+示]",
+  "norm_uni_char": "𥙡",
+  "norm_unicode": "25661",
+  "pua": "U+F0361"
+ },
+ "CB00931": {
+  "composition": "[麩-夫+廣]",
+  "moe_variant_id": "c17973-002",
+  "norm_uni_char": "𪍿",
+  "norm_unicode": "2A37F",
+  "pua": "U+F03A3"
+ },
+ "CB00950": {
+  "composition": "[巾*((宋-木)/登)]",
+  "norm_big5_char": "幀",
+  "pua": "U+F03B6",
+  "uni_char": "𭘻",
+  "unicode": "2D63B"
+ },
+ "CB01015": {
+  "composition": "[口*(甚-其+庚)]",
+  "pua": "U+F03F7",
+  "uni_char": "𭉍",
+  "unicode": "2D24D"
+ },
+ "CB01040": {
+  "composition": "[此/束]",
+  "moe_variant_id": "c05220-012",
+  "pua": "U+F0410",
+  "uni_char": "𭪿",
+  "unicode": "2DABF"
+ },
+ "CB01075": {
+  "composition": "[跳-兆+庸]",
+  "pua": "U+F0433",
+  "uni_char": "𮜑",
+  "unicode": "2E711"
+ },
+ "CB01078": {
+  "composition": "[敲-高+(虎-儿+魚)]",
+  "norm_uni_char": "䱷",
+  "norm_unicode": "4C77",
+  "pua": "U+F0436"
+ },
+ "CB01081": {
+  "composition": "[麩-夫+戈]",
+  "moe_variant_id": "c17916",
+  "norm_uni_char": "䴰",
+  "norm_unicode": "4D30",
+  "pua": "U+F0439"
+ },
+ "CB01140": {
+  "composition": "[示*卑]",
+  "norm_big5_char": "裨",
+  "norm_uni_char": "禆",
+  "norm_unicode": "7986",
+  "pua": "U+F0474"
+ },
+ "CB01142": {
+  "composition": "[示*畟]",
+  "moe_variant_id": "c08994-001",
+  "norm_big5_char": "稷",
+  "norm_uni_char": "禝",
+  "norm_unicode": "799D",
+  "pua": "U+F0476"
+ },
+ "CB01227": {
+  "composition": "[口*梵]",
+  "pua": "U+F04CB",
+  "uni_char": "𭊃",
+  "unicode": "2D283"
+ },
+ "CB01233": {
+  "composition": "[口*履]",
+  "pua": "U+F04D1",
+  "uni_char": "𭌆",
+  "unicode": "2D306"
+ },
+ "CB01417": {
+  "composition": "[肄-聿+(入/米)]",
+  "moe_variant_id": "a04448-030",
+  "norm_big5_char": "隸",
+  "norm_uni_char": "𥻊",
+  "norm_unicode": "25ECA",
+  "pua": "U+F0589"
+ },
+ "CB01418": {
+  "composition": "[(匕/示)*(入/米)]",
+  "norm_big5_char": "隸",
+  "pua": "U+F058A"
+ },
+ "CB01471": {
+  "composition": "[月*逄]",
+  "moe_variant_id": "c10911-002,c11073-001",
+  "pua": "U+F05BF",
+  "uni_char": "𮌨",
+  "unicode": "2E328"
+ },
+ "CB01475": {
+  "composition": "[石*慈]",
+  "moe_variant_id": "a02850-002",
+  "norm_big5_char": "磁",
+  "pua": "U+F05C3",
+  "uni_char": "礠",
+  "unicode": "7920"
+ },
+ "CB01487": {
+  "composition": "[虛*予]",
+  "pua": "U+F05CF",
+  "uni_char": "𮓪",
+  "unicode": "2E4EA"
+ },
+ "CB01489": {
+  "composition": "[齒*(虎-儿+丘)]",
+  "pua": "U+F05D1",
+  "uni_char": "𮯓",
+  "unicode": "2EBD3"
+ },
+ "CB01705": {
+  "composition": "[竺-二+稗]",
+  "pua": "U+F06A9",
+  "uni_char": "𮆛",
+  "unicode": "2E19B"
+ },
+ "CB01737": {
+  "composition": "[敲-高+(立/(可-一))]",
+  "moe_variant_id": "b01474-004",
+  "norm_big5_char": "敧",
+  "pua": "U+F06C9",
+  "uni_char": "𭣿",
+  "unicode": "2D8FF"
+ },
+ "CB01745": {
+  "composition": "[塉-月+目]",
+  "pua": "U+F06D1",
+  "uni_char": "𭏩",
+  "unicode": "2D3E9"
+ },
+ "CB01896": {
+  "composition": "[金*畀]",
+  "norm_big5_char": "錍",
+  "pua": "U+F0768"
+ },
+ "CB01900": {
+  "composition": "[悚*頁]",
+  "moe_variant_id": "a01458-002_1,b00723-003",
+  "norm_big5_char": "懶",
+  "pua": "U+F076C",
+  "uni_char": "懶",
+  "unicode": "2F8B1"
+ },
+ "CB01919": {
+  "composition": "[穀-(一/禾)+釆]",
+  "moe_variant_id": "a02940-006",
+  "norm_big5_char": "穀",
+  "norm_uni_char": "糓",
+  "norm_unicode": "7CD3",
+  "pua": "U+F077F"
+ },
+ "CB02170": {
+  "composition": "[夢-夕+棐]",
+  "pua": "U+F087A",
+  "uni_char": "𭬽",
+  "unicode": "2DB3D"
+ },
+ "CB02174": {
+  "composition": "[蔬-(梳-木)+束]",
+  "norm_big5_char": "蔬",
+  "pua": "U+F087E"
+ },
+ "CB02190": {
+  "composition": "[踣-口+(可-一)]",
+  "moe_variant_id": "b04920-001",
+  "norm_big5_char": "踦",
+  "pua": "U+F088E"
+ },
+ "CB02249": {
+  "composition": "[((十/工)*刀)/瓦]",
+  "norm_uni_char": "㼤",
+  "norm_unicode": "3F24",
+  "pua": "U+F08C9"
+ },
+ "CB02253": {
+  "composition": "[口*(黍-禾+利)]",
+  "pua": "U+F08CD"
+ },
+ "CB02254": {
+  "composition": "[口*肩]",
+  "pua": "U+F08CE",
+  "uni_char": "𭈞",
+  "unicode": "2D21E"
+ },
+ "CB02256": {
+  "composition": "[口*致]",
+  "pua": "U+F08D0",
+  "uni_char": "𰈂",
+  "unicode": "30202"
+ },
+ "CB02263": {
+  "composition": "[月*已]",
+  "moe_variant_id": "a03299-004",
+  "norm_big5_char": "肥",
+  "norm_uni_char": "𦘺",
+  "norm_unicode": "2663A",
+  "pua": "U+F08D7"
+ },
+ "CB02283": {
+  "composition": "[宋-木+悎]",
+  "norm_uni_char": "𭔋",
+  "norm_unicode": "2D50B",
+  "pua": "U+F08EB"
+ },
+ "CB02290": {
+  "composition": "[怡-台+亮]",
+  "moe_variant_id": "b01103-001",
+  "norm_big5_char": "悢",
+  "norm_uni_char": "𢝋",
+  "norm_unicode": "2274B",
+  "pua": "U+F08F2"
+ },
+ "CB02293": {
+  "composition": "[泳-永+(炙-火+(午/一))]",
+  "pua": "U+F08F5"
+ },
+ "CB02295": {
+  "composition": "[況*鳥]",
+  "pua": "U+F08F7",
+  "uni_char": "𮭃",
+  "unicode": "2EB43"
+ },
+ "CB02299": {
+  "composition": "[阿-可+欠]",
+  "moe_variant_id": "c03417-002",
+  "pua": "U+F08FB",
+  "uni_char": "𬮼",
+  "unicode": "2CBBC"
+ },
+ "CB02303": {
+  "composition": "[革*(卄/(ㄇ@人)/戍)]",
+  "norm_big5_char": "襪",
+  "pua": "U+F08FF"
+ },
+ "CB02314": {
+  "composition": "[肆-聿+((稯-禾)-凶+(鬯-匕))]",
+  "moe_variant_id": "c16968-012",
+  "pua": "U+F090A",
+  "uni_char": "𮤆",
+  "unicode": "2E906"
+ },
+ "CB02318": {
+  "composition": "[跳-兆+蔡]",
+  "pua": "U+F090E",
+  "uni_char": "𮜨",
+  "unicode": "2E728"
+ },
+ "CB02321": {
+  "composition": "[敲-高+尃]",
+  "moe_variant_id": "a01738-014",
+  "norm_big5_char": "敷",
+  "norm_uni_char": "𢾭",
+  "norm_unicode": "22FAD",
+  "pua": "U+F0911"
+ },
+ "CB02330": {
+  "composition": "[病-丙+(瓜-、)]",
+  "norm_uni_char": "㽿",
+  "norm_unicode": "3F7F",
+  "pua": "U+F091A"
+ },
+ "CB02342": {
+  "composition": "[(ㄇ@人)/曾]",
+  "moe_variant_id": "b03527-005",
+  "norm_big5_char": "罾",
+  "pua": "U+F0926",
+  "uni_char": "𦌘",
+  "unicode": "26318"
+ },
+ "CB02374": {
+  "composition": "[〦/(火*羊*火)/火]",
+  "pua": "U+F0946",
+  "uni_char": "𭶥",
+  "unicode": "2DDA5"
+ },
+ "CB02413": {
+  "composition": "[王*(黍-禾+利)]",
+  "pua": "U+F096D",
+  "uni_char": "𭺊",
+  "unicode": "2DE8A"
+ },
+ "CB02474": {
+  "composition": "[病-丙+(ㄙ/月)]",
+  "moe_variant_id": "c07887-001",
+  "norm_uni_char": "㾓",
+  "norm_unicode": "3F93",
+  "pua": "U+F09AA"
+ },
+ "CB02517": {
+  "composition": "[(畾/且)*毛]",
+  "norm_uni_char": "㲲",
+  "norm_unicode": "3CB2",
+  "pua": "U+F09D5"
+ },
+ "CB02523": {
+  "composition": "[仁-二+(亡/大)]",
+  "moe_variant_id": "a00150-016,a00159-012",
+  "pua": "U+F09DB",
+  "uni_char": "𬾃",
+  "unicode": "2CF83"
+ },
+ "CB02578": {
+  "composition": "[跳-兆+參]",
+  "pua": "U+F0A12",
+  "uni_char": "𮜒",
+  "unicode": "2E712"
+ },
+ "CB02596": {
+  "composition": "[(禾*尤)/上/日]",
+  "moe_variant_id": "a02941-004",
+  "norm_big5_char": "稽",
+  "norm_uni_char": "𥡳",
+  "norm_unicode": "25873",
+  "pua": "U+F0A24"
+ },
+ "CB02605": {
+  "composition": "[曰/見]",
+  "moe_variant_id": "a00299-024,c00417",
+  "norm_uni_char": "㒻",
+  "norm_unicode": "34BB",
+  "pua": "U+F0A2D"
+ },
+ "CB02625": {
+  "composition": "[利-禾+名]",
+  "pua": "U+F0A41",
+  "uni_char": "𭃞",
+  "unicode": "2D0DE"
+ },
+ "CB02651": {
+  "composition": "[病-丙+(白/(ㄎ*戈))]",
+  "norm_uni_char": "𤻯",
+  "norm_unicode": "24EEF",
+  "pua": "U+F0A5B"
+ },
+ "CB02652": {
+  "composition": "[病-丙+匿]",
+  "pua": "U+F0A5C",
+  "uni_char": "𭼟",
+  "unicode": "2DF1F"
+ },
+ "CB02657": {
+  "composition": "[毯-炎+數]",
+  "pua": "U+F0A61",
+  "uni_char": "𭯫",
+  "unicode": "2DBEB"
+ },
+ "CB02659": {
+  "composition": "[菟-(色-巴)+(〦-一)]",
+  "norm_uni_char": "莵",
+  "norm_unicode": "83B5",
+  "pua": "U+F0A63"
+ },
+ "CB02661": {
+  "composition": "[跳-兆+匍]",
+  "pua": "U+F0A65",
+  "uni_char": "𮛻",
+  "unicode": "2E6FB"
+ },
+ "CB02675": {
+  "composition": "[楑-天+示]",
+  "norm_uni_char": "𣘤",
+  "norm_unicode": "23624",
+  "pua": "U+F0A73"
+ },
+ "CB02689": {
+  "composition": "[歹*支]",
+  "moe_variant_id": "c05793",
+  "pua": "U+F0A81",
+  "uni_char": "𭮂",
+  "unicode": "2DB82"
+ },
+ "CB02697": {
+  "composition": "[示*甫]",
+  "moe_variant_id": "a03729-008,a04076-012",
+  "norm_uni_char": "𥙷",
+  "norm_unicode": "25677",
+  "pua": "U+F0A89"
+ },
+ "CB02699": {
+  "composition": "[舟*冗]",
+  "moe_variant_id": "a03412-010",
+  "norm_big5_char": "航",
+  "pua": "U+F0A8B",
+  "uni_char": "𮎃",
+  "unicode": "2E383"
+ },
+ "CB02702": {
+  "composition": "[泳-永+臾]",
+  "norm_uni_char": "㳛",
+  "norm_unicode": "3CDB",
+  "pua": "U+F0A8E"
+ },
+ "CB02705": {
+  "composition": "[芸/木]",
+  "norm_big5_char": "葉",
+  "pua": "U+F0A91"
+ },
+ "CB02711": {
+  "composition": "[絳-糸+牛]",
+  "pua": "U+F0A97",
+  "uni_char": "𭷟",
+  "unicode": "2DDDF"
+ },
+ "CB02725": {
+  "composition": "[(口*皮)/女]",
+  "moe_variant_id": "c01374-001",
+  "pua": "U+F0AA5",
+  "uni_char": "𭒂",
+  "unicode": "2D482"
+ },
+ "CB02735": {
+  "composition": "[口*束*頁]",
+  "moe_variant_id": "c18412-002",
+  "norm_uni_char": "𡃤",
+  "norm_unicode": "210E4",
+  "pua": "U+F0AAF"
+ },
+ "CB02736": {
+  "composition": "[口*李]",
+  "pua": "U+F0AB0",
+  "uni_char": "𭇶",
+  "unicode": "2D1F6"
+ },
+ "CB02737": {
+  "composition": "[口*長]",
+  "pua": "U+F0AB1",
+  "uni_char": "𫪛",
+  "unicode": "2BA9B"
+ },
+ "CB02741": {
+  "composition": "[口*第]",
+  "pua": "U+F0AB5",
+  "uni_char": "𭊗",
+  "unicode": "2D297"
+ },
+ "CB02746": {
+  "composition": "[口*寫]",
+  "pua": "U+F0ABA",
+  "uni_char": "𡃂",
+  "unicode": "210C2"
+ },
+ "CB02747": {
+  "composition": "[口*樓]",
+  "pua": "U+F0ABB",
+  "uni_char": "𭋶",
+  "unicode": "2D2F6"
+ },
+ "CB02750": {
+  "composition": "[口*仚]",
+  "pua": "U+F0ABE",
+  "uni_char": "𭇔",
+  "unicode": "2D1D4"
+ },
+ "CB02766": {
+  "composition": "[王*垔]",
+  "norm_uni_char": "𤧕",
+  "norm_unicode": "249D5",
+  "pua": "U+F0ACE"
+ },
+ "CB02774": {
+  "composition": "[穴/(怡-台+未)]",
+  "moe_variant_id": "a01041-018",
+  "norm_big5_char": "寐",
+  "pua": "U+F0AD6",
+  "uni_char": "𮄆",
+  "unicode": "2E106"
+ },
+ "CB02797": {
+  "composition": "[朗-月+斤]",
+  "moe_variant_id": "c04734-002",
+  "norm_big5_char": "剆",
+  "pua": "U+F0AED"
+ },
+ "CB02812": {
+  "composition": "[賒-示+未]",
+  "pua": "U+F0AFC"
+ },
+ "CB02826": {
+  "composition": "[口*剎]",
+  "pua": "U+F0B0A",
+  "uni_char": "𭈗",
+  "unicode": "2D217"
+ },
+ "CB02840": {
+  "composition": "[日*弟]",
+  "pua": "U+F0B18",
+  "uni_char": "𬀹",
+  "unicode": "2C039"
+ },
+ "CB02885": {
+  "composition": "[烈-列+(〡*(頤-頁+已))]",
+  "moe_variant_id": "a02432-025",
+  "norm_big5_char": "熙",
+  "pua": "U+F0B45"
+ },
+ "CB02975": {
+  "composition": "[口*姪]",
+  "pua": "U+F0B9F",
+  "uni_char": "𭉐",
+  "unicode": "2D250"
+ },
+ "CB02995": {
+  "composition": "[竺-二+戊]",
+  "moe_variant_id": "a03451-018",
+  "norm_big5_char": "茂",
+  "pua": "U+F0BB3",
+  "uni_char": "𫁸",
+  "unicode": "2B078"
+ },
+ "CB03255": {
+  "composition": "[亦/火]",
+  "pua": "U+F0CB7",
+  "uni_char": "𭴢",
+  "unicode": "2DD22"
+ },
+ "CB03886": {
+  "composition": "[打-丁+袲]",
+  "moe_variant_id": "c04294-002",
+  "pua": "U+F0F2E",
+  "uni_char": "𭢟",
+  "unicode": "2D89F"
+ },
+ "CB04210": {
+  "composition": "[拚-ㄙ+云]",
+  "pua": "U+F1072"
+ },
+ "CB04458": {
+  "composition": "[阜*責]",
+  "pua": "U+F116A",
+  "uni_char": "𮥜",
+  "unicode": "2E95C"
+ },
+ "CB04464": {
+  "composition": "[爾*皮]",
+  "pua": "U+F1170",
+  "uni_char": "𭽹",
+  "unicode": "2DF79"
+ },
+ "CB04467": {
+  "composition": "[惏-木]",
+  "moe_variant_id": "a01323-002",
+  "norm_big5_char": "怵",
+  "pua": "U+F1173",
+  "uni_char": "𪫟",
+  "unicode": "2AADF"
+ },
+ "CB04484": {
+  "composition": "[麩-夫+弋]",
+  "moe_variant_id": "c17912",
+  "norm_uni_char": "䴬",
+  "norm_unicode": "4D2C",
+  "pua": "U+F1184"
+ },
+ "CB04487": {
+  "composition": "[(卯/亞)*斤]",
+  "norm_big5_char": "斲",
+  "norm_uni_char": "斵",
+  "norm_unicode": "65B5",
+  "pua": "U+F1187"
+ },
+ "CB04495": {
+  "composition": "[鴰-口+(幻-ㄠ)]",
+  "pua": "U+F118F",
+  "uni_char": "𮬧",
+  "unicode": "2EB27"
+ },
+ "CB04598": {
+  "composition": "[(而/而)*(少/((色-巴)+兄))]",
+  "pua": "U+F11F6",
+  "uni_char": "𮋢",
+  "unicode": "2E2E2"
+ },
+ "CB04622": {
+  "composition": "[邱-丘+(厂@墨)]",
+  "norm_big5_char": "廛",
+  "norm_uni_char": "𫑮",
+  "norm_unicode": "2B46E",
+  "pua": "U+F120E"
+ },
+ "CB04635": {
+  "composition": "[邱-丘+(序-予+墨)]",
+  "norm_big5_char": "廛",
+  "pua": "U+F121B",
+  "uni_char": "𮠔",
+  "unicode": "2E814"
+ },
+ "CB04636": {
+  "composition": "[王*(虍-七+(一/八/八/目))]",
+  "moe_variant_id": "b02676-006",
+  "norm_big5_char": "璿",
+  "pua": "U+F121C"
+ },
+ "CB04940": {
+  "composition": "[車*閏]",
+  "pua": "U+F134C",
+  "uni_char": "𮝧",
+  "unicode": "2E767"
+ },
+ "CB04961": {
+  "composition": "[囗@(夕/方)]",
+  "pua": "U+F1361",
+  "uni_char": "𭍣",
+  "unicode": "2D363"
+ },
+ "CB04962": {
+  "composition": "[(止/脊)*殳]",
+  "pua": "U+F1362",
+  "uni_char": "𭮿",
+  "unicode": "2DBBF"
+ },
+ "CB04965": {
+  "composition": "[(美-(王/大)+弔)*令]",
+  "pua": "U+F1365"
+ },
+ "CB05096": {
+  "composition": "[怡-台+居]",
+  "pua": "U+F13E8",
+  "uni_char": "𭝟",
+  "unicode": "2D75F"
+ },
+ "CB05145": {
+  "composition": "[堅-臣+(虍-七+(一/谷))]",
+  "moe_variant_id": "a00823-055",
+  "norm_big5_char": "壑",
+  "pua": "U+F1419"
+ },
+ "CB05159": {
+  "composition": "[土*此]",
+  "pua": "U+F1427",
+  "uni_char": "𭎔",
+  "unicode": "2D394"
+ },
+ "CB05194": {
+  "composition": "[示*異]",
+  "moe_variant_id": "a02879-009",
+  "norm_big5_char": "祀",
+  "norm_uni_char": "禩",
+  "norm_unicode": "79A9",
+  "pua": "U+F144A"
+ },
+ "CB05216": {
+  "composition": "[革*怠]",
+  "pua": "U+F1460",
+  "uni_char": "𮧢",
+  "unicode": "2E9E2"
+ },
+ "CB05225": {
+  "composition": "[將/女]",
+  "pua": "U+F1469",
+  "uni_char": "𭒝",
+  "unicode": "2D49D"
+ },
+ "CB05230": {
+  "composition": "[賈*毛]",
+  "pua": "U+F146E",
+  "uni_char": "𭯦",
+  "unicode": "2DBE6"
+ },
+ "CB05292": {
+  "composition": "[勝-力+ㄆ]",
+  "pua": "U+F14AC",
+  "uni_char": "𭩃",
+  "unicode": "2DA43"
+ },
+ "CB05295": {
+  "composition": "[塌-羽+于]",
+  "pua": "U+F14AF"
+ },
+ "CB05296": {
+  "composition": "[罩-卓+耳]",
+  "pua": "U+F14B0"
+ },
+ "CB05320": {
+  "composition": "[(ㄇ@︿)/古]",
+  "norm_big5_char": "罟",
+  "norm_uni_char": "𮊁",
+  "norm_unicode": "2E281",
+  "pua": "U+F14C8"
+ },
+ "CB05331": {
+  "composition": "[阿-可+(環-王)]",
+  "pua": "U+F14D3",
+  "uni_char": "𮥥",
+  "unicode": "2E965"
+ },
+ "CB05335": {
+  "composition": "[檐-(色-巴)+├]",
+  "pua": "U+F14D7",
+  "uni_char": "𭬍",
+  "unicode": "2DB0D"
+ },
+ "CB05336": {
+  "composition": "[揙-戶+(今-一)]",
+  "pua": "U+F14D8"
+ },
+ "CB05342": {
+  "composition": "[禾*(〦/(坐-土+十))]",
+  "moe_variant_id": "c09103-004",
+  "norm_uni_char": "稡",
+  "norm_unicode": "7A21",
+  "pua": "U+F14DE"
+ },
+ "CB05343": {
+  "composition": "[竺-二+((ㄇ@人)/戌)]",
+  "moe_variant_id": "a03033-006",
+  "norm_big5_char": "篾",
+  "norm_uni_char": "𥯣",
+  "norm_unicode": "25BE3",
+  "pua": "U+F14DF"
+ },
+ "CB05345": {
+  "composition": "[羊*(自/(犀-尸-牛)/十)]",
+  "pua": "U+F14E1",
+  "uni_char": "𮊳",
+  "unicode": "2E2B3"
+ },
+ "CB05411": {
+  "composition": "[怡-台+兩]",
+  "pua": "U+F1523",
+  "uni_char": "𭝏",
+  "unicode": "2D74F"
+ },
+ "CB05414": {
+  "composition": "[泳-永+柴]",
+  "pua": "U+F1526",
+  "uni_char": "𭱨",
+  "unicode": "2DC68"
+ },
+ "CB05415": {
+  "composition": "[泳-永+豹]",
+  "pua": "U+F1527",
+  "uni_char": "𭱯",
+  "unicode": "2DC6F"
+ },
+ "CB06200": {
+  "composition": "[革*(卄/(ㄇ@儿)/戍)]",
+  "pua": "U+F1838"
+ },
+ "CB06224": {
+  "composition": "[葶-丁+呆]",
+  "norm_uni_char": "藁",
+  "norm_unicode": "85C1",
+  "pua": "U+F1850"
+ },
+ "CB07568": {
+  "composition": "[嘌-示+土]",
+  "moe_variant_id": "a00573-005,c01280",
+  "norm_uni_char": "㖶",
+  "norm_unicode": "35B6",
+  "pua": "U+F1D90"
+ },
+ "CB07820": {
+  "composition": "[(ㄇ@(企-止))/齊]",
+  "pua": "U+F1E8C",
+  "uni_char": "𮊞",
+  "unicode": "2E29E"
+ },
+ "CB11790": {
+  "composition": "[巳/廾]",
+  "moe_variant_id": "b00999-002",
+  "norm_big5_char": "异",
+  "pua": "U+F2E0E"
+ },
+ "CB13377": {
+  "composition": "[泳-永+羡]",
+  "moe_variant_id": "c06463-001",
+  "norm_uni_char": "㵪",
+  "norm_unicode": "3D6A",
+  "pua": "U+F3441"
+ },
+ "CB13383": {
+  "composition": "[黍-禾+唎]",
+  "norm_uni_char": "𭊵",
+  "norm_unicode": "2D2B5",
+  "pua": "U+F3447"
+ },
+ "CB14694": {
+  "composition": "[胎-ㄙ+口]",
+  "moe_variant_id": "c10933-001",
+  "norm_uni_char": "𦛗",
+  "norm_unicode": "266D7",
+  "pua": "U+F3966"
+ },
+ "CB16654": {
+  "composition": "[譧-兼+氏]",
+  "pua": "U+F410E"
+ },
+ "CB25553": {
+  "composition": "[金*卓*戈]",
+  "pua": "U+F63D1",
+  "uni_char": "𮣃",
+  "unicode": "2E8C3"
+ },
+ "CB30159": {
+  "composition": "[月*甄]",
+  "pua": "U+F75CF",
+  "uni_char": "𮍃",
+  "unicode": "2E343"
+ }
+}

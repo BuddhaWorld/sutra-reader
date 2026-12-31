@@ -1,0 +1,61 @@
+<section class="frame bookshelf" id="library" aria-label="读经书库">
+  <svg class="bw-art" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="bw-sun" viewBox="0 0 80 110">
+      <g fill="none" stroke="currentColor" stroke-width=".78" opacity=".8">
+        <circle cx="27" cy="69" r="9"/><circle cx="27" cy="69" r="11" stroke-dasharray="1 2"/>
+        <path d="M0 89q9-2 14-8l5 2 9-6 8 6 5-2 5 4 9-5 2 3 13-9 12 5M0 92l14-6 5 1 10-6 5 7 4-2 5 6 12-5 4 1 10-9 12 5M9 100q9-5 23-5t23-5l8-4 5 1 11-7M15 105q6-6 22-7t21-4l10-4 10 2M26 107c15-7 30-3 40-10l14-2M0 67h22q-6 0-4-3t5-1q-1-5 7-6t7 5q7-4 8 3h6M0 71h17m2-2h19m-6 4h15"/>
+      </g>
+    </symbol>
+    <symbol id="bw-flower" viewBox="0 0 80 110">
+      <g fill="none" stroke="currentColor" stroke-width=".85">
+       <path d="M38 89C26 78 38 65 38 65s12 13 0 24M38 89Q22 89 23 70Q36 74 38 89Q40 74 53 70Q54 89 38 89M38 89Q22 95 16 79l8 1m14 9q16 6 22-10l-8 1M15 95h45m-38 3h31m-25 3h8m4 0h8M22 63l4 4m13-15v7m16 4-4 4"/>
+       <circle cx="38" cy="77" r="24" stroke-dasharray="1 2.5"/><path d="M4 86h10m47 0h16M9 91h10m38 0h12"/>
+      </g>
+    </symbol>
+    <symbol id="bw-tower" viewBox="0 0 80 110">
+      <g fill="none" stroke="currentColor" stroke-width=".8">
+       <circle cx="37" cy="77" r="22"/><circle cx="37" cy="77" r="25" stroke-dasharray=".8 2"/>
+       <path d="M37 56v10m-3-6h6m-6 3h6m-14 9q9-3 11-7 2 4 11 7zm4 0v5m14-5v5m-21 2q7-1 9-4h10q2 3 9 4zm5 1v5m18-5v5m-26 2q7 0 10-4h14q3 4 10 4Zm6 1v6h22v-6m-14 6v-3a3 3 0 0 1 6 0v3m-22 3h38M4 81h11m45 0h18M7 74h10m41 0h20"/>
+      </g>
+    </symbol>
+    <symbol id="bw-heart" viewBox="0 0 24 24"><path d="M20.4 5.6c-2.2-2.3-6-1.9-8.4.9-2.4-2.8-6.2-3.2-8.4-.9-2.2 2.3-2 5.9.4 8.4l8 7 8-7c2.4-2.5 2.6-6.1.4-8.4Z"/></symbol>
+    <symbol id="bw-clock" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 2-5.7L3 9m0-5v5h5m4-2v5l3.5 2"/></symbol>
+    <symbol id="bw-icon-grid" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></symbol>
+  </svg>
+  <div class="bw-heading">
+    <div class="bw-label">[[lotus]]<h2>读经</h2><span class="bw-stat">共 @COUNT@ 项</span></div>
+    <div class="bw-tools">
+      <label class="bw-search">[[search]]<input type="search" id="bw-q" placeholder="搜经名、品名、译者或拼音" aria-label="搜索书库" autocomplete="off" maxlength="60"><kbd>/</kbd></label>
+      <label class="bw-sort"><select id="bw-category" aria-label="按部类筛选"><option value="">全部部类</option>@CATEGORIES@</select>[[right]]</label>
+    </div>
+  </div>
+  <div class="bw-filter" role="group" aria-label="常用筛选">
+    <button data-filter="all" aria-pressed="true">全部</button>
+    <button data-filter="usual">常诵</button>
+    <button data-filter="pure">净土系列</button>
+    <button data-filter="five">五经一论</button>
+    <button data-filter="versions">无量寿经五译</button>
+    <button data-filter="repent">忏法</button>
+    <button data-filter="lengyan">楞严</button>
+    <button data-filter="fahua">法华</button>
+    <button data-filter="huayan">华严</button>
+    <button data-filter="dizang">地藏三经</button>
+    <button data-filter="short">短篇</button>
+    <button data-filter="white">逐段白话</button>
+  </div>
+  <div class="bw-line">
+    <div class="bw-mine">
+      <button data-filter="favorites" aria-label="我的收藏"><svg><use href="#bw-heart"/></svg>收藏<span id="bw-saved"></span></button>
+      <button data-filter="recent"><svg><use href="#bw-clock"/></svg>最近阅读</button>
+    </div>
+    <div class="bw-count" role="status" id="bw-count"></div>
+    <div class="bw-view"><button data-view="tiles" aria-label="卡片视图" title="卡片视图" aria-pressed="true"><svg><use href="#bw-icon-grid"/></svg></button><button data-view="rows" aria-label="列表视图" title="列表视图">[[list]]</button></div>
+  </div>
+  <div id="bw-description" hidden></div>
+  <div id="bw-grid" class="bw-grid"></div>
+  <div class="bw-empty" hidden><p></p><button id="bw-reset">查看全部经目</button></div>
+  <button class="bw-more">再看一页 [[right]]</button>
+  <div class="bw-fine"><span>简体注音 · 可离线阅读</span><span>依 <a target="_blank" rel="noopener" href="https://cbeta.org/copyright">CBETA</a> 大正藏整理 · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans" rel="noopener" target="_blank">非商业使用，同方式分享</a></span></div>
+  <noscript>请启用 JavaScript 以筛选佛典与阅读。</noscript>
+  <script id="bw-books" type="application/json">@BOOKS@</script>
+</section>

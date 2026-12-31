@@ -53,11 +53,11 @@ const topMargin=()=>zen?20:$('#top').offsetHeight+18;
 function current(){
   const y=topMargin()+Math.min(90,innerHeight*.13);
   // An expanded translation belongs to the paragraph immediately before it.
-  return ps.find(p=>(prefs.translate?p.nextElementSibling:p).getBoundingClientRect().bottom>y)||ps.at(-1);
+  return ps.find(p=>(prefs.translate&&p.nextElementSibling?.classList.contains("gloss")?p.nextElementSibling:p).getBoundingClientRect().bottom>y)||ps.at(-1);
 }
 function position(){
   const p=current(),r=p.getBoundingClientRect(),limit=root.scrollHeight-innerHeight;
-  return {chapter,id:p.id,hash:location.hash,ratio:(topMargin()-r.top)/r.height,start:scrollY<16,bottom:limit>0&&scrollY>=limit-2};
+  return {chapter,updated:Date.now(),label:p.dataset.label,id:p.id,hash:location.hash,ratio:(topMargin()-r.top)/r.height,start:scrollY<16,bottom:limit>0&&scrollY>=limit-2};
 }
 function restore(pos){
   if(!pos||pos.start||!valid(pos.id))return scrollTo(0,0);
@@ -98,6 +98,7 @@ function refresh(){
       sections.findLast(id=>valid(id).getBoundingClientRect().top<=topMargin()+5)||sections[0];
     if(pop.hidden)highlightSection(target);
   }
+  if(window.updatePart){const target=window.updatePart(chapter,topMargin()+8);if(target)reveal()}
   clearTimeout(saveTimer);
   saveTimer=setTimeout(()=>write('position',position()),150);
 }
@@ -119,7 +120,7 @@ function contents(){
   else keepPlace(()=>{body.classList.toggle('fold');drawer(false);reveal()});
 }
 function reveal(){
-  const rail=$('.toc'),target=links[chapter-1]||$('.grades [aria-current]')||$('.toc [aria-current]')||points[0];
+  const rail=$('.toc'),target=$('.toc [data-jump][aria-current]')||links[chapter-1]||$('.grades [aria-current]')||$('.toc [aria-current]')||points[0];
   if(!target||!rail.clientHeight)return;
   if(target.offsetTop<rail.scrollTop||target.offsetTop+target.offsetHeight>rail.scrollTop+rail.clientHeight)
     rail.scrollTop=target.offsetTop-rail.clientHeight*.48;
@@ -136,6 +137,7 @@ function goto(num,anchor=null,push=true){
   chapters.forEach((el,i)=>{el.hidden=i!==chapter-1;links[i]?.removeAttribute('aria-current')});
   links[chapter-1]?.setAttribute('aria-current','page');
   const active=chapters[chapter-1];
+  window.renderScripture?.(chapter);
   ps=$$('.passages p',active);
   document.title=chapters.length>1?active.dataset.name+' · '+root.dataset.title:root.dataset.title+' · 简体注音本';
   reveal();
@@ -145,8 +147,12 @@ function goto(num,anchor=null,push=true){
   }
   clearTimeout(arrival);$('.arrived')?.classList.remove('arrived');
   if(typeof anchor==='string'&&valid(anchor)){
-    restore({id:anchor});
     const p=valid(anchor);
+    let heading=p.previousElementSibling;
+    if(heading?.classList.contains('guide'))heading=heading.previousElementSibling;
+    if(heading?.tagName==='H2'){
+      scrollTo(0,scrollY+heading.getBoundingClientRect().top-topMargin());
+    }else restore({id:anchor});
     p.classList.add('arrived');arrival=setTimeout(()=>p.classList.remove('arrived'),2300);
   }
   else restore(anchor);
@@ -275,6 +281,7 @@ function displayTranslation(rows,range){
   }
   selected.forEach(p=>p.classList.remove('reading'));
   selected=rows;meaning.replaceChildren();
+  if(window.readingNote)$('#translation strong').textContent=rows.every(p=>p.nextElementSibling?.querySelector('b')?.textContent==='白话')?'白话意译':'随文释义';
   if(points.length){
     const first=Number(rows[0].id.split('-')[1]);
     highlightSection(sections.findLast(id=>Number(id.split('-')[1])<=first));
@@ -283,7 +290,8 @@ function displayTranslation(rows,range){
   for(const p of rows){
     p.classList.add('reading');
     const item=document.createElement('p');
-    item.textContent=p.nextElementSibling.lastChild.textContent;
+    item.textContent=window.readingNote?window.readingNote(p):p.nextElementSibling.lastChild.textContent;
+    if(meaning.lastElementChild?.textContent===item.textContent)continue;
     meaning.append(item);
   }
   pop.hidden=false;meaning.scrollTop=0;placePopup();
@@ -348,6 +356,7 @@ document.addEventListener('click',event=>{
   if(!b)return;
   const data=b.dataset;
   if(data.action)actions[data.action]();
+  if(data.jump){event.preventDefault();goto(data.jump.slice(1).split('-')[0],data.jump)}
   if(data.point){event.preventDefault();goto(1,data.point)}
   if(data.chapter){event.preventDefault();goto(data.chapter)}
   if(data.step)goto(data.step==='start'?1:chapter+(data.step==='next'?1:-1));

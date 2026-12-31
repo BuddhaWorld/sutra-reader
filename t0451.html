@@ -1,0 +1,952 @@
+<!doctype html>
+<html lang="zh-Hans" data-book="0451" data-title="药师琉璃光七佛本愿功德经">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>药师琉璃光七佛本愿功德经 · 简体注音本</title>
+<meta name="description" content="《药师琉璃光七佛本愿功德经》二卷，简体中文逐字注音与随文词释。可离线阅读、查找经句、记住读到的位置。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23795228'/%3E%3Cpath d='M16 25Q7 16 16 6Q25 16 16 25M16 25Q4 24 4 13Q15 15 16 25M16 25Q28 24 28 13Q17 15 16 25' stroke='%23ffe3ad' fill='none' stroke-width='1.5'/%3E%3C/svg%3E">
+<script type="application/xml" id="cbeta-header">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title level="s">Taishō Tripiṭaka</title>
+      <title level="s" xml:lang="zh-Hant">大正新脩大藏經</title>
+      <title level="m" xml:lang="zh-Hant">藥師琉璃光七佛本願功德經</title>
+      <title>Taishō Tripiṭaka, Electronic version, No. 451 藥師琉璃光七佛本願功德經</title>
+      <title xml:lang="zh-Hant">大正新脩大藏經數位版, No. 451 藥師琉璃光七佛本願功德經</title>
+      <author>唐 義淨譯</author>
+      <respStmt>
+        <resp>Electronic Version by</resp>
+        <name>CBETA</name>
+      </respStmt>
+    </titleStmt>
+    <editionStmt>
+      <edition>XML TEI P5a</edition>
+    </editionStmt>
+    <extent>2卷</extent>
+    <publicationStmt>
+      <idno type="CBETA">
+        <idno type="canon">T</idno>.<idno type="vol">14</idno>.<idno type="no">451</idno>
+      </idno>
+      <distributor>
+        <name>財團法人佛教電子佛典基金會 (CBETA)</name>
+        <address>
+          <addrLine><email>service@cbeta.org</email></addrLine>
+        </address>
+      </distributor>
+      <availability>
+        <p>Available for non-commercial use when distributed with this header intact.</p>
+      </availability>
+    </publicationStmt>
+    <sourceDesc>
+      <bibl>大正新脩大藏經</bibl>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <projectDesc>
+      <p xml:lang="en" cb:type="ly">Text as provided by Mr. Hsiao Chen-Kuo, Tripitaka Koreana as provided by Mr. Christian Wittern, Text as inputted by Mr. Chen Jian-Ming, Text as inputted by Mr. Anonymous, Text as provided by Anonymous from USA, Punctuated text as provided by Xian</p>
+      <p xml:lang="zh-Hant" cb:type="ly">蕭鎮國大德提供，維習安大德提供之高麗藏 CD 經文，陳建銘大德輸入，無名氏大德輸入，北美某大德提供，Xian 大德提供新式標點</p>
+    </projectDesc>
+    <editorialDecl>
+      <punctuation resp="CBETA"><p>新式標點</p></punctuation>
+    </editorialDecl>
+    <tagsDecl>
+      <namespace name="http://www.tei-c.org/ns/1.0">
+        <tagUsage gi="rdg">
+          <listWit>
+            <witness xml:id="wit.orig">【大】</witness>
+            <witness xml:id="wit.cbeta">【CB】</witness>
+          </listWit>
+        </tagUsage>
+      </namespace>
+    </tagsDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident="en">English</language>
+      <language ident="zh-Hant">Chinese (Traditional)</language>
+    </langUsage>
+  </profileDesc>
+  <revisionDesc>
+    <change when="2013-05-20">
+      <name>CW</name><name>Ray Chou 周邦信</name>P4 to P5 conversion by p4top5a.py, intended for publication
+    </change>
+    <change when="1999-10-12T08:42:50">
+      CW (ed.) Created initial TEI XML version with BASICX.BAT (99/10/12)
+    </change>
+  </revisionDesc>
+</teiHeader>
+</script>
+<style>:root{
+  --paper:#faf6eb;--rail:#f4efe2;--panel:#fffbf3;--ink:#352e22;--tone:#785736;--muted:#756b58;
+  --accent:#8a5723;--line:#dfd7c4;--select:#eadebf;--bar:#faf6ebf5;--hit:#f8dc8b;--shadow:0 8px 40px rgba(60,47,18,.09);
+  --song:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif;
+  --hei:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  --kai:Kaiti,"Kaiti SC",STKaiti,"KaiTi_GB2312","FangSong",var(--song);
+  --text:var(--song);--size:26px;--pace:2.52;--plain:2.04;--head:70px;--side:clamp(238px,20vw,302px);color-scheme:light;
+}
+:root[data-theme=green]{--paper:#e8efe6;--bar:#e8efe6f7;--rail:#dfe9dd;--panel:#f2f7ef;--ink:#24392d;--tone:#42634f;--accent:#346144;--muted:#536859;--line:#c1d1c2;--select:#cbdfca;--hit:#ffdf90}
+:root[data-theme=dark]{--paper:#191e22;--bar:#191e22f7;--rail:#151a1d;--panel:#23292c;--ink:#e0dcd0;--tone:#c3aa87;--accent:#e7c389;--muted:#aba99f;--line:#394044;--select:#393a32;--hit:#5d4925;--shadow:0 12px 28px #05050830;color-scheme:dark}
+:root[data-gap=tight]{--pace:2.16;--plain:1.7}
+:root[data-gap=open]{--pace:2.94;--plain:2.48}
+:root[data-font=hei]{--text:var(--hei)}
+:root[data-font=kai]{--text:var(--kai)}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:var(--paper);overflow-anchor:none}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 var(--hei);min-height:100vh}
+button,input,select{font:inherit;color:inherit;accent-color:var(--accent)}
+a{color:var(--accent);text-underline-offset:.25em}
+a,button,input{-webkit-tap-highlight-color:transparent}
+button{font-size:15px;cursor:pointer;padding:0 12px;display:inline-flex;align-items:center;justify-content:center;gap:8px;background:none;border:0;border-radius:8px;min-height:40px;white-space:nowrap}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+h1:focus,main:focus{outline:none}
+button:disabled{cursor:default;opacity:.45}
+[hidden]{display:none!important}
+.skip{position:fixed;top:-20rem;left:1rem;background:var(--panel);z-index:40;padding:1em}
+.skip:focus{top:1rem}
+.icon{height:21px;width:21px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.65;flex-shrink:0;vertical-align:middle}
+#top,.brand,nav,.tabtop,.panel-top,.row,.scale,.switch,.bookplate,.searchbox,footer{display:flex;align-items:center}
+#top{height:var(--head);background:var(--bar);border-bottom:1px solid var(--line);padding:0 clamp(16px,3.1vw,58px);justify-content:space-between;position:sticky;top:0;z-index:10;backdrop-filter:blur(12px)}
+.brand{gap:12px}
+.brandline,.divider{height:21px;width:1px;background:var(--line);margin-inline:6px}
+#toggle,.night,.focus,.x{min-width:40px;padding:0 8px}
+#title{color:var(--ink);font:600 21px/1 var(--song);letter-spacing:.07em;gap:10px;padding:0 4px}
+#title .icon{width:32px;height:32px;color:var(--accent);stroke-width:1.15}
+nav{gap:4px}
+nav>button{color:var(--muted)}
+nav button[aria-pressed=true],.row [aria-pressed=true]{color:var(--accent);background:var(--select)}
+nav b{font:500 18px/1 var(--song);border:1.3px solid currentColor;border-radius:5px;padding:1px;font-size:15px}
+.night[aria-pressed=false] svg+svg,.night[aria-pressed=true] svg:first-child{display:none}
+#progress{position:absolute;bottom:-1px;left:0;width:0;height:2px;background:var(--accent);pointer-events:none}
+#contents{position:fixed;z-index:7;top:var(--head);left:0;bottom:0;width:var(--side);background:var(--rail);display:flex;flex-direction:column;gap:4px;padding:clamp(16px,3vh,38px) 20px 15px;border-right:1px solid var(--line);overflow:auto;scrollbar-width:thin;overscroll-behavior:contain}
+.tabtop{padding:0 12px 6px;gap:14px}
+.tabtop span,.note{font-size:13px;color:var(--muted)}
+.tabtop .x{margin-left:auto;display:none}
+h2{font:600 22px/1.6 var(--song);margin:0;letter-spacing:.07em}
+.group{display:flex;gap:15px;align-items:center;font-size:13px;color:var(--tone);margin:clamp(8px,1.6vh,22px) 13px 7px;letter-spacing:.13em}
+.group:after{content:'';height:1px;background:var(--line);flex:1}
+.toc a,.edition{display:flex;align-items:center;padding:2px 13px;gap:13px;min-height:clamp(37px,5.1vh,49px);border-radius:7px;text-decoration:none;font-size:15px;color:var(--ink)}
+.toc a span{font:14px/1 Georgia,serif;font-variant-numeric:tabular-nums;color:var(--muted);width:1.4em}
+.toc [aria-current]{background:var(--select);color:var(--accent);font-weight:600}
+.toc [aria-current] span{color:var(--accent)}
+.edition{border-top:1px solid var(--line);border-radius:0;justify-content:flex-start;color:var(--muted);font-size:14px;margin-top:auto;padding:18px 10px 5px}
+.edition svg{width:17px}
+main{margin-left:var(--side);padding:0 clamp(60px,3.2vw,76px) 10vh;position:relative}
+.chapter{width:100%}
+@media(min-width:761px){
+  .passages p{text-align:justify;text-align-last:start;text-justify:inter-character}
+}
+.chapter-head{text-align:center;padding:clamp(44px,7.3vh,86px) 0 20px}
+.vol{font:500 16px/1.6 var(--song);color:var(--accent);letter-spacing:.21em}
+h1{font:600 clamp(29px,2.64vw,42px)/1.4 var(--song);margin:25px 0 17px;text-wrap:balance}
+h1 ruby{padding:0 .045em;min-width:1.33em;vertical-align:middle}
+h1 rt{font-size:.395em}
+.author{color:var(--muted);font:15px/1.65 var(--song);letter-spacing:.15em}
+.ornament{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:28px;color:var(--accent);opacity:.8}
+.ornament:before,.ornament:after{content:'';width:96px;height:1px;background:linear-gradient(90deg,transparent,currentColor);opacity:.52}
+.ornament:after{transform:rotate(180deg)}
+.ornament .icon{width:27px;height:27px;stroke-width:1.15}
+.passages{font:400 var(--size)/var(--pace) var(--text);overflow-wrap:anywhere;text-align:start;line-break:strict}
+.passages p{margin:0 0 .7em;text-indent:0;position:relative;scroll-margin-top:calc(var(--head) + 14px)}
+ruby{display:inline-flex;flex-direction:column-reverse;vertical-align:1.08em;justify-content:center;align-items:center;text-align:center;line-height:1.2;min-width:1.54em;padding:0 .108em;letter-spacing:normal}
+rt{display:block;color:var(--tone);font:400 max(.53em,12px)/1.22 -apple-system,"Helvetica Neue","Arial","PingFang SC",sans-serif;white-space:nowrap;letter-spacing:0;margin-bottom:.22em;user-select:none;-webkit-user-select:none}
+.unit{white-space:nowrap}
+.plain rt{display:none}
+.plain ruby{display:inline;min-width:0;padding:0;letter-spacing:.07em;line-height:inherit;vertical-align:baseline}
+.plain .passages{line-height:var(--plain)}
+.plain h1{letter-spacing:.12em}
+.plain h1 ruby{letter-spacing:.12em}
+.plain .passages p:not(:first-child){text-indent:2em}
+ruby.hit{border-radius:.17em;background:var(--hit)}
+p.marked:before{content:"";position:absolute;left:-19px;top:.36em;width:10px;height:18px;background:var(--accent);clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%)}
+footer{padding:28px 0 12px;border-top:1px solid var(--line);margin-top:54px;justify-content:space-between;color:var(--accent)}
+footer .middle{color:var(--muted);font-size:14px}
+footer>span{width:70px}
+.float{position:fixed;bottom:max(28px,env(safe-area-inset-bottom));right:clamp(8px,calc(3.2vw - 52px),20px);display:grid;gap:10px}
+.float button{border:1px solid var(--line);background:var(--bar);color:var(--tone);border-radius:50%;padding:0;width:44px;height:44px;box-shadow:0 3px 15px #20180c08}
+.float button.active{color:var(--panel);background:var(--accent)}
+body.fold main,body.zen main{margin-left:0}
+body.fold #contents,body.zen #contents,body.zen #top,body.zen #pin,body.zen #toTop{display:none}
+body.zen #return{opacity:.72}
+.scrim{position:fixed;inset:0;z-index:15;background:#15151077;border-radius:0}
+dialog{background:var(--panel);color:var(--ink);padding:0;width:min(430px,calc(100% - 32px));max-height:min(760px,90dvh);border:1px solid var(--line);border-radius:19px;box-shadow:var(--shadow);overscroll-behavior:contain}
+dialog::backdrop{background:rgba(22,21,15,.36);backdrop-filter:blur(2px)}
+html:has(dialog[open]),html:has(.scrim:not([hidden])){overflow:hidden}
+.panel-top{justify-content:space-between;top:0;z-index:1;position:sticky;background:var(--panel);padding:18px 18px 12px 26px}
+#panelBody{padding:0 26px 26px}
+fieldset{margin:0 0 20px;min-width:0;padding:0;border:0}
+legend{margin-bottom:10px;padding:0;color:var(--muted);font-size:14px}
+.row,.scale{gap:8px}
+.row button,.scale button,.wide{border:1px solid var(--line);min-height:44px}
+.row button{flex:1;padding:0 7px;font-size:16px}
+.row [aria-pressed=true]{border-color:var(--accent)}
+.row i{width:16px;height:16px;border-radius:100%;border:1px solid #9996}
+i.paper{background:#faf6eb}i.green{background:#d1e1cd}i.dark{background:#191e22}
+button[data-font=song]{font-family:var(--song)}
+button[data-font=kai]{font-family:var(--kai);font-size:19px}
+.scale input{flex:1;min-width:0;cursor:pointer}
+.scale button{width:44px;font-family:var(--song)}
+.scale button:last-child{font-size:23px}
+output{color:var(--accent);margin-left:10px}
+.switch{justify-content:space-between;margin-block:13px;cursor:pointer}
+.switch input{width:20px;height:20px}
+.wide{width:100%;color:var(--accent);margin-top:6px}
+.bookplate{color:var(--tone);gap:16px;padding:19px;background:var(--rail);border-radius:10px;font-size:13px}
+.bookplate strong{display:block;font:600 20px/1.5 var(--song)}
+.bookplate svg{width:33px;height:33px}
+.about p{line-height:1.85;font-size:15px}
+.about .wide{margin-top:25px}
+.searchbox{padding:0 12px;gap:10px;background:var(--paper);border-radius:9px;border:1px solid var(--line);color:var(--muted)}
+.searchbox input{flex:1;min-width:0;border:0;background:none;height:48px;color:var(--ink);outline:none}
+.searchbox:focus-within{border-color:var(--accent)}
+.note{margin:14px 0 8px}
+.entry{display:flex;border-bottom:1px solid var(--line);gap:10px;align-items:center}
+.entry>button:first-child{display:block;width:100%;text-align:left;white-space:normal;font:17px/1.7 var(--song);padding:14px 5px}
+.entry small{display:block;color:var(--accent);font:13px/1.55 var(--hei);margin-bottom:4px}
+.entry mark{background:var(--hit);color:inherit}
+#message{position:fixed;bottom:max(72px,10vh);left:50%;transform:translateX(-50%);z-index:29;color:var(--panel);background:var(--ink);padding:12px 20px;border-radius:9px;font-size:14px;box-shadow:var(--shadow);width:max-content;max-width:85%;pointer-events:none}
+@media(hover:hover){
+  button:hover,.toc a:hover{background:var(--select);color:var(--accent)}
+  .float button:hover{border-color:var(--accent)}
+}
+@media(max-width:1050px){
+  #contents{display:none;top:0;z-index:20;width:min(308px,85vw);box-shadow:var(--shadow)}
+  body.drawer #contents{display:flex}
+  .tabtop .x{display:inline-flex}
+  main{margin:0}
+  #top{padding-inline:20px}
+}
+@media(max-width:760px){
+  :root{--head:60px;--size:23px}
+  #top{padding-inline:8px}
+  #title{font-size:17px;letter-spacing:.02em}
+  nav{gap:0}
+  nav>button,#toggle{padding:0;min-width:40px;height:44px}
+  nav>button span,.brandline,.divider,.focus,#title .icon{display:none}
+  .brand{gap:0}
+  main{padding-inline:clamp(19px,5.4vw,40px);padding-bottom:112px}
+  .chapter-head{padding:38px 0 15px}
+  .vol{font-size:14px;letter-spacing:.13em}
+  h1{font-size:clamp(18px,5.72vw,31px);margin:21px 0 14px}
+  h1 ruby{min-width:1.34em}
+  h1 rt{font-size:max(10px,.435em)}
+  .author{font-size:13px;letter-spacing:.055em}
+  .ornament{margin-top:20px}
+  .ornament:before,.ornament:after{width:68px}
+  .ornament .icon{width:23px;height:23px}
+  .passages p{margin-bottom:.65em}
+  .passages ruby{min-width:1.42em}
+  .passages rt{font-size:max(.51em,12px)}
+  .plain .passages ruby{min-width:0}
+  p.marked:before{left:-14px;width:7px;height:14px}
+  .float{right:14px;bottom:calc(10px + env(safe-area-inset-bottom));display:flex}
+  #pin{display:none}
+  .float button{width:39px;height:39px;min-height:39px;opacity:.88}
+  footer button{font-size:14px;padding:0 4px;gap:0}
+  footer .middle{font-size:12px}
+  footer svg{width:16px}
+}
+@media(max-width:420px){
+  nav .night{display:none}
+  .passages ruby{min-width:1.39em}
+  .passages rt{font-size:max(.53em,12px)}
+  .chapter-head{padding-top:32px}
+  #panelBody{padding:0 19px 22px}
+}
+@media(max-width:355px){
+  #title{font-size:15px}
+  nav>button,#toggle{min-width:36px}
+  #top{padding:0 3px}
+  .row button{font-size:14px;gap:4px}
+}
+@media print{
+  :root{--ink:black!important;--paper:white!important;--tone:#444!important;--size:15pt!important;--side:0}
+  #top,#contents,.float,footer,dialog,#message,.scrim,.skip{display:none!important}
+  .chapter[hidden]{display:block!important}
+  main{padding:0}
+  .chapter{break-before:page}
+  .chapter-head{break-after:avoid}
+  p{orphans:2;widows:2}
+}
+
+#offline{display:inline-block;margin:0 0 0 1em}#offline[hidden]{display:none}
+
+/* 经目与卷内定位 */
+.short-name{display:none}
+.tabtop{gap:9px;padding-inline:8px;flex-shrink:0}
+.tabtop .x{margin-left:0}
+.switchbook{color:var(--accent);min-height:34px;margin-left:auto;font-size:14px;gap:5px;padding:0 5px}
+.switchbook svg{width:17px}
+.toc .grades{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin:2px 0 10px}
+.grades a{font-size:13px;justify-content:center;padding:0;min-height:35px;color:var(--tone);white-space:nowrap}
+#library a{display:flex;gap:14px;padding:18px 12px;align-items:center;text-decoration:none;color:var(--ink);border-radius:11px;margin-top:5px}
+#library a:is(:hover,[aria-current]){background:var(--rail)}
+#library svg{color:var(--accent)}
+#library svg:first-child{width:28px;height:28px;stroke-width:1.25}
+#library svg:last-child{margin-left:auto;width:16px}
+#library strong{font:600 19px/1.6 var(--song)}
+#library small{display:block;font-size:13px;color:var(--muted)}
+/* 与原经独立排版，原文始终可选中 */
+.gloss{display:none}
+.parallel .gloss{display:block;line-height:1.92;font-family:var(--hei);font-size:clamp(16px,.78em,32px);padding:.75em 1em;background:var(--rail);margin:-.4em 0 1.45em;border-radius:0 9px 9px 0;border-left:2px solid var(--tone)}
+.gloss b{color:var(--accent);margin-right:.9em;font-size:.85em;font-weight:600}
+.passages ::selection{background:var(--select);color:var(--ink)}
+.passages p:is(.arrived,.reading){background:color-mix(in srgb,var(--select) 40%,transparent);box-shadow:0 0 0 .17em color-mix(in srgb,var(--select) 40%,transparent);border-radius:.15em}
+#translation{position:fixed;z-index:14;display:flex;flex-direction:column;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:15px;box-shadow:0 9px 38px #26190026;overflow:hidden}
+.pop-head{display:flex;gap:12px;align-items:center;margin:0 8px 0 21px;padding:4px 0;flex-shrink:0}
+.pop-head strong{color:var(--accent);font:600 17px/1.45 var(--song);white-space:nowrap}
+#where{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--muted)}
+.pop-head button{margin-left:auto;color:var(--muted)}
+#meaning{min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;font-size:clamp(17px,calc(var(--size)*.72),26px);line-height:1.88;padding:0 21px 17px}
+#meaning p{margin:0}
+#meaning p+p{padding-top:.85em;margin-top:.85em;border-top:1px solid var(--line)}
+#meaning:focus-visible{outline:1px solid var(--accent);outline-offset:-2px}
+@media(max-width:960px){
+  nav>button span{display:none}
+  nav>button{padding-inline:9px}
+}
+@media(max-width:760px){
+  nav>button{padding:0}
+  .pop-head{margin-left:17px}
+  #meaning{padding:0 17px 14px}
+  .parallel .gloss{padding:.65em .8em}
+}
+@media(max-width:455px){
+  nav .night{display:none}
+}
+@media(max-width:409px){
+  #title .full-name{display:none}
+  #title .short-name{display:inline}
+}
+@media(max-width:355px){
+  #library a{gap:8px;padding-inline:6px}
+  #library strong{font-size:17px}
+  .tabtop{padding-inline:0;gap:6px}
+}
+@media print{#translation{display:none!important}.passages p{box-shadow:none!important;background:none!important}}
+
+#continuation{white-space:nowrap;font-size:12px;color:var(--accent)}
+#translation:has(#continuation:not([hidden])) #meaning{mask-image:linear-gradient(black calc(100% - 18px), transparent)}
+@media(max-width:420px){.pop-head{gap:8px}.pop-head strong{font-size:16px}}
+#contents .toc{min-height:0;position:relative;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
+#contents .edition{flex-shrink:0}
+@media(max-height:350px){#contents .edition{display:none}}
+.brand,#title,#title span{min-width:0}
+#title span{overflow:hidden;text-overflow:ellipsis;line-height:1.32}
+nav,.brandline,#toggle{flex-shrink:0}
+.shelf-back{display:flex;align-items:center;gap:9px;text-decoration:none;border-top:1px solid var(--line);padding:16px 10px 6px;margin-top:auto;font-size:15px;flex-shrink:0}
+.shelf-back svg{width:18px}.shelf-back svg:last-child{margin-left:auto;width:15px}
+#contents .edition{margin-top:0;padding:4px 10px;border:none;font-size:13px}
+.toc a.part{min-height:36px;padding:6px 10px 6px 29px;font-size:14px;line-height:1.58;color:var(--muted);position:relative;overflow-wrap:anywhere}
+.toc a.part[aria-current]{background:transparent;color:var(--accent)}.toc a.part:hover{color:var(--accent)}
+.toc a.part[aria-current]:before{content:"";width:5px;height:5px;border-radius:100%;position:absolute;left:15px;top:15px;background:var(--accent)}
+.toc a.vol-link{font-weight:600;margin-top:4px;overflow-wrap:anywhere}
+.passages h2{font:600 clamp(19px,.95em,36px)/1.9 var(--text);margin:1.7em auto .9em;text-align:center;color:var(--accent);letter-spacing:.06em}
+.passages h2:first-child{margin-top:.25em}
+.passages h2 ruby{min-width:1.4em;vertical-align:middle}
+.passages .verse{white-space:pre-line;text-align:start;text-indent:0!important}
+.passages .gloss{white-space:pre-line}
+#meaning p{white-space:pre-line}
+.guide{display:none}
+.parallel .guide{display:block;background:var(--rail);padding:.85em 1.15em;border-radius:9px;font:400 clamp(16px,calc(var(--size) * .76),26px)/1.95 var(--hei);margin:0 auto 1.6em;text-align:start}
+.guide b{color:var(--accent);margin-right:1em;font-weight:500}
+@media(max-height:450px){#contents .shelf-back{padding-top:7px}}
+@media(max-width:760px){.tabtop{padding-inline:2px;gap:6px}.tabtop h2{font-size:20px}}
+
+a.switchbook{display:flex;align-items:center;text-decoration:none;white-space:nowrap}
+a.switchbook .icon{margin-right:4px}
+#contents .tabtop{align-items:center}
+#contents .tabtop h2{flex-shrink:0}
+#contents .tabtop>span{font-size:12px}
+#book p a{display:inline;margin:0}
+</style>
+</head>
+<body>
+<svg aria-hidden="true" style="display:none" xmlns="http://www.w3.org/2000/svg"><symbol id="i-lotus" viewBox="0 0 24 24"><path d="M12 20C5 20 2.5 16 1 10c6 .5 9 3 11 10Zm0 0c7 0 9.5-4 11-10-6 .5-9 3-11 10Zm0-1c-4.2-4.2-4.5-10.1 0-16 4.5 5.9 4.2 11.8 0 16ZM4.9 10.8 4.2 6a16 16 0 0 1 4.9 3m5.8 0c1.6-1.4 3.1-2.4 4.9-3l-.7 4.8M4 20c4 2.1 12 2.1 16 0"/></symbol><symbol id="i-list" viewBox="0 0 24 24"><path d="M9 5h12M9 12h12M9 19h12M3 5h.8M3 12h.8M3 19h.8"/></symbol><symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol><symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 3.5h12v17l-6-4-6 4z"/></symbol><symbol id="i-add" viewBox="0 0 24 24"><path d="M6 3.5h12v17l-6-4-6 4zM12 6.8v6m-3-3h6"/></symbol><symbol id="i-settings" viewBox="0 0 24 24"><path d="M3 7h3m4 0h11M3 17h11m4 0h3"/><circle cx="8" cy="7" r="2.5"/><circle cx="16" cy="17" r="2.5"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M2 5q5-2 10 1.3Q17 3 22 5v14q-5-2-10 1.3Q7 17 2 19zM12 6.3v14"/></symbol><symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.8 14.7A9 9 0 0 1 9.3 3.2 9 9 0 1 0 20.8 14.7Z"/></symbol><symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol><symbol id="i-cross" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol><symbol id="i-left" viewBox="0 0 24 24"><path d="m14 5-7 7 7 7"/></symbol><symbol id="i-right" viewBox="0 0 24 24"><path d="m10 5 7 7-7 7"/></symbol><symbol id="i-up" viewBox="0 0 24 24"><path d="m5 14 7-7 7 7"/></symbol><symbol id="i-focus" viewBox="0 0 24 24"><path d="M9 4H4v5m0 6v5h5m6 0h5v-5m0-6V4h-5"/></symbol><symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.25"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol></svg>
+<a href="#pages" class="skip">跳到正文</a>
+<header id="top">
+  <div class="brand"><button data-action="contents" id="toggle" aria-label="显示或隐藏目录" title="目录"><svg class="icon" aria-hidden="true"><use href="#i-list"/></svg></button><span class="brandline"></span>
+  <button id="title" data-action="book" aria-label="经目与版本说明"><svg class="icon" aria-hidden="true"><use href="#i-lotus"/></svg><span class="full-name">药师琉璃光七佛本愿功德经</span><span class="short-name">药师七佛本愿功德经</span></button></div>
+  <nav aria-label="阅读工具">
+    <button data-action="find" aria-label="搜索经文" title="搜索经文"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><span>搜索</span></button>
+    <button data-action="marks" aria-label="阅读书签" title="书签"><svg class="icon" aria-hidden="true"><use href="#i-bookmark"/></svg><span>书签</span></button>
+    <button data-action="phonetic" class="phonetic" id="pinyin" aria-label="显示拼音" aria-pressed="true" title="显示或隐藏拼音"><b>拼</b><span>注音</span></button>
+    <button data-action="translate" id="translate" aria-label="显示随文词释与导读" aria-pressed="false" title="展开随文词释，选中经文也可查看"><b>释</b><span>释义</span></button>
+    <button data-action="settings" title="阅读设置" aria-label="阅读设置"><svg class="icon" aria-hidden="true"><use href="#i-settings"/></svg><span>设置</span></button>
+    <span class="divider"></span>
+    <button data-action="night" title="夜间模式" aria-label="夜间模式" aria-pressed="false" class="night"><svg class="icon" aria-hidden="true"><use href="#i-moon"/></svg><svg class="icon" aria-hidden="true"><use href="#i-sun"/></svg></button>
+    <button data-action="focus" title="专注阅读" aria-pressed="false" aria-label="专注阅读" class="focus"><svg class="icon" aria-hidden="true"><use href="#i-focus"/></svg></button>
+  </nav>
+  <div id="progress" role="progressbar" aria-label="本卷进度" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+</header>
+<button class="scrim" aria-label="收起目录" data-action="dismiss" hidden></button>
+<aside id="contents" aria-label="经文目录">
+  <div class="tabtop"><h2>目录</h2><span>二卷</span><a href="library.html" class="switchbook"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>换经</a><button class="x" data-action="dismiss" aria-label="关闭目录"><svg class="icon" aria-hidden="true"><use href="#i-cross"/></svg></button></div>
+  <div class="toc"><a class="vol-link" href="#read-ch1" data-chapter="1"><span>01</span>卷上</a><a class="vol-link" href="#read-ch2" data-chapter="2"><span>02</span>卷下</a></div>
+  <a class="shelf-back" href="library.html"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg> 全部经目 <svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></a>
+  <button class="edition" data-action="book"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg> 底本、注音与词释说明</button>
+</aside>
+<main id="pages" tabindex="-1">
+  <noscript>请启用 JavaScript 以排印本卷汉字与拼音。</noscript><script type="application/json" id="scripture">{"base":{"如":"rú","是":"shì","我":"wǒ","闻":"wén","一":"yī","时":"shí","薄":"báo","伽":"qié","梵":"fàn","游":"yóu","化":"huà","诸":"zhū","国":"guó","至":"zhì","广":"guǎng","严":"yán","城":"chéng","在":"zài","乐":"yuè","音":"yīn","树":"shù","下":"xià","与":"yǔ","大":"dà","苾":"bì","刍":"chú","众":"zhòng","八":"bā","千":"qiān","人":"rén","俱":"jù","菩":"pú","萨":"sà","摩":"mó","诃":"hē","三":"sān","万":"wàn","六":"liù","其":"qí","名":"míng","曰":"yuē","曼":"màn","殊":"shū","室":"shì","利":"lì","观":"guān","自":"zì","慈":"cí","氏":"shì","善":"shàn","现":"xiàn","慧":"huì","明":"míng","山":"shān","峰":"fēng","辩":"biàn","持":"chí","妙":"miào","高":"gāo","不":"bù","空":"kōng","超":"chāo","越":"yuè","微":"wēi","常":"cháng","思":"sī","惟":"wéi","执":"zhí","金":"jīn","刚":"gāng","等":"děng","而":"ér","为":"wèi","上":"shàng","首":"shǒu","及":"jí","王":"wáng","臣":"chén","婆":"pó","罗":"luó","门":"mén","居":"jū","士":"shì","天":"tiān","龙":"lóng","部":"bù","非":"fēi","无":"wú","量":"liàng","恭":"gōng","敬":"jìng","围":"wéi","遶":"rào","说":"shuō","法":"fǎ","初":"chū","中":"zhōng","后":"hòu","文":"wén","义":"yì","巧":"qiǎo","纯":"chún","圆":"yuán","满":"mǎn","清":"qīng","净":"jìng","鲜":"xiān","白":"bái","行":"xíng","之":"zhī","相":"xiāng","示":"shì","教":"jiào","喜":"xǐ","皆":"jiē","令":"lìng","具":"jù","足":"zú","愿":"yuàn","趣":"qù","提":"tí","尔":"ěr","子":"zǐ","承":"chéng","佛":"fó","威":"wēi","神":"shén","从":"cóng","座":"zuò","起":"qǐ","偏":"piān","袒":"tǎn","右":"yòu","肩":"jiān","膝":"xī","着":"zhe","地":"dì","合":"hé","掌":"zhǎng","言":"yán","世":"shì","尊":"zūn","今":"jīn","有":"yǒu","听":"tīng","故":"gù","已":"yǐ","云":"yún","集":"jí","发":"fā","意":"yì","乃":"nǎi","于":"yú","所":"suǒ","尘":"chén","沙":"shā","数":"shù","劫":"jié","刹":"chà","土":"tǔ","知":"zhī","见":"jiàn","未":"wèi","来":"lái","像":"xiàng","生":"shēng","悲":"bēi","演":"yǎn","号":"hào","本":"běn","功":"gōng","德":"dé","庄":"zhuāng","方":"fāng","便":"biàn","差":"chà","别":"bié","者":"zhě","业":"yè","障":"zhàng","消":"xiāo","除":"chú","得":"dé","退":"tuì","转":"zhuǎn","赞":"zàn","哉":"zāi","汝":"rǔ","以":"yǐ","愍":"mǐn","念":"niàn","情":"qíng","种":"zhǒng","疾":"jí","病":"bìng","忧":"yōu","苦":"kǔ","恼":"nǎo","安":"ān","劝":"quàn","请":"qǐng","此":"cǐ","由":"yóu","力":"lì","斯":"sī","问":"wèn","谛":"dì","极":"jí","当":"dāng","告":"gào","东":"dōng","去":"qù","过":"guò","四":"sì","弶":"jiàng","河":"hé","界":"jiè","胜":"shèng","称":"chēng","吉":"jí","祥":"xiáng","应":"yìng","正":"zhèng","觉":"jué","逝":"shì","间":"jiān","解":"jiě","丈":"zhàng","夫":"fū","调":"tiáo","御":"yù","师":"shī","亿":"yì","住":"zhù","七":"qī","宝":"bǎo","彼":"bǐ","饰":"shì","纵":"zòng","百":"bǎi","逾":"yú","缮":"shàn","那":"nà","赡":"shàn","平":"píng","柔":"róu","软":"ruǎn","气":"qì","香":"xiāng","恶":"è","女":"nǚ","亦":"yì","瓦":"wǎ","砾":"lì","石":"shí","棘":"jí","刺":"cì","列":"liè","花":"huā","果":"guǒ","滋":"zī","繁":"fán","多":"duō","浴":"yù","池":"chí","银":"yín","真":"zhēn","珠":"zhū","杂":"zá","砌":"qì","莲":"lián","信":"xìn","男":"nán","心":"xīn","道":"dào","何":"hé","第":"dì","若":"ruò","逼":"bī","切":"qiè","身":"shēn","热":"rè","疟":"nüè","蛊":"gǔ","厌":"yàn","魅":"mèi","尸":"shī","鬼":"guǐ","害":"hài","能":"néng","悉":"xī","灭":"miè","证":"zhèng","二":"èr","盲":"máng","聋":"lóng","瘖":"yīn","痖":"yǎ","癞":"lài","瘨":"diān","狂":"kuáng","困":"kùn","根":"gēn","贪":"tān","瞋":"chēn","痴":"chī","缠":"chán","造":"zào","罪":"zuì","诽":"fěi","谤":"bàng","修":"xiū","堕":"duò","狱":"yù","受":"shòu","痛":"tòng","少":"shǎo","乏":"fá","衣":"yī","食":"shí","璎":"yīng","珞":"luò","卧":"wò","财":"cái","货":"huò","珍":"zhēn","伎":"jì","资":"zī","充":"chōng","五":"wǔ","或":"huò","被":"bèi","枷":"jiā","锁":"suǒ","系":"xì","缚":"fù","鞭":"biān","挞":"tà","楚":"chǔ","脱":"tuō","险":"xiǎn","难":"nán","处":"chù","兽":"shòu","熊":"xióng","罴":"pí","虎":"hǔ","豹":"bào","豺":"chái","狼":"láng","蚖":"wán","蛇":"shé","蝮":"fù","蝎":"xiē","侵":"qīn","欲":"yù","断":"duàn","命":"mìng","声":"shēng","叫":"jiào","恐":"kǒng","怖":"bù","斗":"dòu","诤":"zhēng","讼":"sòng","因":"yīn","散":"sàn","向":"xiàng","入":"rù","江":"jiāng","海":"hǎi","遭":"zāo","风":"fēng","吹":"chuī","船":"chuán","舫":"fǎng","洲":"zhōu","渚":"zhǔ","作":"zuò","归":"guī","依":"yī","随":"suí","隐":"yǐn","快":"kuài","谓":"wèi","又":"yòu","定":"dìng","成":"chéng","就":"jiù","供":"gòng","养":"yǎng","眷":"juàn","属":"shǔ","福":"fú","可":"kě","议":"yì","独":"dú","经":"jīng","尽":"jìn","唯":"wéi","补":"bǔ","长":"zhǎng","悕":"xī","烦":"fán","读":"dú","典":"diǎn","重":"zhòng","求":"qiú","复":"fù","次":"cì","殑":"qíng","月":"yuè","智":"zhì","光":"guāng","绕":"rào","乘":"shèng","深":"shēn","营":"yíng","农":"nóng","商":"shāng","贾":"jiǎ","事":"shì","扰":"rǎo","乱":"luàn","废":"fèi","死":"sǐ","出":"chū","离":"lí","各":"gè","备":"bèi","边":"biān","服":"fú","饮":"yǐn","增":"zēng","舍":"shě","咸":"xián","蒙":"méng","十":"shí","寒":"hán","饥":"jī","渴":"kě","先":"xiān","淫":"yín","覆":"fù","续":"xù","娠":"shēn","临":"lín","产":"chǎn","字":"zì","暂":"zàn","耳":"ěr","父":"fù","母":"mǔ","兄":"xiōng","弟":"dì","姊":"zǐ","妹":"mèi","妻":"qī","亲":"qīn","友":"yǒu","贼":"zéi","暗":"àn","夜":"yè","遇":"yù","鄙":"bǐ","尠":"xiǎn","总":"zǒng","习":"xí","渐":"jiàn","品":"pǐn","学":"xué","劣":"liè","弃":"qì","背":"bèi","将":"jiāng","火":"huǒ","泣":"qì","前":"qián","凉":"liáng","终":"zhōng","华":"huā","博":"bó","遍":"biàn","鸣":"míng","铃":"líng","铎":"duó","悬":"xuán","布":"bù","辅":"fǔ","宫":"gōng","婇":"cǎi","昼":"zhòu","慇":"yīn","并":"bìng","形":"xíng","烧":"shāo","末":"mò","涂":"tú","奉":"fèng","献":"xiàn","洁":"jié","日":"rì","戒":"jiè","斋":"zhāi","护":"hù","恚":"huì","益":"yì","寿":"shòu","怨":"yuàn","家":"jiā","欢":"huān","往":"wǎng","了":"le","积":"jī","色":"sè","屠":"tú","设":"shè","短":"duǎn","水":"shuǐ","刀":"dāo","毒":"dú","伤":"shāng","横":"héng","盗":"dào","他":"tā","物":"wù","贫":"pín","穷":"qióng","更":"gèng","凌":"líng","慢":"màn","共":"gòng","讐":"chóu","隙":"xì","犹":"yóu","愚":"yú","毁":"huǐ","犯":"fàn","制":"zhì","报":"bào","语":"yǔ","防":"fáng","永":"yǒng","栴":"zhān","檀":"tán","尼":"ní","垂":"chuí","盈":"yíng","缯":"zēng","彩":"cǎi","街":"jiē","衢":"qú","鼓":"gǔ","昔":"xī","坐":"zuò","剧":"jù","咒":"zhòu","远":"yuǎn","即":"jí","呾":"dá","姪":"zhí","𬀹":"","苏":"sū","谟":"mó","折":"zhé","儞":"nǐ","木":"mù","目":"mù","帝":"dì","毗":"pí","庵":"ān","丽":"lì","忙":"máng","揭":"jiē","例":"lì","呬":"xì","𪢌":"lán","鞞":"pí","曷":"hé","喇":"lā","娜":"nà","頞":"è","娑":"suō","但":"dàn","钵":"bō","啰":"luō","捺":"nà","细":"xì","莫":"mò","步":"bù","曳":"yè","跋":"bá","泥":"ní","蚶":"hān","瞿":"qú","侠":"xiá","佉":"qū","柱":"zhù","剃":"tì","阿":"ā","匝":"zā","𭈗":"","底":"dǐ","喝":"hē","覩":"dǔ","杀":"shā","瑟":"sè","㮹":"zhǐ","勃":"bó","陀":"tuó","胝":"zhī","纳":"nà","喃":"nán","莎":"shā","释":"shì","饶":"ráo","竭":"jié","登":"dēng","涅":"niè","槃":"pán","岸":"àn","诵":"sòng","含":"hán","识":"shí","灯":"dēng","烛":"zhú","殷":"yīn","澡":"zǎo","诚":"chéng","最":"zuì","滑":"huá","茂":"mào","譬":"pì","西":"xī","黑":"hēi","照":"zhào","邪":"xié","杖":"zhàng","贱":"jiàn","感":"gǎn","贤":"xián","良":"liáng","爱":"ài","药":"yào","叉":"chā","娆":"ráo","夺":"duó","精":"jīng","礼":"lǐ","宿":"sù","卫":"wèi","幢":"chuáng","雷":"léi","秽":"huì","颇":"pō","梨":"lí","芬":"fēn","馥":"fù","青":"qīng","郭":"guō","楼":"lóu","阁":"gé","殿":"diàn","堂":"táng","飞":"fēi","甍":"méng","户":"hù","牖":"yǒu","栏":"lán","楯":"shǔn","枝":"zhī","挂":"guà","动":"dòng","畅":"chàng","甚":"shèn","缤":"bīn","纷":"fēn","面":"miàn","弥":"mí","僧":"sēng","近":"jìn","曾":"céng","医":"yī","须":"xū","缘":"yuán","觅":"mì","弓":"gōng","箭":"jiàn","互":"hù","损":"sǔn","尚":"shàng","况":"kuàng","懃":"qín","忆":"yì","勿":"wù","忘":"wàng","失":"shī","九":"jiǔ","戏":"xì","通":"tōng","植":"zhí","耕":"gēng","耘":"yún","兴":"xīng","易":"yì","欺":"qī","诳":"kuáng","战":"zhàn","阵":"zhèn","兵":"bīng","戈":"gē","假":"jiǎ","禁":"jìn","杻":"niǔ","械":"xiè","刑":"xíng","厄":"è","虚":"xū","妄":"wàng","理":"lǐ","徒":"tú","圣":"shèng","外":"wài","籍":"jí","迷":"mí","惑":"huò","期":"qī","异":"yì","琉":"liú","璃":"lí","好":"hǎo","内":"nèi","彻":"chè","焰":"yàn","网":"wǎng","铁":"tiě","幽":"yōu","冥":"míng","开":"kāi","晓":"xiǎo","用":"yòng","履":"lǚ","路":"lù","缺":"quē","专":"zhuān","露":"lù","还":"hái","丑":"chǒu","陋":"lòu","顽":"wán","痹":"bì","挛":"luán","躄":"bì","偻":"lǚ","端":"duān","愈":"yù","盛":"shèng","魔":"mó","羂":"juàn","摄":"shè","拘":"jū","牢":"láo","饱":"bǎo","味":"wèi","蚊":"wén","虻":"méng","然":"rán","染":"rǎn","阙":"quē","廊":"láng","宇":"yǔ","轩":"xuān","窓":"chuāng","藏":"zàng","怀":"huái","惜":"xī","惠":"huì","施":"shī","畜":"chù","勤":"qín","劳":"láo","守":"shǒu","乞":"qǐ","获":"huò","割":"gē","肉":"ròu","吝":"lìn","悭":"qiān","给":"jǐ","奴":"nú","婢":"bì","仆":"pú","使":"shǐ","饿":"è","傍":"bàng","虽":"suī","没":"méi","畏":"wèi","叹":"tàn","头":"tóu","手":"shǒu","血":"xuè","分":"fèn","余":"yú","破":"pò","坏":"huài","仪":"yí","契":"qì","憍":"jiāo","嫌":"xián","伴":"bàn","党":"dǎng","坑":"kēng","进":"jìn","俗":"sú","嫉":"jí","妬":"dù","岁":"suì","牛":"niú","马":"mǎ","驼":"tuó","驴":"lǘ","恒":"héng","负":"fù","疲":"pí","驱":"qū","役":"yì","聪":"cōng","㲉":"què","老":"lǎo","憙":"xǐ","乖":"guāi","展":"zhǎn","谋":"móu","召":"zhào","林":"lín","冢":"zhǒng","取":"qǔ","祭":"jì","祀":"sì","书":"shū","术":"shù","诅":"zǔ","恨":"hèn","支":"zhī","年":"nián","轮":"lún","统":"tǒng","贵":"guì","族":"zú","仓":"cāng","库":"kù","溢":"yì","隆":"lóng","勇":"yǒng","健":"jiàn","猛":"měng","瘦":"shòu","干":"gān","黄":"huáng","既":"jì","髻":"jì","南":"nán","伐":"fá","社":"shè","𪧘":"jù","噜":"lū","薜":"bì","阇":"shé","也":"yě","藐":"miǎo","唵":"ǎn","震":"zhèn","放":"fàng","漱":"shù","虫":"chóng","延":"yán","晨":"chén","嚼":"jiáo","齿":"chǐ","童":"tóng","誓":"shì","睡":"shuì","悟":"wù","鬘":"mán","幡":"fān","盖":"gài","裹":"guǒ","祑":"zhì","洒":"sǎ","扫":"sǎo","置":"zhì","诣":"yì","流":"liú","体":"tǐ","新":"xīn","垢":"gòu","浊":"zhuó","弦":"xián","歌":"gē","富":"fù","官":"guān","位":"wèi","遂":"suì","忽":"hū","梦":"mèng","怪":"guài","鸟":"niǎo","患":"huàn","崖":"yá","象":"xiàng","蜈":"wú","蚣":"gōng","反":"fǎn","敌":"dí","必":"bì","颜":"yán","貌":"mào","扬":"yáng","境":"jìng","疑":"yí","落":"luò","倾":"qīng","救":"jiù","羸":"léi","喉":"hóu","唇":"chún","燥":"zào","视":"shì","朋":"péng","啼":"tí","琰":"yǎn","引":"yǐn","记":"jì","录":"lù","授":"shòu","灾":"zāi","拜":"bài","躯":"qū","状":"zhuàng","车":"chē","绝":"jué","尺":"chǐ","式":"shì","灌":"guàn","顶":"dǐng","疫":"yì","叛":"pàn","逆":"nì","星":"xīng","变":"biàn","蚀":"shí","雨":"yǔ","恩":"ēn","赦":"shè","顺":"shùn","谷":"gǔ","稼":"jià","熟":"shú","暴":"bào","妃":"fēi","主":"zhǔ","储":"chǔ","君":"jūn","黎":"lí","庶":"shù","销":"xiāo","仁":"rén","岂":"qǐ","耶":"yē","疗":"liáo","轻":"qīng","看":"kàn","实":"shí","妖":"yāo","孽":"niè","祸":"huò","卜":"bǔ","凶":"xiōng","奏":"zòu","呼":"hū","魍":"wǎng","魉":"liǎng","祈":"qí","冀":"jì","倒":"dǎo","诛":"zhū","戮":"lù","畋":"tián","猎":"liè","嬉":"xī","耽":"dān","嗜":"shì","酒":"jiǔ","逸":"yì","度":"dù","焚":"fén","溺":"nì","噉":"dàn","祷":"dǎo","略":"lüè","簿":"bó","孝":"xiào","辱":"rǔ","考":"kǎo","罚":"fá","会":"huì","企":"qǐ","波":"bō","夷":"yí","达":"dá","朱":"zhū","杜":"dù","羯":"jié","同":"tóng","举":"jǔ","率":"shuài","荷":"hé","邑":"yì","聚":"jù","闲":"xián","缕":"lǚ","结":"jié","迦":"jiā","牟":"móu","警":"jǐng","才":"cái","索":"suǒ","讯":"xùn","希":"xī","奇":"qí","双":"shuāng","辰":"chén","哀":"āi","写":"xiě","谜":"mí","𧫦":"yī","腻":"nì","馺":"sà","𫖰":"duǒ","怛":"dá","耻":"chǐ","跛":"bǒ","输":"shū","㪍":"bó","睇":"dì","图":"tú","唱":"chàng","答":"dá","隖":"wù","矩":"jǔ","器":"qì","里":"lǐ","昙":"tán","昵":"nì","𠰷":"lú","朅":"qiè","囇":"lì","哥":"gē","蜜":"mì","栗":"lì","𪢐":"","侘":"chà","𠸪":"","捼":"ruó","汉":"hàn","埵":"duǒ","苫":"shān","伊":"yī","晡":"bū","唎":"lì","杨":"yáng","普":"pǔ","寮":"liáo","类":"lèi","卷":"juàn","静":"jìng","拥":"yōng","俭":"jiǎn","旱":"hàn","涝":"lào","丰":"fēng","立":"lì","要":"yào","么":"me","晒":"shài","醯":"xī","紧":"jǐn","途":"tú","肘":"zhǒu","申":"shēn","加":"jiā","拏":"ná","畔":"pàn","哩":"lī","脯":"pú","旋":"xuán","每":"měi","付":"fù","速":"sù","办":"bàn","机":"jī","闼":"tà","茶":"chá","洛":"luò"},"title":"药师琉璃光七佛本愿功德经","titleChanges":[0,"yào",1,"shī",2,"liú",3,"lí",4,"guāng",5,"qī",6,"fó",7,"běn",8,"yuàn",9,"gōng",10,"dé",11,"jīng"],"by":"唐 义净译","white":false,"vols":[{"label":"卷上","kicker":"药师与观音 · 卷上","guide":"","lines":[["p","如是我闻：",[]],["p","一时，薄伽梵游化诸国，至广严城，在乐音树下，与大苾刍众八千人俱，菩萨摩诃萨三万六千，其名曰：曼殊室利菩萨、观自在菩萨、慈氏菩萨、善现菩萨、大慧菩萨、明慧菩萨、山峰菩萨、辩峰菩萨、持妙高峰菩萨、不空超越菩萨、微妙音菩萨、常思惟菩萨、执金刚菩萨，如是等诸大菩萨而为上首，及诸国王、大臣、婆罗门、居士、天龙八部，人、非人等，无量大众恭敬围遶，而为说法，初、中、后善，文义巧妙，纯一圆满，清净鲜白，梵行之相，示教利喜，皆令具足微妙行愿，趣大菩提。",[211,"hèng"]],["p","尔时，曼殊室利法王子菩萨摩诃萨，承佛威神，从座而起，偏袒右肩，右膝着地，合掌恭敬，而白佛言：「世尊！今有无量人天大众，为听法故，皆已云集。惟佛世尊，从初发意，乃至于今，所有无量尘沙数劫诸佛刹土，无不知见。",[]],["p","愿为我等及未来世像法众生，慈悲演说诸佛名号、本愿功德、国土庄严、善巧方便差别之相，令诸闻者，业障消除，乃至菩提，得不退转。」",[]],["p","尔时，世尊赞曼殊室利菩萨言：「善哉！善哉！曼殊室利！汝以大悲愍念无量业障有情，种种疾病、忧悲苦恼，得安乐故，劝请我说诸佛名号、本愿功德、国土庄严。此由如来威神之力，令发斯问。汝今谛听，极善思惟，当为汝说。」",[51,"lè"]],["p","曼殊室利言：「惟愿为说，我等乐闻。」",[14,"lè"]],["p","佛告曼殊室利：「东方去此，过四弶伽河沙佛土，有世界名曰无胜，佛号善名称吉祥王如来、应、正等觉、明行圆满、善逝、世间解、无上丈夫、调御士、天人师、佛、世尊，有无量亿众，不退菩萨之所围遶，安住七宝胜妙庄严师子之座，现在说法。曼殊室利！",[]],["p","彼佛国土清净严饰，纵广正等百千逾缮那，以赡部金而为其地，平正柔软，气如天香；无诸恶趣及女人名，亦无瓦砾、沙石、棘刺；宝树行列，花果滋繁；多有浴池，皆以金银、真珠、杂宝而为砌饰。曼殊室利！彼国菩萨皆于七宝莲花化生。",[60,"háng"]],["p","是故，净信善男子、善女人，皆当愿生彼佛国土。",[]],["p","「曼殊室利！彼佛如来、应、正等觉，从初发心行菩萨道时，发八大愿。云何为八？",[]],["p","「第一大愿：愿我来世得无上菩提时，若有众生，为诸病苦逼切其身，热病、诸疟、蛊道、厌魅、起尸鬼等之所恼害；若能至心称我名者，由是力故，所有病苦悉皆消灭，乃至证得无上菩提。",[]],["p","「第二大愿：愿我来世得菩提时，若有众生，盲聋、瘖痖、白癞、瘨狂，众病所困；若能至心称我名者，由是力故，诸根具足，众病消灭，乃至菩提。",[]],["p","「第三大愿：愿我来世得菩提时，若有众生，为贪、瞋、痴之所缠逼，造无间罪及诸恶行，诽谤正法，不修众善，当堕地狱，受诸苦痛；若能至心称我名者，由是力故，令无间罪及诸业障，悉皆消灭，无有众生堕恶趣者，常受人天殊胜安乐，乃至菩提。",[33,"jiàn",76,"jiàn",104,"lè"]],["p","「第四大愿：愿我来世得菩提时，若有众生，少乏衣食、璎珞、卧具、财货、珍宝、香花、伎乐；若能至心称我名者，由是力故，所乏资生皆得充足，乃至菩提。",[]],["p","「第五大愿：愿我来世得菩提时，若有众生，或被枷锁系缚其身，及以鞭挞，受诸苦恼；若能至心称我名者，由是力故，所有苦楚皆得解脱，乃至菩提。",[]],["p","「第六大愿：愿我来世得菩提时，若有众生，于险难处，为诸恶兽，熊罴、师子、虎豹、豺狼、蚖蛇、蝮蝎之所侵恼，欲断其命，发声大叫，受大苦时；若能至心称我名者，由是力故，所有恐怖皆得解脱，诸恶兽等悉起慈心，常得安乐，乃至菩提。",[102,"lè"]],["p","「第七大愿：愿我来世得菩提时，若有众生，斗诤言讼，因生忧恼；若能至心称我名者，由是力故，斗讼解散，慈心相向，乃至菩提。",[]],["p","「第八大愿：愿我来世得菩提时，若有众生，入于江海，遭大恶风吹其船舫，无有洲渚而作归依，极生忧怖；若能至心称我名者，由是力故，皆得随心，至安隐处，受诸快乐，乃至菩提。",[75,"lè"]],["p","「曼殊室利！是谓彼佛、如来、应、正等觉，行菩萨道时，所发八种微妙大愿。又彼世尊，从初发心，常以定力成就众生、供养诸佛、严净佛土，菩萨眷属悉皆圆满。此之福德，不可思议，一切声闻及诸独觉，纵经多劫，说不能尽，唯除如来、补处菩萨。曼殊室利！",[]],["p","若有净信男子、女人，若王、大臣、长者、居士，心悕福德，断诸烦恼，称彼佛名，读斯经典，于彼如来至心尊重，恭敬供养，所有一切罪恶业障及诸病苦，悉皆消灭，诸有愿求，无不随意，得不退转，乃至菩提。",[]],["p","「复次，曼殊室利！东方去此，过五殑伽河沙佛土，有世界名曰妙宝，佛号宝月智严光音自在王如来、应、正等觉，有无量亿菩萨围绕，现在说法，皆演大乘微妙深义。",[]],["p","「曼殊室利！彼佛如来，从初发心行菩萨道时，发八大愿。云何为八？",[]],["p","「第一大愿：愿我来世得菩提时，若有众生，为营农业及商贾事，令心扰乱，废修菩提、殊胜善法，于生死中不能出离，各各备受无边苦恼；",[]],["p","若能至心称我名者，由是力故，衣服、饮食、资生之具，金银、珍宝，随愿充足，所有善根皆得增长，亦不舍离菩提之心，诸恶道苦咸蒙解脱，乃至菩提。",[]],["p","「第二大愿：愿我来世得菩提时，于十方界，所有众生，若为寒热、饥渴逼身，受大苦恼；若能至心称我名者，由是力故，先世罪业悉皆消灭，舍诸苦恼，受人天乐，乃至菩提。",[63,"shè"]],["p","「第三大愿：愿我来世得菩提时，于十方界，若有女人，贪淫烦恼常覆其心，相续有娠，深可厌恶，临当产时，受大苦恼；若我名字暂经其耳，或复称念，由是力故，众苦皆除，舍此身已，常为男子，乃至菩提。",[42,"wù",78,"shè"]],["p","「第四大愿：愿我来世得菩提时，若有众生，或与父母、兄弟、姊妹、妻子、眷属及诸亲友，行险难处，为贼所侵，受诸苦恼；暂闻我名，或复称念，由是力故，解脱众难，乃至菩提。",[]],["p","「第五大愿：愿我来世得菩提时，若有众生，行于暗夜，作诸事业，被恶鬼神之所恼乱，极生忧苦；暂闻我名，或复称念，由是力故，从暗遇明，诸恶鬼神起慈悲意，乃至菩提。",[]],["p","「第六大愿：愿我来世得菩提时，若有众生，行鄙恶事，不信三宝，智慧尠少，不修善法，根、力、觉、道、念、定、总持，皆不修习；若能至心称我名者，由是力故，智慧渐增，三十七品悉皆修学，深信三宝，乃至菩提。",[]],["p","「第七大愿：愿我来世得菩提时，若有众生，意乐鄙劣，于二乘道，修行而住，弃背无上胜妙菩提；若能至心称我名者，舍二乘见，于无上觉得不退转，乃至菩提。",[21,"lè",53,"shè"]],["p","「第八大愿：愿我来世得菩提时，若有众生，见劫将尽，火欲起时，生大忧怖，苦恼悲泣，由彼前身恶业力故，受斯众苦，无所归依；若能至心称我名者，所有忧苦悉皆消灭，受清凉乐，从此命终，于我佛土莲华化生，常修善法，乃至菩提。",[80,"lè"]],["p","「曼殊室利！是为彼佛、如来、应、正等觉，行菩萨道时，所发八种微妙大愿。又彼如来所居佛土，广博严净，地平如掌；天妙香树而为行列，天花遍覆，天乐常鸣，天妙铃铎随处悬布，天宝庄严师子之座，天宝砌饰诸妙浴池；",[60,"háng"]],["p","其地柔软，无诸瓦砾，亦无女人及诸烦恼，皆是不退诸菩萨众，莲花化生；若起念时，饮食、衣服及诸资具随意现前，是故名为妙宝世界。",[]],["p","「曼殊室利！若有净信男子、女人、国王、王子、大臣、辅相、中宫、婇女，昼夜六时，慇重至心，恭敬供养彼佛世尊，及称名号，并造形像，香花、音乐、烧香、末香、涂香而为奉献，清净严洁，于七日中，持八戒斋，于诸众生起慈悲意，愿生彼土；",[]],["p","彼佛世尊及诸菩萨，护念是人，一切罪业悉皆消灭，无上菩提得不退转，于贪、恚、痴渐得微薄，无诸病苦，增益寿命，随有悕求，悉皆如意，斗诤怨家咸生欢喜，舍此身已，往彼刹土，莲花化生，当生之时，念、定、总持，悉皆明了。曼殊室利！",[41,"bó",72,"shè"]],["p","如是当知，彼佛名号无量功德，若得闻者，所愿皆成。",[]],["p","「复次，曼殊室利！东方去此，过六殑伽河沙佛土，有世界名曰圆满香积，佛号金色宝光妙行成就如来、应、正等觉，有无量亿万菩萨围遶，现在说法。",[]],["p","「曼殊室利！彼佛如来，从初发心行菩萨道时，发四大愿。云何为四？",[]],["p","「第一大愿：愿我来世得菩提时，若有众生，造作种种屠害之业，断诸生命，由斯恶业，受地狱苦，设得为人，短寿多病，或遭水火、刀毒所伤，当受死苦；若闻我名，至心称念，由是力故，所有恶业悉皆消灭，无病、长寿、不遭横死，乃至菩提。",[96,"cháng"]],["p","「第二大愿：愿我来世得菩提时，若有众生，作诸恶业，盗他财物，当堕恶趣，设得为人，生贫穷家，乏少衣食，常受诸苦；若闻我名，至心称念，由是力故，所有恶业悉皆消灭，衣服、饮食无所乏少，乃至菩提。",[]],["p","「第三大愿：愿我来世得菩提时，若有众生，更相凌慢，共为讐隙；若闻我名，至心称念，由是力故，各起慈心，犹如父母，乃至菩提。",[]],["p","「第四大愿：愿我来世得菩提时，若有众生，贪欲、瞋恚、愚痴所缠，若出家在家男女七众，毁犯如来所制学处，造诸恶业，当堕地狱，受诸苦报；",[]],["p","若闻我名，至心称念，由是力故，所有恶业悉皆消灭，断诸烦恼，敬奉尸罗，于身、语、心，善能防护，永不退转，乃至菩提。",[]],["p","「曼殊室利！是为彼佛、如来、应、正等觉，行菩萨道时，所发四种微妙大愿。曼殊室利！又彼如来所居佛土，广博严净，地平如掌，皆以宝成；常有香气，如妙栴檀，复以香树而为行列，天妙珠璎、摩尼等宝处处垂下；",[80,"háng"]],["p","多有浴池，天宝严饰，香水盈满，众德皆具，于其四边，悬妙缯彩；街衢八道，随处庄严；所有众生，无诸烦恼及忧悲苦，亦无女人，多是住地诸菩萨众；胜妙音乐，不鼓自鸣，演说大乘微妙深法，若有众生闻此音者，得不退转无上菩提。",[]],["p","「曼殊室利！彼佛如来由昔愿力，善巧方便成就佛土，圆满庄严，坐菩提座，作如是念：『于未来世，若有众生，为贪、瞋、痴之所缠绕，众病所逼，怨家得便，或时横死，复由恶业，堕地狱中，受大剧苦。』",[]],["p","彼佛见此苦恼众生，为除业障，说此神咒，令彼受持，于现世中得大利益，远离众苦，住菩提故。即说咒曰：",[]],["p","「『呾姪他悉𬀹悉𬀹　苏悉𬀹　谟折儞木刹儞　目帝毗目帝　庵末丽毗末丽　忙揭例呬𪢌若揭鞞曷喇呾娜　揭鞞　萨婆頞他娑但儞　钵啰摩頞他　娑但儞末捺细　莫诃末捺细　頞步帝頞室步帝　毗多婆曳　苏跋泥　跋啰蚶摩　瞿侠佉　跋啰蚶摩柱侠帝　",[]],["p","萨婆頞剃数　阿钵啰匝帝萨跋呾啰　阿钵𭈗底喝帝　折覩杀　瑟㮹勃陀俱胝　婆侠帝　纳摩娑婆　呾他揭多喃　莎诃』」",[]],["p","尔时，世尊说此大力大明咒时，众中所有诸大菩萨、四大天王、释梵王等赞言：「善哉！善哉！大悲世尊！能说如是过去如来大力神咒，为欲饶益无量众生，竭烦恼海，登涅槃岸，除去疾病，所愿皆满。」",[]],["p","佛告大众：「若有净信男子、女人、国王、王子、大臣、辅相、中宫、婇女，情悕福德，于此神咒起敬信心，若读、若诵、若为他人演说其义，于诸含识起大悲心，昼夜六时，香华灯烛，殷重供养，清净澡浴，持八戒斋，至诚念诵，所有极重无边业障，悉皆消灭，于现身中离诸烦恼，命欲终时诸佛护念，即于彼国莲花化生。",[]],["p","「复次，曼殊室利！东方去此，过七殑伽河沙佛土，有世界名曰无忧，佛号无忧最胜吉祥如来、应、正等觉，今现在彼，为众说法。又彼如来所居佛土，广博严净，地平如掌，皆以宝成，细滑柔软，常有香气；无忧苦声，离诸烦恼，亦无恶趣及女人名；",[]],["p","处处皆有金砌浴池，香水盈满；宝树行列，花果滋茂；胜妙音乐，不鼓自鸣，譬如西方极乐世界无量寿国功德庄严。",[16,"háng",39,"lè"]],["p","「曼殊室利！彼佛世尊行菩萨道时，发四大愿。云何为四？",[]],["p","「第一大愿：愿我来世得菩提时，若有众生，常为忧苦之所缠逼；若闻我名，至心称念，由是力故，所有忧悲及诸苦恼，悉皆消灭，长寿安隐，乃至菩提。",[58,"cháng"]],["p","「第二大愿：愿我来世得菩提时，若有众生，造诸恶业，生在无间黑暗之处，大地狱中受诸苦恼；由彼前身闻我名字，我于尔时，身出光明，照受苦者，由是力故，彼见光时，所有业障悉皆消灭，解脱众苦，生人天中，随意受乐，乃至菩提。",[28,"jiàn",99,"lè"]],["p","「第三大愿：愿我来世得菩提时，若有众生，造诸恶业，杀盗邪淫，于其现身受刀杖苦，当堕恶趣，设得人身，短寿多病，生贫贱家，衣服饮食，悉皆乏少，常受寒热、饥渴等苦，身无光色，所感眷属，皆不贤良；",[]],["p","若闻我名，至心称念，由是力故，随所愿求，饮食、衣服悉皆充足，如彼诸天，身光可爱，得善眷属，乃至菩提。",[]],["p","「第四大愿：愿我来世得菩提时，若有众生，常为药叉诸恶鬼神之所娆乱，夺其精气，受诸苦恼；若闻我名，至心称念，由是力故，诸药叉等悉皆退散，各起慈心，解脱众苦，乃至菩提。",[]],["p","「曼殊室利！是为彼佛、如来、应、正等觉，所发四种微妙大愿。若有众生，闻彼佛名，昼夜六时，称名礼敬，至心供养，于众生处起慈悲心，业障消灭，解脱忧苦，无病长寿，得宿命智，于诸佛土，莲花化生，常为诸天之所卫护。曼殊室利！",[75,"cháng"]],["p","称彼佛名，能生如是无量福业，而彼佛土愿力庄严、殊胜功德，声闻、独觉所不能知，唯除如来、应、正等觉。",[]],["p","「复次，曼殊室利！东方去此，过八殑伽河沙佛土，有世界名曰法幢，佛号法海雷音如来、应、正等觉，今现说法。曼殊室利！彼佛世尊所居国土，清净无秽，其地平正，颇梨所成，常有光明，香气芬馥；",[]],["p","以帝青宝而为城郭，有八街道砌以金银，楼阁殿堂、飞甍户牖、栏楯庄饰，皆众宝成；天香宝树随处行列，于其枝上，挂以天缯，复有宝铃处处垂下，微风吹动，出妙音声，演畅无常、苦、空、无我，众生闻者，舍离欲缠，习气渐除，证甚深定；",[44,"háng"]],["p","天妙香花，缤纷而下；于其四面，有八浴池，底布金沙，香水弥满。曼殊室利！于彼佛土无诸恶趣，亦无女人，莲花化生，无复烦恼。",[]],["p","「彼佛如来行菩萨道时，发四大愿。云何为四？",[]],["p","「第一大愿：愿我来世得菩提时，若有众生，生邪见家，于佛、法、僧不生净信，远离无上菩提之心；若闻我名，至心称念，由是力故，无明、邪慧日夜消灭，于三宝所深生正信，不复退转，乃至菩提。",[]],["p","「第二大愿：愿我来世得菩提时，若有众生，生在边地，由近恶友，造众罪业，不修善品，三宝名字曾不经耳，命终之后堕三恶趣；彼诸众生，暂闻我名者，由是力故，业障消除，遇善知识，不堕恶趣，乃至菩提。",[]],["p","「第三大愿：愿我来世得菩提时，若有众生，衣服、饮食、卧具、医药，资生所须，悉皆乏少，由此因缘，生大忧苦，为求觅故，造众恶业；若闻我名，至心称念，由是力故，有所乏少，随念皆得，乃至菩提。",[]],["p","「第四大愿：愿我来世得菩提时，若有众生，由先恶业，共相斗诤，作不饶益，弓箭刀杖，互为伤损；若闻我名，至心称念，由是力故，各起慈心，不相损害，不善之念尚自不生，况于前人欲断其命？常行喜舍，乃至菩提。",[91,"shè"]],["p","「曼殊室利！是为彼佛、如来、应、正等觉，行菩萨道时，所发四种微妙大愿。若有净信男子、女人，闻彼佛名，至心礼敬、慇懃供养、受持念诵，业障消灭，得不退转菩提之心，具宿命智，所生之处常得见佛，无病长寿，命终之后生彼国中，衣服、饮食、资生之具，随念皆至，无所乏少。",[95,"cháng"]],["p","曼殊室利！彼佛世尊具足如是无量功德，是故众生常当忆念，勿令忘失。",[]],["p","「复次，曼殊室利！东方去此，过九殑伽河沙佛土，有世界名曰善住宝海，佛号法海胜慧游戏神通如来、应、正等觉，现在说法。",[]],["p","「曼殊室利！彼佛如来行菩萨道时，发四大愿。云何为四？",[]],["p","「第一大愿：愿我来世得菩提时，若有众生，造众恶业，种植耕耘，损诸生命，或复兴易，欺诳他人，战阵兵戈，常为杀害；若闻我名，至心称念，由是力故，资生之具，不假营求，随心满足，常修众善，乃至菩提。",[]],["p","「第二大愿：愿我来世得菩提时，若有众生，造十恶业，杀生等罪，由此因缘，当堕地狱；若闻我名，至心称念，于十善道皆得成就，不堕恶趣，乃至菩提。",[]],["p","「第三大愿：愿我来世得菩提时，若有众生，不得自在，系属于他，或被禁系，杻械枷锁，鞭杖苦楚，乃至极刑；若闻我名，至心称念，由是力故，所有厄难皆得解脱，乃至菩提。",[68,"nàn"]],["p","「第四大愿：愿我来世得菩提时，若有众生，造众恶业，不信三宝，随虚妄见，弃背正理，爱乐邪徒，谤毁佛经，言非圣说，外道典籍，恭敬受持，自作教人，俱生迷惑，当堕地狱，无有出期，设得为人，生八难处，远离正道，盲无慧目；",[41,"lè"]],["p","如是之人，若闻我名，至心称念，由是力故，临命终时，正念现前，解脱众难，常生中国，受胜妙乐，乃至菩提。",[43,"lè"]],["p","「曼殊室利！是为彼佛、如来、应、正等觉，行菩萨道时，所发四种微妙大愿。曼殊室利！彼佛国土，功德庄严，与上妙宝如来世界等无有异。",[]],["p","「复次，曼殊室利！东方去此，过十殑伽河沙佛土，有世界名净琉璃，佛号药师琉璃光如来、应、正等觉。",[]],["p","「曼殊室利！彼佛世尊，从初发心行菩萨道时，发十二大愿。云何十二？",[]],["p","「第一大愿：愿我来世得菩提时，自身光明照无边界，三十二相、八十随好，庄严其身，令诸有情如我无异。",[]],["p","「第二大愿：愿我来世得菩提时，身如琉璃，内外清彻，光明广大，遍满诸方，焰网庄严，过于日月，铁围中间，幽冥之处，互得相见，或于此界，暗夜游行，斯等众生见我光明，悉蒙开晓，随作众事。",[]],["p","「第三大愿：愿我来世得菩提时，以无量无边智慧方便，令诸有情所受用物，皆得无尽。",[]],["p","「第四大愿：愿我来世得菩提时，若诸有情，行邪道者，悉令游履菩提正路，若行声闻、独觉乘者，亦令安住大乘法中。",[41,"chéng"]],["p","「第五大愿：愿我来世得菩提时，若诸有情，于我法中修行梵行，一切皆令得不缺戒，善防三业，无有毁犯、堕恶趣者。设有毁犯，闻我名已，专念受持，至心发露，还得清净，乃至菩提。",[]],["p","「第六大愿：愿我来世得菩提时，若诸有情，诸根不具、丑陋顽痹、聋盲瘖痖、挛躄背偻、白癞瘨狂，种种病苦之所缠逼；若闻我名，至心称念，皆得端严，众病除愈。",[]],["p","「第七大愿：愿我来世得菩提时，若诸有情，贫穷困苦，无有归趣，众病所逼，无药无医；暂闻我名，众病消散，眷属增盛，资财无乏，身心安乐，乃至菩提。",[63,"lè"]],["p","「第八大愿：愿我来世得菩提时，若有女人，为女众苦之所逼切，极生厌离，愿舍女身；若闻我名，至心称念，即于现身，转成男子，具丈夫相，乃至菩提。",[35,"shè"]],["p","「第九大愿：愿我来世得菩提时，令诸有情出魔羂网，复有种种邪见之徒，皆当摄受，令生正见，渐令修习诸菩萨行，乃至菩提。",[]],["p","「第十大愿：愿我来世得菩提时，若诸有情，王法所拘，幽禁牢狱，枷锁鞭挞，乃至极刑，复有众多苦楚之事，逼切忧恼，无暂乐时；若闻我名，以我福德威神力故，皆得解脱一切忧苦，乃至菩提。",[56,"lè"]],["p","「第十一大愿：愿我来世得菩提时，若诸有情，饥火所恼，为求食故，造诸恶业；若闻我名，至心称念，我当先以上妙饮食，随意饱满，后以法味，令住胜乐，乃至菩提。",[68,"lè"]],["p","「第十二大愿：愿我来世得菩提时，若诸有情，身无衣服，蚊虻、寒热之所逼恼；若闻我名，至心称念，随其所好，即得种种上妙衣服、宝庄严具、伎乐香华，皆令满足，离诸苦恼，乃至菩提。",[]],["p","「曼殊室利！是为药师琉璃光如来、应、正等觉，行菩萨道时，所发十二微妙上愿。」",[]]]},{"label":"卷下","kicker":"药师与观音 · 卷下","guide":"","lines":[["p","尔时，佛告曼殊室利：「彼药师琉璃光如来，行菩萨道时，所发大愿，及彼佛土功德庄严，我于一劫、若过一劫，说不能尽。",[]],["p","然彼佛土纯一清净，无诸欲染，亦无女人及三恶趣、苦恼之声，以净琉璃而为其地，城阙、宫殿，及诸廊宇、轩窓、罗网，皆七宝成，亦如西方极乐世界功德庄严。",[64,"lè"]],["p","于彼国中，有二菩萨，一名日光遍照，二名月光遍照，于彼无量菩萨众中而为上首，能持彼佛正法宝藏。是故，曼殊室利！若有净信男子、女人，应当愿生彼佛世界。",[64,"yīng"]],["p","「复次，曼殊室利！若有众生，不识善恶，惟怀贪惜，不知惠施及施果报，愚痴少智，无有信心；多畜珍财，勤劳守护，见乞者来，心生不喜；设不获已，行惠施时，如割身肉，深生吝惜。",[]],["p","复有无量悭贪有情，积集资财，然于自身，尚不能用，况当供给父母、妻子、奴婢、仆使及来乞者？彼诸有情，从此命终，生饿鬼中，或傍生趣。",[26,"gōng"]],["p","由昔人间曾闻药师琉璃光如来名故，虽在恶趣，还得忆念彼如来名，即于彼没，生在人中，得宿命智，念畏恶趣苦，不乐欲乐，好行惠施，赞叹施者，所有财物无悭吝心，渐次尚能以头目、手足、血肉、身分施来求者，况余财物？",[52,"yào",54,"lè"]],["p","「复次，曼殊室利！若复有人，归依世尊，受诸学处，而破坏戒威仪，及坏正见；诸有持戒正见，不求多闻，于佛所说契经深义不能解了；虽有多闻，而怀憍慢，由慢心故，自是非他，嫌谤正法，为魔伴党。如是愚人，自行邪见，复令无量百千俱胝有情堕大险坑。",[]],["p","此诸有情，堕于地狱、傍生、鬼趣，若曾闻此药师琉璃光如来名号，由彼如来本愿威力，于地狱中忆佛名号，从彼命尽，还生人间。",[]],["p","正见精进，意乐调善，舍俗出家，于佛法中受持学处，无有毁犯，正见多闻，解甚深义，离于憍慢，不谤正法，不为魔伴，渐次修行诸菩萨行，乃至菩提。",[6,"lè",10,"shè"]],["p","「复次，曼殊室利！若诸有情，悭贪嫉妬，造诸恶业，自赞毁他，命终当堕三恶趣中，无量千岁受诸剧苦；从彼终已，来生人间，或作牛、马、驼、驴之属，恒被鞭挞，饥渴缠心，身常负重，困苦疲极；若得为人，生居下贱、奴婢、仆使，被他驱役，恒不自在。",[]],["p","由昔人中曾闻药师琉璃光如来名号，彼善根力，今复忆念，至心归依，以佛神力，众苦解脱，诸根聪利，智慧多闻，恒求胜法，常遇善友，永断魔羂，破无明㲉，竭烦恼河，解脱一切生老病死、忧悲苦恼，乃至菩提。",[]],["p","「复次，曼殊室利！若诸有情，好憙乖离，更相斗讼，恼乱自他，以身语意造诸恶业，展转常为不饶益事，互相谋害；",[]],["p","告召山林、树冢等神，杀诸众生，取其血肉，祭祀药叉、罗刹神等，书怨人名，或作形像，以恶咒术而咒诅之，厌魅、蛊道、咒起死尸，令断彼命，及坏其身。",[]],["p","是诸有情，若得闻此药师琉璃光如来名号，彼诸恶缘悉不能害，一切展转皆起慈悲，利益安乐，无损恼意，及嫌恨心，于自所有，常生喜足。",[40,"lè"]],["p","「复次，曼殊室利！若有四众，苾刍、苾刍尼、近事男、近事女，及余净信男子、女人，若能受持八支斋戒，或经一年，或复三月，受持学处，以此善根，愿生西方极乐世界，见无量寿佛。",[73,"lè"]],["p","若闻药师琉璃光如来名号，临命终时，有八菩萨，乘神通来示其去处，即于彼界种种杂色众宝花中自然化生。或有因此生于天上，虽生天中，而昔善根亦不穷尽，不复更生诸余恶趣。",[22,"chéng",73,"gēng"]],["p","天上寿尽，还生人间，或为轮王，统摄四洲，威德自在，劝化无量百千有情，于十善道令其修习；或生刹帝利、婆罗门、居士、贵族，多饶财宝，仓库盈溢，形相端严，眷属隆盛，聪明智慧，勇健威猛，有大身力。",[]],["p","若是女人，得闻药师琉璃光如来名号，至心受持，于后不复更受女身。",[]],["p","「复次，曼殊室利！彼药师琉璃光如来得菩提时，由本愿力，观诸有情，遇众病苦，瘦疟、干消、黄热等病，或被厌魅、蛊道所中，或复短命，或时横死，欲令是等病苦消除，所求愿满。",[]],["p","时，彼世尊入三摩地，名曰灭除一切众生苦恼，既入定已，于肉髻中出大光明，光中演说大陀罗尼咒曰：",[]],["p","「『南谟薄伽伐帝　鞞杀社𪧘噜　薜琉璃钵喇婆　曷啰阇也　呾他揭多也　阿啰喝帝　三藐三勃陀也呾姪他唵　鞞杀逝鞞杀逝　鞞杀社三没揭帝　莎诃』",[]],["p","「尔时，光中说此咒已，大地震动，放大光明，一切众生，病苦皆除，受安隐乐。曼殊室利！若见男子、女人，有病苦者，应当一心为彼病人清净澡漱，或食、或药、或无虫水，咒一百八遍，与彼服食，所有病苦悉皆消灭。",[34,"lè",54,"yīng"]],["p","若有所求，至心念诵，皆得如意，无病延年，命终之后，生彼世界，得不退转，乃至菩提。是故，曼殊室利！若有男子、女人，于彼药师琉璃光如来，至心慇重、恭敬供养者，常持此咒，勿令废忘。",[]],["p","「复次，曼殊室利！若有净信男子、女人，得闻如上七佛、如来、应、正等觉所有名号，闻已诵持，晨嚼齿木，澡漱清净，以诸香花、末香、烧香、涂香，作众伎乐，供养形像；于此经典，若自书，若教人书，一心受持，听闻其义；",[]],["p","于彼法师，应修供养，一切所有资身之具，悉皆施与，勿令乏少。如是便蒙诸佛护念，所求愿满，乃至菩提。」",[]],["p","尔时，曼殊室利童子白佛言：「世尊！我于末法之时，誓以种种方便，令诸净信男子、女人，得闻七佛如来名号，乃至睡中亦以佛名令其觉悟。世尊！",[]],["p","若于此经，受持读诵，或复为他演说开示，若自书，若教人书，恭敬尊重，以种种华香、涂香、末香、烧香、华鬘、璎珞、幡盖、伎乐而为供养，以五色缯彩，而裹祑之，洒扫净处，置高座上。",[]],["p","「是时，四大天王与其眷属，及余无量百千天众，皆诣其所，供养守护。世尊！若此经宝流行之处，及受持者，以彼七佛如来本愿功德，及闻名号威神之力，当知是处无复横死，亦复不为诸恶鬼神夺其精气，设已夺者，还得如故，身心安乐。」",[104,"lè"]],["p","佛告曼殊室利：「如是！如是！如汝所说。曼殊室利！若有净信男子、女人，欲供养彼七如来者，应先敬造七佛形像，安在清净上妙之座，散花、烧香，以诸幢幡，庄严其处；七日七夜，受八戒斋，食清净食，澡浴身体，着新净衣；",[]],["p","心无垢浊，亦无恚害，于诸有情常起利乐、慈悲喜舍、平等之心；鼓乐弦歌，称赞功德，右绕佛像；念彼如来所有本愿，读诵此经，思惟其义，演说开示。随其所愿，求长寿得长寿，求富饶得富饶，求官位得官位，求男女得男女，一切皆遂。",[17,"lè",22,"shè",74,"cháng",77,"cháng"]],["p","若复有人，忽得恶梦，见诸恶相，或怪鸟来集，或于其家，百怪出现，此人若以上妙资具，恭敬供养彼诸佛者，恶梦、恶相、诸不吉祥，悉皆隐没，不能为患。",[]],["p","或有水火、刀毒、悬崖、险道、恶象、师子、虎狼、熊罴、蛇蝎、蜈蚣如是等怖，若能至心忆念彼佛，恭敬供养，一切怖畏皆得解脱。若他国侵扰，盗贼反乱，忆念恭敬彼如来者，所有怨敌悉皆退散。",[]],["p","「复次，曼殊室利！若有净信男子、女人等，乃至尽形，不事余天，惟当一心归佛、法、僧，受持禁戒，若五戒、十戒、菩萨二十四戒、苾刍二百五十戒、苾刍尼五百戒，于诸戒中，或有毁犯，怖堕恶趣，若能专念彼佛名号、恭敬供养者，必定不生三恶趣中。",[]],["p","或有女人，临当产时，受于极苦，若能至心称名，礼赞恭敬，供养七佛如来，众苦皆除，所生之子颜貌端正，见者欢喜，利根聪明，少病安乐，无有非人夺其精气。」",[61,"lè"]],["p","尔时，世尊告阿难言：「如我称扬彼七如来名号功德，此是诸佛甚深境界，难可了知，汝勿生疑。」",[]],["p","阿难白言：「世尊！我于如来所说契经深义，不生疑惑。所以者何？一切如来身、语、意业，皆无虚妄。世尊！此日月轮，可令堕落；妙高山王，可使倾动；诸佛所言，终无有异。世尊！",[]],["p","然有众生，信根不具，闻说诸佛甚深境界，作是思惟：『云何但念七佛名号，便获尔所功德、胜利？』由此不信，便生诽谤。彼于长夜，失大利乐，堕诸恶趣。」",[57,"cháng",63,"lè"]],["p","佛告阿难：「彼诸有情，若得耳闻诸佛名号，堕恶趣者，无有是处，唯除定业不可转者。阿难！此是诸佛甚深境界，难可信解。汝能信受，当知皆是如来威力。阿难！一切声闻及独觉等，皆不能知，唯除一生补处菩萨。阿难！人身难得；",[]],["p","于三宝中信敬、尊重，亦难可得；得闻七佛如来名号，复难于是。阿难！彼诸如来无量菩萨行、无量巧方便、无量广大愿，如是行愿、善巧方便，我若一劫、若过一劫，说不能尽。」",[56,"hèng"]],["p","尔时，众中有一菩萨摩诃萨，名曰救脱，即从座起，偏袒右肩，右膝着地，合掌向佛，白言：「世尊！于后末世像法起时，若有众生，为诸病苦之所逼恼，身形羸瘦，不能饮食，喉唇干燥，目视皆暗，死相现前，父母、亲属、朋友、知识，啼泣围绕。",[]],["p","身卧本处，见彼琰魔法王之使，引其神识，将至王所。然诸有情，有俱生神，随其所作善恶之业，悉皆记录，授与彼王，王即依法问其所作，随彼罪福，而处断之。是时，病人亲属、知识，若能为彼归依诸佛，种种庄严，如法供养。",[]],["p","而彼神识，或经七日，或二七日，乃至七七日，如从梦觉，复本精神，皆自忆知善、不善业所得果报，由自证见业报不虚，乃至命难亦不造恶。是故，净信男子、女人，皆应受持七佛名号，随力所能，恭敬供养。」",[]],["p","尔时，具寿阿难问救脱菩萨曰：「善男子！恭敬供养彼七如来，其法云何？」",[]],["p","救脱菩萨言：「大德！若有病人及余灾厄，欲令脱者，当为其人七日七夜持八戒斋；应以饮食，及余资具，随其所有，供佛及僧；昼夜六时，恭敬礼拜七佛如来，读诵此经四十九遍；",[]],["p","然四十九灯，造彼如来形像七躯，一一像前各置七灯，其七灯状圆若车轮，乃至四十九夜，光明不绝；造杂彩幡四十九首，并一长幡四十九尺；放四十九生。如是即能离灾厄难，不为诸横、恶鬼所持。大德阿难！是为供养如来法式。",[56,"cháng",76,"nàn"]],["p","若有于此七佛之中，随其一佛称名供养者，皆得如是无量功德，所求愿满，何况尽能具足供养？",[]],["p","「复次，大德阿难！若刹帝利灌顶王等，灾难起时，所谓：人众疾疫难、他国侵逼难、自界叛逆难、星宿变怪难、日月薄蚀难、非时风雨难、过时不雨难，彼刹帝利灌顶王等，尔时当于一切有情起慈悲心，放大恩赦，脱诸幽厄、苦恼众生，如前法式，供养诸佛。",[19,"nàn"]],["p","由此善根及彼如来本愿力故，令其国界即得安隐，风雨顺时，谷稼成熟，国内众生无病安乐，又无暴恶药叉等神共相恼乱，一切恶相悉皆隐没。而刹帝利灌顶王等，皆得增益寿命、色力，无病自在。",[39,"lè"]],["p","「大德阿难！若帝后妃主、储君王子、大臣辅相、宫中婇女、百官黎庶，为病所苦，及余厄难，亦应敬造七佛形像，读诵此经，然灯造幡，放诸生命，至诚供养，烧香散花，即得病苦销除，解脱众难。」",[40,"nàn"]],["p","尔时，具寿阿难问救脱菩萨言：「善男子！云何已尽之命而可增益？」",[]],["p","救脱菩萨言：「大德！仁岂不闻如来说有九横死耶？由是世尊为说咒药，随事救疗，然灯造幡，修诸福业，以修福故，得延寿命。」",[]],["p","阿难问言：「九横云何？」",[]],["p","救脱菩萨言：「一者，若诸有情，得病虽轻，然无医药及看病者，设复遇医，不授其药，实不应死，而便横死；",[]],["p","又信世间邪魔外道、妖孽之师，妄说祸福，便生恐动，心不自正，卜问吉凶，杀诸众生，求神解奏，呼召魍魉，请福祈恩，欲冀延年，终不能得，愚迷倒见，遂令横死，入于地狱，无有出期。二者，横为王法之所诛戮。",[]],["p","三者，畋猎嬉戏，耽淫嗜酒，放逸无度，横为非人夺其精气。四者，横为火焚。五者，横为水溺。六者，横为种种恶兽所噉。七者，横堕山崖。八者，横为毒药、厌祷、咒诅、起尸鬼等之所中害。九者，饥渴所困，不得饮食，而便横死。",[]],["p","是为如来略说横死有此九种，其余复有无量诸横，难可具说。",[]],["p","「复次，阿难！彼琰魔王，簿录世间所有名籍。若诸有情，不孝、五逆、毁辱三宝、坏君臣法、破于禁戒，琰魔法王随罪轻重，考而罚之。是故，我今劝诸有情，然灯造幡，放生修福，令度苦厄，不遭众难。」",[]],["p","尔时，众中有十二药叉大将，俱在会坐。其名曰：",[11,"jiàng"]],["v","宫毗罗大将，　跋折罗大将，\n迷企罗大将，　頞儞罗大将，\n末儞罗大将，　娑儞罗大将，\n因陀罗大将，　波夷罗大将，",[4,"jiàng",11,"jiàng",18,"jiàng",32,"jiàng",39,"jiàng",46,"jiàng",53,"jiàng"]],["v","薄呼罗大将，　真达罗大将，\n朱杜罗大将，　毗羯罗大将。",[4,"jiàng",11,"jiàng",18,"jiàng",25,"jiàng"]],["p","此十二药叉大将，一一各有七千药叉以为眷属，同时举声，白佛言：「世尊！我等今者，蒙佛威力，得闻七佛如来名号，于诸恶趣无复怖畏。我等相率，皆同一心，乃至尽形，归佛、法、僧，誓当荷负一切有情，为作义利，饶益安乐。",[17,"wéi",101,"lè"]],["p","随于何处城邑、聚落、空闲林中，若有此经流布读诵，或复受持七佛名号，恭敬供养者，我等眷属卫护是人，令脱众难，所有愿求悉令满足。或有疾厄，求度脱者，亦应读诵此经，以五色缕，结我名字，得如愿已，然后解结。」",[10,"kòng"]],["p","尔时，世尊赞诸药叉大将言：「善哉！善哉！大药叉将！汝等念报七佛如来恩德者，常应如是利益、安乐一切有情。」",[10,"jiàng",45,"lè"]],["p","尔时，会中有多天众，智慧尠少，作如是念：「云何过是殑伽河沙诸佛世界现在如来，暂闻名者，便获无边殊胜功德？」",[]],["p","尔时，释迦牟尼如来，知诸天众心之所念，即入警召一切如来甚深妙定。才入定已，一切三千大千世界六种震动，雨天妙花及天香末。彼七如来见是相已，各从其国来至索诃世界，与释迦如来共相问讯。",[]],["p","时，佛世尊由其先世本愿力故，各各自于天宝庄严师子座上随处安坐，诸菩萨众，天龙八部，人、非人等，国王、王子、中宫、妃主，并诸大臣、婆罗门、长者、居士，前后围遶而为说法。",[]],["p","时，诸天众见彼如来皆已云集，生大希有，疑惑便除。时，诸大众，叹未曾有，同声赞言：「善哉！善哉！释迦如来！饶益我等，为除疑念，令彼如来皆至于此。」",[]],["p","时，诸大众各随自力，以妙香华、及众璎珞、诸天伎乐供养如来，右遶七匝，合掌礼敬，赞言：「希有！希有！诸佛如来甚深境界不可思议，由先愿力，善巧方便，共现如是奇异之相。」尔时，大众各各发愿，愿诸众生皆得如是如来胜定。",[]],["p","尔时，曼殊室利即从座起，合掌恭敬，遶佛七匝，礼双足已，白言：「世尊！善哉！善哉！如来定力不可思议，由本愿力，方便善巧，成就众生。",[]],["p","惟愿为说大力神咒，能令来世薄福众生，病恼所缠、日月星辰所有厄难、疫病怨恶、及行险道、遭诸恐怖，为作归依，令得安隐。彼诸众生，于此神咒，若自书、教人书，受持读诵，广为他说，常蒙诸佛之所护念，佛自现身，令愿满足，不堕恶趣，亦无横死。」",[30,"nàn"]],["p","时，诸如来赞曼殊室利言：「善哉！善哉！此是我等威神之力，令汝劝请，哀愍众生，离诸苦难，为说神咒。汝应谛听，善思念之，我当为说。曼殊室利！",[41,"nàn"]],["p","有大神咒名曰如来定力琉璃光，若有男子、女人，书写、读诵，恭敬供养，于诸含识起大悲心，所有愿求皆得满足，诸佛现身而为护念，离众障恼，当生佛国。」",[]],["p","时七如来以一音声，即说咒曰：",[]],["p","「但姪他　具谜具谜𧫦尼谜腻呬　末底末底　馺𫖰怛他揭多三摩地頞提瑟耻帝　頞帝末帝波例　波跛输但儞　萨婆波跛那世也　㪍睇勃图　唱答谜隖谜矩谜　佛铎器怛罗　钵里输但儞昙谜昵昙谜　谜噜谜噜　谜𠰷尸朅囇萨婆哥罗　蜜栗覩　尼婆𪢐儞　",[]],["p","勃提苏勃睇　佛陀陀頞提瑟侘泥娜曷𠸪叉覩谜　萨婆提婆　三谜頞三谜三曼捼汉𪢌覩谜萨婆佛陀菩提萨埵　苫谜苫谜　钵喇苦谜曼　覩谜　萨婆伊底隖波达婆萨婆毗何大也　萨婆萨埵难者晡𪢌泥晡𪢌泥晡𪢌也谜　萨婆阿舍　薜琉璃也　钵唎底婆细　",[96,"shè"]],["p","萨婆波跛　着杨羯囇莎诃」",[]],["p","尔时，七佛说此咒时，光明普照，大地震动，种种神变，一时俱现。时，诸大众见此事已，各各随力，以天香花、涂香、末香奉上彼佛，咸唱善哉，右遶七匝。",[]],["p","彼佛世尊同声唱言：「汝等一切人天大众，应如是知：若有善男子、善女人，若王、王子、妃后、大臣、寮庶之类，若于此咒，受持、读诵、听闻、演说，以妙香花供养经卷，着新净衣，在清净处，持八戒斋，于诸含识常生慈愍，如是供养，得无量福。",[]],["p","若复有人，有所祈愿，应当造此七佛形像，可于静处，以诸香华、悬缯幡盖、上妙饮食、及诸伎乐，而为供养，并复供养菩萨诸天，在佛像前端坐诵咒，于七日中持八戒斋，诵满一千八遍，彼诸如来及诸菩萨悉皆护念，执金刚菩萨并诸释梵四天王等，亦来拥卫此人，所有五无间罪，一切业障悉皆消灭，无病延年，亦无横死及诸疾疫，他方贼盗欲来侵境，斗诤战阵，言讼讐隙，饥俭旱涝，如是等怖，一切皆除，共起慈心犹如父母，有所愿求，无不遂意。」",[10,"yīng",121,"jiàn"]],["p","尔时，执金刚菩萨、释梵四天王从座而起，合掌恭敬，礼释迦牟尼佛足，白言：「世尊！我等大众，皆已得闻诸佛本愿殊胜功德，及见诸佛慈悲至此，令我众生亲承供养。世尊！",[]],["p","若于其处，有此经典，及七佛名、陀罗尼法，流通供养，乃至书写，我等悉皆承佛威力，即往其处拥护于彼。国王大臣、城邑聚落、男子女人，勿令众苦及诸疾病之所恼乱，常得安隐，财食丰足。我等即是报诸佛恩。世尊！",[]],["p","我等亲于佛前，自立要誓：若有净信男子、女人，忆念我者，应诵此咒。」即说咒曰：",[]],["p","「但姪他　恶𪧘莫𪧘　呾罗𪧘　么么𪧘具晒　诃呼　醯　末啰末啰末啰　紧树晒布晒　莎诃",[]],["p","「若有净信男子、女人、国王、王子、大臣、辅相、中宫、婇女，诵七佛名及此神咒，读诵书写，恭敬供养，现世皆得无病长寿，离众苦恼，不堕三途，得不退转，乃至菩提。彼诸佛土，随意受生，常见诸佛，得宿命智，念定总持，无不具足。",[54,"cháng"]],["p","若患鬼疟等病，当书此咒，系之肘后，病若差已，置清净处。」",[]],["p","尔时，执金刚菩萨诣七佛所，右遶三匝，各申礼敬，白言：「世尊！惟愿慈悲，护念于我，我今为欲饶益未来男子、女人，持是经者，我更为说陀罗尼咒。」",[]],["p","时，彼七佛赞执金刚言：「善哉！善哉！执金刚！我加护汝，可说神咒，为护未来持经之人，令无众恼，所求满足。」",[]],["p","时，执金刚菩萨即说咒曰：",[]],["p","「南么馺多喃　三藐三佛陀喃　南么萨婆跋折啰达啰喃呾姪他　唵跋折晒　跋折晒　莫诃跋折晒　跋折啰波舍　陀𪢐儞三么三么　三曼𫖰　阿钵𪢐底喝多　跋折晒　苫么苫么　钵啰苫曼覩谜　萨婆毗阿大也　矩噜矩噜　萨婆羯么　阿伐𪢐拏儞叉也　",[47,"shè"]],["p","三么也末奴三末啰薄伽畔跋折啰波儞萨婆舍谜钵哩　脯𪢐也　莎诃",[18,"shè"]],["p","「世尊！若复有人，持七佛名，忆念彼佛本愿功德，并持此咒，读诵演说，我令彼人所愿满足，无所乏少。若欲见我，问善恶者，应当书写此经，造七佛像，并执金刚菩萨像，皆于像身，安佛舍利，于此像前，如上所说，种种供养，礼拜旋绕。",[57,"yīng",84,"shè"]],["p","于众生处起慈悲心，受八戒斋，日别三时，澡浴清净，三时衣别，从白月八日至十五日，每日诵咒一百八遍，心无散乱。我于梦中即自现身，共为言说，随所求者，皆令满足。」",[50,"sǎn"]],["p","时，大会中有诸菩萨，皆悉唱言：「善哉！善哉！执金刚！陀罗尼不可思议，实为善说。」",[]],["p","时，七如来作如是语：「我等护汝所说神咒，为欲饶益一切众生，皆得安乐，所求愿满，不令此咒隐没于世。」",[32,"lè"]],["p","尔时，七佛告诸菩萨、释梵四天王曰：「我今以此神咒，付属汝等，并此经卷，于未来世，后五百岁，法欲灭时，汝等皆应护持是经，此经威力、利益甚多，能除众罪，善愿皆遂。勿于薄福众生，诽谤正法、毁贤圣者，授与斯经，令法速灭。」",[]],["p","尔时，东方七佛世尊，见此大众，所作已办，机缘满足，无复疑心，各还本土，于其座上，忽然不现。",[]],["p","尔时，具寿阿难陀即从座起，礼佛双足，右膝着地，合掌恭敬，而白佛言：「世尊！当何名此经？我等云何受持？」",[]],["p","佛告阿难陀：「此经名为『七佛如来应正等觉本愿功德殊胜庄严』，亦名『曼殊室利所问』，亦名『药师琉璃光如来本愿功德』，亦名『执金刚菩萨发愿要期』，亦名『净除一切业障』，亦名『所有愿求皆得圆满』，亦名『十二大将发愿护持』，如是名字，汝当奉持。」",[101,"jiàng"]],["p","时，薄伽梵说是经已，诸大菩萨及声闻众，天、龙、药叉、健闼婆、阿苏罗、揭路茶、紧那罗、莫呼洛伽，人、非人等，一切大众，闻佛所说，皆大欢喜，信受奉行。",[]]]}],"terms":{"如是我闻":"经文开头的传述语，意为「我曾这样听闻」。","我闻如是":"经文传述者说「我曾这样听闻」。","尔时":"就在那个时候。","一时":"在某个时候，常用来引出一场说法的因缘。","世尊":"对佛的尊称，表示为世间所尊敬。","如来":"佛的尊号之一，含有如实证悟真理之意。","善逝":"佛的尊号之一，意为善于到达解脱彼岸者。","阿难":"佛的弟子，以多闻著称。","舍利弗":"佛的弟子，又称舍利子，以智慧著称。","须菩提":"佛的弟子，以善于解说空义著称。","善男子":"佛在经中称呼有善根的男子。","善女人":"佛在经中称呼有善根的女子。","比丘尼":"受具足戒的出家女性。","比丘":"受具足戒的出家男性。","优婆塞":"在家修学的男性佛弟子。","优婆夷":"在家修学的女性佛弟子。","阿罗汉":"已经断除烦恼、解脱生死的圣者。","声闻":"听闻佛陀教法而修行证悟的人。","缘觉":"由观察因缘生灭而觉悟的圣者。","菩萨":"发心求觉悟并愿帮助一切众生的人。","摩诃萨":"大士，常用来尊称大菩萨。","善知识":"能引导、帮助人在正道上修学的良师益友。","法王子":"承继如来法教者，常指大菩萨。","南无":"梵语音译，表示礼敬、归依。","稽首":"头触地面，行敬礼。","顶礼":"以头顶触地或礼足，表示恭敬。","瞻仰":"怀着敬意仰望。","供养":"以物品、礼敬或依教修行等表达敬意。","道场":"修行、礼忏或说法的场所，也可指成道之处。","三宝":"佛、法、僧，是佛弟子归依的对象。","归依":"以佛、法、僧作为修行的依止。","忏悔":"如实承认过失，生起悔意，愿意改过。","业障":"过去所作的行为给现在修行带来的障碍。","果报":"行为在因缘具足时所产生的结果。","三业":"身体的行动、言语和内心的意念。","身口意":"行为、言语与心念三个方面。","发愿":"立下愿心，决定依愿去行。","回向":"把行善修学所得的功德转向所愿，例如愿众生离苦。","随喜":"见到他人的善行或成就，心生欢喜。","怨结":"由相互伤害或怨恨留下的隔阂。","菩提心":"为了利益一切众生而愿成就佛道的心。","阿耨多罗三藐三菩提":"无上正等正觉，指佛圆满究竟的觉悟。","菩提":"觉悟，常指成佛所证的智慧。","大乘":"以自觉觉他、广度众生为志向的修行道路。","一乘":"令一切众生最终成佛的道路。","方便":"随众生的条件与需要而采取的善巧引导方法。","善根":"能生长善行、帮助修道的内在条件。","精进":"不断努力止恶修善，持续用功。","布施":"把财物、佛法或安心无畏给予他人。","持戒":"受持并遵守戒律，约束身口意。","忍辱":"在逆境、伤害和侮辱中不随嗔恨而动。","禅定":"使纷乱的心安定、专注。","般若":"能如实洞察事物本性的智慧。","波罗蜜":"到彼岸，指使人从烦恼走向解脱的圆满修行。","三摩地":"定，心专注于所缘而不散乱。","三昧":"音译，意为定，指专注、稳定的心境。","念佛":"忆念佛的功德、形相或称念佛的名号等修行。","本愿":"佛菩萨在修行之初所立的誓愿。","极乐":"阿弥陀佛的净土，又称安乐世界。","阿弥陀佛":"西方极乐世界的佛，名号有无量光、无量寿的含义。","无量寿佛":"阿弥陀佛的名号之一。","净土":"佛所成就的清净国土。","往生":"舍此生之后生到另一国土，净土经中常指生到极乐世界。","庄严":"以功德等使国土、身心清净美好，或指所显现的美好相状。","法藏比丘":"《无量寿经》中阿弥陀佛成佛以前的名字。","正定聚":"决定能趋向正觉、不再退失的一类众生。","不退转":"在修行、觉悟的道路上不再退失。","阿鞞跋致":"音译，意为不退转。","娑婆":"释迦牟尼佛教化的世界，意译为堪忍。","十方":"东南西北、四个斜方以及上下，泛指一切方向。","三世":"过去、现在、未来。","无量":"多得难以衡量。","阿僧祇":"音译，形容大到难以计算的数目。","恒河沙":"以恒河中的沙粒比喻数量极多。","无始":"久远得找不到最初的起点。","刹那":"极短的一瞬间。","无常":"一切因缘所生的事物都在变化。","无我":"身心之中找不到一个独立、常恒、主宰一切的自我。","因缘":"产生一种结果所依靠的原因和条件。","缘起":"一切现象依赖各种条件而生起。","诸法":"一切事物和现象，有时也指种种教法。","自性":"自身固有的性质，须依具体经论理解。","五蕴":"色、受、想、行、识，概括构成身心的五类现象。","五阴":"五蕴的旧译，指色、受、想、行、识。","六根":"眼、耳、鼻、舌、身、意这六种认识能力。","六尘":"色、声、香、味、触、法，是六根所面对的对象。","六入":"通常指眼、耳、鼻、舌、身、意六种感知的入口。","四大":"地、水、火、风，表示坚实、凝聚、温热、运动等性质。","无明":"对事物真相缺乏明了，是烦恼和流转的根源。","妄想":"由错误分别和执著生起的虚妄想法。","烦恼":"扰乱身心、妨碍觉悟的贪嗔痴等心理活动。","三界":"欲界、色界、无色界，一切生死流转的范围。","六道":"天、人、阿修罗、畜生、饿鬼、地狱六类生存境况。","恶道":"经中常指地狱、饿鬼、畜生三种苦境。","轮回":"随业力在生死中不断流转。","解脱":"脱离烦恼和生死的束缚。","涅槃":"烦恼止息、超越生死的寂静解脱境界。","圆通":"圆满通达真实之理，也指达到这种证悟的修行法门。","如来藏":"大乘经论中说明众生本具成佛可能性等义的用语。","无生法忍":"亲证诸法本来不生，并能安住于此而不动摇。","法身":"以所证真理为身，佛身的一种说法。","授记":"佛预先说明弟子未来成佛等事。","受记":"领受佛对自己将来成佛等事的预言。","受持":"领受教法，牢记在心并照着实践。","读诵":"阅读或出声诵念经文。","陀罗尼":"意译总持，指能摄持不失，也常指咒语。","偈颂":"用有节奏的诗句表达或重述法义。","重宣此义":"把前面讲过的意思再说一次，常引出偈颂。","白佛言":"向佛禀告或请问。","谛听":"专心仔细地听。","过去世":"过去的一生或许多生。","善哉":"表示赞许，相当于「很好」。"}}</script>
+</main>
+<div class="float">
+  <button id="return" data-action="focus" hidden aria-label="退出专注阅读" title="退出专注阅读"><svg class="icon" aria-hidden="true"><use href="#i-focus"/></svg></button>
+  <button data-action="add" id="pin" aria-label="添加当前位置书签" title="添加当前位置书签"><svg class="icon" aria-hidden="true"><use href="#i-add"/></svg></button>
+  <button data-action="up" hidden id="toTop" aria-label="回到本卷开头" title="回到本卷开头"><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></button>
+</div>
+<dialog id="panel" aria-labelledby="panelTitle">
+  <div class="panel-top"><h2 id="panelTitle"></h2><button class="x" data-action="close" aria-label="关闭"><svg class="icon" aria-hidden="true"><use href="#i-cross"/></svg></button></div>
+  <div id="panelBody">
+    <div id="library" hidden><a href="index.html">[[lotus]]<div><strong>地藏菩萨本愿经</strong><small>上下两卷 · 十三品</small></div>[[right]]</a><a href="guanjing.html">[[lotus]]<div><strong>佛说观无量寿佛经</strong><small>一卷 · 十六观与九品往生</small></div>[[right]]</a><a href="mituojing.html">[[lotus]]<div><strong>佛说阿弥陀经</strong><small>一卷 · 极乐庄严与执持名号</small></div>[[right]]</a><a href="library.html" class="all-books"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg><div><strong>全部经目</strong><small>搜索、筛选与收藏</small></div><svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></a><p class="note" id="offlineTip" hidden>离线换经时，请将书库和各部 HTML 文件放在同一文件夹。</p></div>
+    <div id="find" hidden><label class="searchbox"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><input id="query" type="search" autocomplete="off" placeholder="搜索本经中的字词" aria-label="搜索经文" maxlength="80"></label><div id="found" class="note" role="status"></div><div class="results" id="hits"></div></div>
+    <div id="marks" hidden><button class="wide" data-action="add"><svg class="icon" aria-hidden="true"><use href="#i-add"/></svg> 收藏当前段落</button><div id="saved" class="results"></div></div>
+    <div id="settings" hidden>
+      <fieldset><legend>纸色</legend><div class="row">
+        <button data-theme="paper"><i class="paper"></i>暖纸</button><button data-theme="green"><i class="green"></i>青竹</button><button data-theme="dark"><i class="dark"></i>深夜</button>
+      </div></fieldset>
+      <fieldset><legend>字体</legend><div class="row">
+        <button data-font="song">宋体</button><button data-font="hei">黑体</button><button data-font="kai">楷体</button>
+      </div></fieldset>
+      <fieldset><legend>字号 <output id="sizeLabel"></output></legend><div class="scale">
+        <button aria-label="减小字号" data-action="smaller">小</button><input aria-label="正文字号" type="range" min="18" max="40" step="1" id="size"><button aria-label="增大字号" data-action="larger">大</button>
+      </div></fieldset>
+      <fieldset><legend>行距</legend><div class="row">
+        <button data-gap="tight">紧凑</button><button data-gap="normal">适中</button><button data-gap="open">宽松</button>
+      </div></fieldset>
+      <label class="switch">显示拼音<input type="checkbox" id="showPy"></label>
+      <label class="switch">显示随文词释与导读<input type="checkbox" id="showTranslation"></label>
+      <label class="switch">选中经文时显示浮窗<input type="checkbox" id="selectionTip"></label>
+      <p class="note">选中经句可查看本段已收录的词释或导读，部分段落尚无解释。触屏也可以轻点一段。按 Esc 或轻点空白处即可收起。</p>
+      <label class="switch">专注阅读<input type="checkbox" id="zen"></label>
+      <button class="wide" data-action="reset">恢复默认设置</button>
+    </div>
+    <div id="book" class="about" hidden>
+      <div class="bookplate"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg><div><strong>药师琉璃光七佛本愿功德经</strong><div>唐 义净译</div></div></div>
+      <button class="wide" data-action="library"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg> 切换经文</button>
+      <p>经文取自佛教电子佛典基金会（CBETA）《大正新修大藏经》T0451《药师琉璃光七佛本愿功德经》。目录中部分段名为方便定位所加。</p>
+      <p><a href="https://cbeta.org/copyright" target="_blank" rel="noopener noreferrer">CBETA 使用说明</a> · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a>。依校订正文排印，使用 OpenCC 和常用异体字转换为简体。长段按原标点分行，不含校勘注。仅供非商业使用，原始文件头随本页保存。</p>
+      <p>已有词语的浅释及部分篇目的导读由 AI 辅助整理，仅供理解大意，未经法师审定。此本尚无完整逐段白话。请以原经为准。</p>
+      <p>拼音由程序生成，依据佛经世界已有读音记录和上下文校正。标注本调，少数生僻字保留原字，缺少可靠读音时留空。咒文按汉字标音，未作梵音转写。不同诵读传统的读法可能有别，注音仅供参考。</p>
+      <p>阅读位置、书签和偏好仅保存在当前浏览器。换设备或清除浏览器数据后无法同步。</p>
+      <a href="https://cbetaonline.dila.edu.tw/zh/T0451" rel="noopener noreferrer" target="_blank">查看电子底本 ↗</a>
+      <a id="offline" download="t0451.html" href="t0451.html">下载离线版 ↓</a>
+      <button class="wide" data-action="restart">从头开始阅读</button>
+    </div>
+  </div>
+</dialog>
+<aside id="translation" aria-label="随文释义" hidden>
+  <div class="pop-head"><strong>随文释义</strong><span id="where"></span><small id="continuation" hidden>下滑阅读 ↓</small><button data-action="closeTranslation" class="x" aria-label="关闭释义"><svg class="icon" aria-hidden="true"><use href="#i-cross"/></svg></button></div>
+  <div id="meaning" tabindex="0" aria-live="polite"></div>
+</aside>
+<div role="status" id="message" hidden></div>
+<script>(()=>{
+  'use strict';
+  // Only the current volume needs ruby nodes. Keep the text of all volumes searchable.
+  const payload=JSON.parse(document.getElementById('scripture').textContent);
+  const {base,vols,terms}=payload;
+  const make=(tag,cls='',txt='')=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt)n.textContent=txt;return n};
+  const pages=document.getElementById('pages'), notes=new WeakMap(),volumes=[],parts=[];
+  const escape=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+  function ruby(s,change){
+    const a=Array.from(s),sounds={};
+    for(let i=0;i<change.length;i+=2)sounds[change[i]]=change[i+1];
+    let lines='',prefix='';
+    for(let i=0;i<a.length;i++){
+      const c=a[i];
+      if('「『（《〈“'.includes(c)){prefix+=c;continue}
+      if(!/\p{Script=Han}/u.test(c)){lines+=prefix+escape(c);prefix='';continue}
+      const tone=sounds[i]??base[c]??'';
+      const ch='<ruby>'+c+'<rt aria-hidden="true">'+(tone||'&#160;')+'</rt></ruby>';
+      let end='';
+      while(i+1<a.length&&'，。！？；：、」』）》〉”—…'.includes(a[i+1]))end+=a[++i];
+      lines+=prefix||end?'<span class="unit">'+prefix+ch+end+'</span>':ch;
+      prefix='';
+    }
+    return lines+prefix;
+  }
+  const dictionary=Object.keys(terms).sort((a,b)=>b.length-a.length);
+  const pattern=new RegExp(dictionary.join('|'),'g');
+  function gloss(s){
+    const unique=new Set(s.match(pattern)||[]);
+    return Array.from(unique).slice(0,4).map(k=>'〔'+k+'〕'+terms[k]).join('\n');
+  }
+  function intro(text){
+    const box=make('aside','guide');
+    box.append(make('b','','导读'),text);return box;
+  }
+  function footButton(text,step){
+    const b=make('button','',text);
+    if(step)b.dataset.step=step;
+    else{b.className='middle';b.dataset.action='contents'}
+    return b;
+  }
+  const lot=document.querySelector('#title svg');
+  for(const [i,v] of vols.entries()){
+    const num=i+1,section=make('section','chapter'),head=make('div','chapter-head'),h=make('h1');
+    section.hidden=true;section.id='ch'+num;section.dataset.name=v.label;
+    section.setAttribute('aria-labelledby','h'+num);
+    h.id='h'+num;h.tabIndex=-1;h.innerHTML=ruby(payload.title,payload.titleChanges);
+    const ornament=make('div','ornament');ornament.append(lot.cloneNode(true));
+    head.append(make('div','vol',v.kicker),h,make('div','author',payload.by),ornament);
+    const passages=make('div','passages'),footer=make('footer');
+    section.append(head,passages,footer);pages.append(section);
+    const rows=[];
+    if(v.guide)passages.append(intro(v.guide));
+    let count=0,guide=v.guide,label=v.label;
+    for(const [kind,s,changes,part,localGuide,meaning] of v.lines){
+      if(kind==='h'){
+        const title=make('h2');title.innerHTML=ruby(s,changes);passages.append(title);
+        if(localGuide){guide=localGuide;passages.append(intro(localGuide))}
+        continue;
+      }
+      if(part)label=v.label===part?part:v.label+' · '+part;
+      const p=make('p',kind==='v'?'verse':'');p.dataset.text=s;p.dataset.label=label;
+      p.id='p'+num+'-'+(++count);passages.append(p);
+      notes.set(p,{meaning,guide});
+      rows.push([p,changes]);
+    }
+    const prev=i?footButton('‹ 上一卷','prev'):make('span');
+    const next=num<vols.length?footButton('下一卷 ›','next'):footButton('回到卷首','start');
+    footer.append(prev,footButton(v.label, null),next);
+    volumes.push(rows);
+  }
+  for(const el of document.querySelectorAll('[data-jump]')){
+    const n=+el.dataset.jump.slice(1).split('-')[0],p=document.getElementById(el.dataset.jump);
+    (parts[n]??=[]).push([el,p]);
+  }
+  let active=0,currentPart;
+  window.updatePart=(n,top)=>{
+    const next=parts[n]?.findLast(pair=>pair[1].getBoundingClientRect().top<=top)?.[0];
+    if(next===currentPart)return false;
+    currentPart?.removeAttribute('aria-current');currentPart=next;
+    next?.setAttribute('aria-current','location');return true;
+  };
+  window.readingNote=p=>{
+    const info=notes.get(p);
+    if(info.meaning)return info.meaning;
+    const def=gloss(p.dataset.text);
+    const summary=info.guide?'导读　'+info.guide:'';
+    if(def||summary)return [def,summary].filter(Boolean).join('\n\n');
+    const py=Array.from(p.querySelectorAll('rt'),el=>el.textContent.trim()||'□').join(' ');
+    return '这段暂无白话或词释。\n\n本段读音　'+py;
+  };
+  window.renderScripture=n=>{
+    if(active===n)return;
+    if(active)for(const [p] of volumes[active-1]){
+      p.replaceChildren();
+      if(p.nextElementSibling?.classList.contains('gloss'))p.nextElementSibling.remove();
+    }
+    active=n;
+    for(const [p,changes] of volumes[n-1]){
+      p.innerHTML=ruby(p.dataset.text,changes);
+      const info=notes.get(p),note=info.meaning||gloss(p.dataset.text);
+      if(!note)continue;
+      const g=make('aside','gloss');g.id='v'+p.id;
+      g.append(make('b','',info.meaning?'白话':'词释'),note);p.after(g);
+    }
+  };
+})();
+
+(()=>{
+'use strict';
+const $=(s,base=document)=>base.querySelector(s);
+const $$=(s,base=document)=>[...base.querySelectorAll(s)];
+const root=document.documentElement, body=document.body, mobile=matchMedia('(max-width:1050px)');
+const key='lotus.t'+root.dataset.book+'.v1.', chapters=$$('.chapter'), links=$$('[data-chapter]');
+const points=$$('[data-point]'), sections=[...new Set(points.map(a=>a.dataset.point))];
+let activePoint='',arrival=0;
+const defaults=()=>({theme:'paper',font:'song',size:innerWidth<=760?23:26,gap:'normal',py:true,translate:false,pop:true});
+const read=(name,fallback)=>{try{return JSON.parse(localStorage.getItem(key+name))??fallback}catch{return fallback}};
+const write=(name,value)=>{try{localStorage.setItem(key+name,JSON.stringify(value));return true}catch{return false}};
+const clamp=(n,min,max)=>Math.max(min,Math.min(max,n));
+let prefs={...defaults(),...read('preferences',{})};
+let lastLight=read('light','paper'),marks=read('bookmarks',[]),chapter=1,ps=[];
+let timer=0,saveTimer=0,raf=0,zen=false,notice=0,cache=null,activeHit=null;
+const panel=$('#panel');
+const valid=id=>/^p\d+-\d+$/.test(id)&&document.getElementById(id);
+if(!Array.isArray(marks))marks=[];
+marks=marks.filter(id=>valid(id));
+if('scrollRestoration' in history)history.scrollRestoration='manual';
+const textOf=p=>{if(!p.dataset.text){let clone=p.cloneNode(true);$$('rt',clone).forEach(n=>n.remove());p.dataset.text=clone.textContent}return p.dataset.text};
+function toast(str){
+  clearTimeout(notice);const box=$('#message');box.textContent=str;box.hidden=false;
+  notice=setTimeout(()=>box.hidden=true,2300);
+}
+function sync(){
+  for(const name of ['theme','font','gap']){
+    root.dataset[name]=prefs[name];
+    $$('button[data-'+name+']').forEach(b=>b.setAttribute('aria-pressed',b.dataset[name]===prefs[name]));
+  }
+  prefs.size=clamp(+prefs.size||defaults().size,18,40);
+  root.style.setProperty('--size',prefs.size+'px');
+  root.classList.toggle('plain',!prefs.py);
+  $('#pinyin').setAttribute('aria-pressed',!!prefs.py);
+  root.classList.toggle('parallel',!!prefs.translate);
+  $('#translate').setAttribute('aria-pressed',!!prefs.translate);
+  $('#showTranslation').checked=!!prefs.translate;
+  $('#selectionTip').checked=!!prefs.pop;
+  $('#showPy').checked=!!prefs.py;
+  $('#size').value=prefs.size;
+  $('#sizeLabel').textContent=prefs.size;
+  $('.night').setAttribute('aria-pressed',prefs.theme==='dark');
+  $('[data-action=smaller]').disabled=prefs.size<=18;
+  $('[data-action=larger]').disabled=prefs.size>=40;
+  $('#zen').checked=zen;
+  body.classList.toggle('zen',zen);
+  $('#return').hidden=!zen;
+  $('.focus').setAttribute('aria-pressed',zen);
+  if(prefs.theme!=='dark'){lastLight=prefs.theme;write('light',lastLight)}
+  write('preferences',prefs);
+}
+const topMargin=()=>zen?20:$('#top').offsetHeight+18;
+function current(){
+  const y=topMargin()+Math.min(90,innerHeight*.13);
+  // An expanded translation belongs to the paragraph immediately before it.
+  return ps.find(p=>(prefs.translate&&p.nextElementSibling?.classList.contains("gloss")?p.nextElementSibling:p).getBoundingClientRect().bottom>y)||ps.at(-1);
+}
+function position(){
+  const p=current(),r=p.getBoundingClientRect(),limit=root.scrollHeight-innerHeight;
+  return {chapter,updated:Date.now(),label:p.dataset.label,id:p.id,hash:location.hash,ratio:(topMargin()-r.top)/r.height,start:scrollY<16,bottom:limit>0&&scrollY>=limit-2};
+}
+function restore(pos){
+  if(!pos||pos.start||!valid(pos.id))return scrollTo(0,0);
+  if(pos.bottom)return scrollTo(0,root.scrollHeight);
+  const rect=valid(pos.id).getBoundingClientRect();
+  scrollTo(0,scrollY+rect.top+rect.height*(pos.ratio||0)-topMargin());
+}
+function keepPlace(fn){
+  const pos=position(),p=valid(pos.id),relative=p.getBoundingClientRect().top-topMargin();
+  fn();
+  if(!pos.start&&relative>0&&!pos.bottom)scrollTo(0,scrollY+p.getBoundingClientRect().top-topMargin()-relative);
+  else restore(pos);
+  refresh();
+}
+function configure(fields){keepPlace(()=>{Object.assign(prefs,fields);sync()})}
+function highlightSection(target){
+  if(!target||activePoint===target)return;
+  activePoint=target;
+  for(const a of points){
+    if(a.dataset.point===target)a.setAttribute('aria-current','location');
+    else a.removeAttribute('aria-current');
+  }
+  reveal();
+}
+function refresh(){
+  const amount=Math.round(clamp(scrollY/Math.max(1,root.scrollHeight-innerHeight),0,1)*100);
+  $('#progress').style.width=amount+'%';
+  $('#progress').setAttribute('aria-valuenow',amount);
+  const active=marks.includes(current().id);
+  $('#pin').classList.toggle('active',active);
+  const verb=active?'移除当前段落书签':'添加当前位置书签';
+  $('#pin').title=verb;$('#pin').setAttribute('aria-label',verb);
+  $('#toTop').hidden=scrollY<innerHeight*.65;
+  if(points.length){
+    const atEnd=scrollY>=root.scrollHeight-innerHeight-2;
+    const jumped=location.hash.replace('#read-','');
+    const target=atEnd?(sections.includes(jumped)&&valid(jumped).getBoundingClientRect().top>=topMargin()-1?jumped:sections.at(-1)):
+      sections.findLast(id=>valid(id).getBoundingClientRect().top<=topMargin()+5)||sections[0];
+    if(pop.hidden)highlightSection(target);
+  }
+  if(window.updatePart){const target=window.updatePart(chapter,topMargin()+8);if(target)reveal()}
+  clearTimeout(saveTimer);
+  saveTimer=setTimeout(()=>write('position',position()),150);
+}
+function drawer(open){
+  body.classList.toggle('drawer',open&&mobile.matches);
+  $('.scrim').hidden=!open||!mobile.matches;
+  $('#toggle').setAttribute('aria-expanded',mobile.matches?open:!body.classList.contains('fold'));
+  if(mobile.matches){
+    $('#pages').inert=open;
+    $('#top').inert=open;
+    $('.float').inert=open;
+    if(open){$('.tabtop .x').focus();reveal()}
+  }
+  if(!open)for(const s of ['#pages','#top','.float'])$(s).inert=false;
+}
+function contents(){
+  if(zen){zen=false;sync()}
+  if(mobile.matches)drawer(!body.classList.contains('drawer'));
+  else keepPlace(()=>{body.classList.toggle('fold');drawer(false);reveal()});
+}
+function reveal(){
+  const rail=$('.toc'),target=$('.toc [data-jump][aria-current]')||links[chapter-1]||$('.grades [aria-current]')||$('.toc [aria-current]')||points[0];
+  if(!target||!rail.clientHeight)return;
+  if(target.offsetTop<rail.scrollTop||target.offsetTop+target.offsetHeight>rail.scrollTop+rail.clientHeight)
+    rail.scrollTop=target.offsetTop-rail.clientHeight*.48;
+}
+function clearHit(){
+  if(activeHit)$$('.hit',activeHit).forEach(n=>n.classList.remove('hit'));
+  activeHit=null;clearTimeout(timer);
+}
+function goto(num,anchor=null,push=true){
+  clearHit();hidePopup();
+  chapter=clamp(Number(num)||1,1,chapters.length);
+  if(panel.open)panel.close();
+  drawer(false);
+  chapters.forEach((el,i)=>{el.hidden=i!==chapter-1;links[i]?.removeAttribute('aria-current')});
+  links[chapter-1]?.setAttribute('aria-current','page');
+  const active=chapters[chapter-1];
+  window.renderScripture?.(chapter);
+  ps=$$('.passages p',active);
+  document.title=chapters.length>1?active.dataset.name+' · '+root.dataset.title:root.dataset.title+' · 简体注音本';
+  reveal();
+  if(push){
+    const hash='#read-'+(typeof anchor==='string'&&valid(anchor)?anchor:'ch'+chapter);
+    if(location.hash!==hash)try{history.pushState(null,'',hash)}catch{location.hash=hash}
+  }
+  clearTimeout(arrival);$('.arrived')?.classList.remove('arrived');
+  if(typeof anchor==='string'&&valid(anchor)){
+    const p=valid(anchor);
+    let heading=p.previousElementSibling;
+    if(heading?.classList.contains('guide'))heading=heading.previousElementSibling;
+    if(heading?.tagName==='H2'){
+      scrollTo(0,scrollY+heading.getBoundingClientRect().top-topMargin());
+    }else restore({id:anchor});
+    p.classList.add('arrived');arrival=setTimeout(()=>p.classList.remove('arrived'),2300);
+  }
+  else restore(anchor);
+  if(push)$('h1',active).focus({preventScroll:true});
+  refresh();
+}
+function fromHash(initial=false){
+  const match=location.hash.match(/^#(?:read-)?(?:ch(\d+)|p(\d+)-(\d+))$/);
+  const pos=initial?read('position',null):null;
+  const num=match?Number(match[1]||match[2]):Number(pos?.chapter)||1;
+  const id=match?.[2]?'p'+match[2]+'-'+match[3]:null;
+  const resume=pos&&num===pos.chapter&&valid(pos.id)&&(!location.hash||pos.hash===location.hash);
+  goto(num,resume?pos:id,false);
+  if(resume&&!pos.start)toast('已续读至'+chapters[chapter-1].dataset.name);
+}
+function mark(id=current().id,remove=true){
+  if(!valid(id))return;
+  if(marks.includes(id)){
+    if(!remove){panel.close();toast('这段经文已有书签');return}
+    marks=marks.filter(x=>x!==id)
+  }else marks.unshift(id);
+  const added=marks.includes(id);
+  valid(id).classList.toggle('marked',added);
+  if(panel.open&&added)panel.close();
+  if(panel.open)paintMarks();
+  refresh();
+  const kept=write('bookmarks',marks);
+  toast(kept?(added?'已收藏当前段落':'已移除书签'):'当前浏览器未允许保存，书签只在本次阅读中有效');
+}
+function row(p,offset=-1,len=0){
+  const entry=document.createElement('div'),btn=document.createElement('button'),title=document.createElement('small');
+  const txt=textOf(p),n=Number(p.id.slice(1).split('-')[0]);
+  entry.className='entry';title.textContent=p.dataset.label;
+  btn.append(title);entry.append(btn);
+  if(offset>=0){
+    const matched=document.createElement('mark');matched.textContent=txt.slice(offset,offset+len);
+    btn.append((offset>10?'…':'')+txt.slice(Math.max(0,offset-10),offset),matched,txt.slice(offset+len,offset+len+23)+(txt.length>offset+len+23?'…':''));
+  }else{
+    btn.append(txt.slice(0,35)+(txt.length>35?'…':''));
+    const del=document.createElement('button');del.textContent='移除';del.setAttribute('aria-label','移除书签 '+txt.slice(0,8));del.addEventListener('click',()=>mark(p.id));entry.append(del);
+  }
+  btn.addEventListener('click',()=>{
+    goto(n,p.id);
+    if(offset<0)return;
+    activeHit=p;
+    const count=t=>(t.match(/\p{Script=Han}/gu)||[]).length;
+    const first=count(txt.slice(0,offset)),nodes=$$('ruby',p).slice(first,first+count(txt.slice(offset,offset+len)));
+    nodes.forEach(node=>node.classList.add('hit'));
+    if(nodes.length)nodes[0].scrollIntoView({block:'center'});
+    timer=setTimeout(clearHit,6000);
+  });
+  return entry;
+}
+function paintMarks(){
+  const list=$('#saved');list.replaceChildren();
+  if(!marks.length){const hint=document.createElement('p');hint.className='note';hint.textContent='还没有书签。收藏后，可以从这里回到原段落。';list.append(hint)}
+  marks.forEach(id=>list.append(row(valid(id))));
+}
+function search(){
+  const query=$('#query').value.trim(),results=$('#hits'),msg=$('#found');
+  results.replaceChildren();msg.textContent='请输入想查找的字词。';
+  if(!query)return;
+  if(!cache)cache=$$('.passages p').map(p=>[p,textOf(p)]);
+  const matches=[];
+  for(const [p,txt] of cache){
+    for(let at=txt.indexOf(query);at!==-1;at=txt.indexOf(query,at+query.length))matches.push([p,at]);
+  }
+  msg.textContent=matches.length?'共找到 '+matches.length+' 处':'未找到匹配的经句，请换个词试试。';
+  let shown=0;
+  const more=document.createElement('button');more.className='wide';more.textContent='显示更多';
+  function batch(){
+    more.remove();
+    for(const [p,at] of matches.slice(shown,shown+30))results.append(row(p,at,query.length));
+    shown+=30;
+    if(shown<matches.length)results.append(more)
+  }
+  more.onclick=batch;batch();
+}
+function show(name){
+  hidePopup();drawer(false);
+  const labels={library:'切换经文',marks:'阅读书签',find:'搜索经文',settings:'阅读设置',book:'经目与版本说明'};
+  $('#panelTitle').textContent=labels[name];
+  for(const el of $('#panelBody').children)el.hidden=el.id!==name;
+  if(name==='marks')paintMarks();
+  if(name==='find')search();
+  panel.showModal();panel.scrollTop=0;
+  if(name==='find')$('#query').focus();
+}
+// Match DOM ranges to original paragraphs. Never use pinyin or the text as a lookup key.
+const pop=$('#translation'), meaning=$('#meaning');
+let selected=[],delay=0,dragging=false,anchorRange=null,touch=null;
+function hidePopup(clear=false){
+  clearTimeout(delay);
+  const wasOpen=!pop.hidden;
+  selected.forEach(p=>p.classList.remove('reading'));
+  selected=[];pop.hidden=true;anchorRange=null;
+  if(wasOpen&&ps.length&&points.length)refresh();
+  if(clear)getSelection()?.removeAllRanges();
+}
+function scrollHint(){
+  $('#continuation').hidden=meaning.scrollHeight-meaning.scrollTop-meaning.clientHeight<3;
+}
+meaning.addEventListener('scroll',scrollHint,{passive:true});
+function placePopup(){
+  if(pop.hidden)return;
+  const view=window.visualViewport,x=view?.offsetLeft||0,y=view?.offsetTop||0;
+  const w=view?.width||innerWidth,h=view?.height||innerHeight;
+  const pad=12,top=y+(zen?pad:$('#top').offsetHeight+8),bottom=y+h-pad;
+  const rect=anchorRange?.getBoundingClientRect()||selected[0].getBoundingClientRect();
+  const space=Math.max(88,bottom-top);
+  pop.style.width=Math.min(478,w-2*pad)+'px';
+  pop.style.maxHeight=Math.min(space,Math.max(144,h*.46))+'px';
+  const width=pop.offsetWidth,height=pop.offsetHeight;
+  const left=clamp((rect.left+rect.right-width)/2,x+pad,x+w-width-pad);
+  const down=bottom-rect.bottom-10,up=rect.top-top-10;
+  let py=down>=height?rect.bottom+10:up>=height?rect.top-10-height:down>=up?bottom-height:top;
+  pop.style.left=Math.round(left)+'px';
+  pop.style.top=Math.round(clamp(py,top,bottom-height))+'px';
+  scrollHint();
+}
+function displayTranslation(rows,range){
+  if(!rows.length)return hidePopup();
+  anchorRange=range;
+  if(!pop.hidden&&rows.length===selected.length&&rows.every((p,i)=>selected[i]===p)){
+    placePopup();return;
+  }
+  selected.forEach(p=>p.classList.remove('reading'));
+  selected=rows;meaning.replaceChildren();
+  if(window.readingNote)$('#translation strong').textContent=rows.every(p=>p.nextElementSibling?.querySelector('b')?.textContent==='白话')?'白话意译':'随文释义';
+  if(points.length){
+    const first=Number(rows[0].id.split('-')[1]);
+    highlightSection(sections.findLast(id=>Number(id.split('-')[1])<=first));
+  }
+  $('#where').textContent=rows.length===1?rows[0].dataset.label:rows[0].dataset.label+' · '+rows.length+' 段';
+  for(const p of rows){
+    p.classList.add('reading');
+    const item=document.createElement('p');
+    item.textContent=window.readingNote?window.readingNote(p):p.nextElementSibling.lastChild.textContent;
+    if(meaning.lastElementChild?.textContent===item.textContent)continue;
+    meaning.append(item);
+  }
+  pop.hidden=false;meaning.scrollTop=0;placePopup();
+}
+function checkSelection(){
+  if(dragging||panel.open||!prefs.pop||body.classList.contains('drawer'))return;
+  const sel=getSelection();
+  if(sel?.anchorNode&&pop.contains(sel.anchorNode))return;
+  if(!sel?.rangeCount||sel.isCollapsed){if(anchorRange)hidePopup();return}
+  const range=sel.getRangeAt(0);
+  const node=range.startContainer.nodeType===1?range.startContainer:range.startContainer.parentElement;
+  if(!node.closest('.passages')||node.closest('.gloss'))return hidePopup();
+  const rows=ps.filter(p=>{
+    if(!range.intersectsNode(p))return false;
+    if(!p.contains(range.startContainer)&&!p.contains(range.endContainer))return true;
+    const clip=range.cloneRange();
+    if(!p.contains(clip.startContainer))clip.setStart(p,0);
+    if(!p.contains(clip.endContainer))clip.setEnd(p,p.childNodes.length);
+    const fragment=clip.cloneContents();
+    $$('rt',fragment).forEach(rt=>rt.remove());
+    return /\p{Script=Han}/u.test(fragment.textContent);
+  });
+  displayTranslation(rows,range.cloneRange());
+}
+function schedule(){clearTimeout(delay);delay=setTimeout(checkSelection,100)}
+document.addEventListener('selectionchange',()=>{if(!dragging)schedule()});
+document.addEventListener('pointerdown',e=>{
+  if(pop.contains(e.target))return;
+  touch=null;
+  const p=e.target.closest('.passages p');
+  if(e.pointerType!=='mouse'&&p)touch={p,x:e.clientX,y:e.clientY,ts:performance.now(),same:selected[0]===p&&!anchorRange};
+  if(e.pointerType==='mouse'&&p&&e.button===0)dragging=true;
+  hidePopup();
+});
+document.addEventListener('pointerup',e=>{
+  if(dragging){dragging=false;schedule()}
+  if(!touch||e.pointerType==='mouse')return;
+  const {p,x,y,ts,same}=touch;
+  touch=null;
+  if(same||!prefs.pop||prefs.translate||performance.now()-ts>400||Math.hypot(e.clientX-x,e.clientY-y)>10)return;
+  // A tap is separate from a native long-press selection.
+  setTimeout(()=>{if(getSelection()?.isCollapsed&&!panel.open&&p.isConnected&&p.offsetHeight)displayTranslation([p],null)},60);
+});
+document.addEventListener('pointercancel',()=>{dragging=false;touch=null});
+window.addEventListener('blur',()=>{dragging=false;touch=null});
+addEventListener('scroll',()=>{if(!pop.hidden)hidePopup()},{passive:true});
+addEventListener('resize',placePopup);
+window.visualViewport?.addEventListener('resize',placePopup);
+
+const actions={
+  translate:()=>{hidePopup();configure({translate:!prefs.translate})},
+  closeTranslation:()=>hidePopup(true),library:()=>show('library'),
+  settings:()=>show('settings'),find:()=>show('find'),book:()=>show('book'),marks:()=>show('marks'),
+  close:()=>panel.close(),contents,dismiss:()=>drawer(false),phonetic:()=>configure({py:!prefs.py}),
+  night:()=>configure({theme:prefs.theme==='dark'?lastLight:'dark'}),add:()=>mark(current().id,!panel.open),
+  up:()=>scrollTo(0,0),restart:()=>goto(1),reset:()=>configure(defaults()),
+  smaller:()=>configure({size:prefs.size-1}),larger:()=>configure({size:prefs.size+1}),
+  focus:()=>{if(panel.open)panel.close();drawer(false);keepPlace(()=>{zen=!zen;sync()});if(zen)toast('点右下角图标或按退出键返回')}
+};
+document.addEventListener('click',event=>{
+  const b=event.target.closest('button,a');
+  if(!b)return;
+  const data=b.dataset;
+  if(data.action)actions[data.action]();
+  if(data.jump){event.preventDefault();goto(data.jump.slice(1).split('-')[0],data.jump)}
+  if(data.point){event.preventDefault();goto(1,data.point)}
+  if(data.chapter){event.preventDefault();goto(data.chapter)}
+  if(data.step)goto(data.step==='start'?1:chapter+(data.step==='next'?1:-1));
+  for(const name of ['theme','font','gap'])if(data[name])configure({[name]:data[name]});
+});
+panel.addEventListener('click',e=>{
+  if(e.target!==panel)return;const r=panel.getBoundingClientRect();
+  if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)panel.close();
+});
+$('#size').oninput=e=>configure({size:Number(e.target.value)});
+$('#showPy').onchange=actions.phonetic;$('#zen').onchange=actions.focus;
+$('#query').oninput=search;
+$('#showTranslation').onchange=actions.translate;
+$('#selectionTip').onchange=e=>configure({pop:e.target.checked});
+document.addEventListener('keydown',event=>{
+  if(panel.open||event.shiftKey||event.altKey||event.metaKey||event.ctrlKey||event.isComposing)return;
+  if(event.key==='Escape'){if(!pop.hidden){hidePopup(true);return}if(body.classList.contains('drawer'))drawer(false);else if(zen)actions.focus();return}
+  if(event.key==='/'){event.preventDefault();show('find')}
+  if(body.classList.contains('drawer'))return;
+  if(sections.length&&['ArrowRight','ArrowLeft'].includes(event.key)){
+    const i=sections.indexOf(activePoint)+(event.key==='ArrowRight'?1:-1);
+    if(sections[i])goto(1,sections[i]);else if(i<0)goto(1);
+    return;
+  }
+  if(event.key==='ArrowRight'&&chapter<chapters.length)goto(chapter+1);
+  if(event.key==='ArrowLeft'&&chapter>1)goto(chapter-1);
+});
+addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(()=>{raf=0;refresh()})},{passive:true});
+addEventListener('resize',refresh);
+mobile.addEventListener('change',()=>drawer(false));
+addEventListener('hashchange',()=>fromHash());
+addEventListener('pagehide',()=>write('position',position()));
+document.addEventListener('visibilitychange',()=>{if(document.hidden)write('position',position())});
+for(const id of marks)valid(id).classList.add('marked');
+const download=$('#offline');
+if(location.protocol==='file:'){download.hidden=true;$('#offlineTip').hidden=false;}
+else {const url=new URL(location.href);url.hash='';url.search='';download.href=url.href}
+sync();fromHash(true);
+})();
+</script>
+</body>
+</html>
